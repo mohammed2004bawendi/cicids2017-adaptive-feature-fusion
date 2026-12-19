@@ -1,9 +1,24 @@
 # Çoklu Görüntü Dönüşümü ve Adaptif Özellik Füzyonu ile Ağ Saldırılarının Tespit Edilmesi
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-006699)
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=white)
+![CICIDS2017](https://img.shields.io/badge/Veri%20Seti-CICIDS2017-2563EB)
+
 CICIDS2017 ağ akışlarını RGB Mapping, Gramian Angular Field (GAF) ve Recurrence Plot (RP) görüntülerine dönüştüren, CNN tabanlı özellik füzyonu ve klasik makine öğrenmesi yöntemlerini karşılaştıran akademik görüntü işleme projesidir.
 
 **Gazi Üniversitesi · Teknoloji Fakültesi · Bilgisayar Mühendisliği**  
 BMT426 Görüntü İşleme, 2026–2027 Güz Dönemi, Proje 1a
+
+## Projenin öne çıkan özellikleri
+
+- CICIDS2017 üzerinden oluşturulan **48.473 trafik penceresi**, üç görüntü temsili ve ortak eğitim, doğrulama ve test ayrımları.
+- İkili ve çok sınıflı sınıflandırma için **22 deneysel model yapılandırması**.
+- Doğrulama Macro-F1 ölçütüne dayalı model seçimi ve dört model seçim kilidi.
+- Üç füzyon yöntemi, iki kollu katkı deneyleri, sınıf bazlı değerlendirme ve örneğe özgü adaptif ağırlık analizi.
+- Hesaplama maliyeti, karışıklık matrisleri ve nihai test sonuçlarını içeren deneysel kayıtlar.
 
 ## Araştırma amaçları
 
@@ -38,22 +53,22 @@ Her pencere 32 ardışık akış ve 20 özellik içerir (32 × 20). Adım uzunlu
 
 ```mermaid
 flowchart TD
-    A[CICIDS2017 GeneratedLabelledFlows] --> B[Veri analizi ve temizleme]
-    B --> C[Zaman blokları, oturum kontrolü, veri bölme]
-    C --> D[Train Min-Max normalizasyonu ve 32 x 20 pencereler]
-    D --> E[640 boyutlu vektör]
-    E --> F[Random Forest ve XGBoost]
-    D --> G[RGB / GAF / RP görüntüleri]
-    G --> H[Bağımsız CNN modelleri]
-    H --> I[Dondurulmuş 32 boyutlu özellikler]
-    I --> J[Train RMS ölçekleme]
-    J --> K[Concatenation / Equal Weight / Adaptive]
-    J --> L[İki kollu adaptif katkı analizi]
-    F --> M[Doğrulama Macro-F1 ile model seçimi]
+    A["CICIDS2017 GeneratedLabelledFlows"] --> B["Veri analizi ve temizleme"]
+    B --> C["Zaman blokları, oturum kontrolü, veri bölme"]
+    C --> D["Eğitim verisinde öğrenilen Min-Max normalizasyonu ve 32 x 20 pencereler"]
+    D --> E["640 boyutlu vektör"]
+    E --> F["Random Forest ve XGBoost"]
+    D --> G["RGB / GAF / RP görüntüleri"]
+    G --> H["Bağımsız CNN modelleri ve doğrulama ile seçim"]
+    H --> I["Seçilen CNN modellerinin dondurulmuş 32 boyutlu özellikleri"]
+    I --> J["Eğitim verisinden hesaplanan RMS ölçekleme"]
+    J --> K["Concatenation / Equal Weight / Adaptive"]
+    J --> L["İki kollu adaptif katkı analizi"]
+    F --> M["Doğrulama Macro-F1 ile model seçimi ve seçim kilitleri"]
     H --> M
     K --> M
     L --> M
-    M --> N[Nihai test ve performans analizi]
+    M --> N["Nihai test ve performans analizi"]
 ```
 
 ## Görüntü dönüşümleri
@@ -88,12 +103,12 @@ flowchart TD
 
 ## Nihai test sonuçları
 
-Model seçiminde doğrulama Macro-F1 kullanılmıştır. Bütün nihai sonuçlar aynı 7.267 test penceresine aittir. Accuracy doğru sınıflandırma oranını, Macro-F1 sınıfların eşit ağırlıklı F1 ortalamasını, FPR normal trafiğin saldırı olarak tahmin edilme oranını ve saldırı recall gerçek saldırıların tespit oranını ifade eder. Precision, recall, weighted F1, balanced accuracy ve karışıklık matrisleri de kayıtlıdır.
+Model seçiminde doğrulama kümesinin Macro-F1 değeri kullanılmıştır. Bütün nihai sonuçlar aynı 7.267 test penceresine aittir. Accuracy doğru sınıflandırma oranını, Macro-F1 sınıf bazlı F1 skorlarının eşit ağırlıklı ortalamasını, FPR normal trafik pencerelerinin saldırı olarak sınıflandırılma oranını ve saldırı duyarlılığı gerçek saldırı pencerelerinin tespit edilme oranını ifade eder. Çok sınıflı görevde saldırı duyarlılığı, saldırı alt kategorisinin doğru tahmininden bağımsız olarak saldırı tespitini ölçer. Precision, recall, weighted F1, balanced accuracy ve karışıklık matrisleri de kayıtlıdır.
 
 ### İkili sınıflandırma
 
-| Model | Accuracy (%) | Macro-F1 (%) | FPR (%) | Saldırı recall (%) |
-| --- | ---: | ---: | ---: | ---: | ---: |
+| Model | Accuracy (%) | Macro-F1 (%) | FPR (%) | Saldırı duyarlılığı (%) |
+| --- | ---: | ---: | ---: | ---: |
 | Random Forest | 98.3212 | 97.0952 | 0.0674 | 91.1278 |
 | XGBoost | 98.4588 | 97.3464 | 0.1179 | 92.1053 |
 | RGB CNN | 92.7756 | 88.7874 | 6.7206 | 90.5263 |
@@ -108,8 +123,8 @@ Model seçiminde doğrulama Macro-F1 kullanılmıştır. Bütün nihai sonuçlar
 
 ### Çok sınıflı sınıflandırma
 
-| Model | Accuracy (%) | Macro-F1 (%) | FPR (%) | Saldırı recall (%) |
-| --- | ---: | ---: | ---: | ---: | ---: |
+| Model | Accuracy (%) | Macro-F1 (%) | FPR (%) | Saldırı duyarlılığı (%) |
+| --- | ---: | ---: | ---: | ---: |
 | Random Forest | 96.7112 | 92.3194 | 0.0000 | 82.0301 |
 | XGBoost | 97.3854 | 93.5758 | 0.0337 | 87.4436 |
 | RGB CNN | 92.8031 | 85.1284 | 6.5353 | 91.6541 |
@@ -122,14 +137,17 @@ Model seçiminde doğrulama Macro-F1 kullanılmıştır. Bütün nihai sonuçlar
 | Adaptive RGB+RP | 91.1105 | 75.2635 | 7.0743 | 91.2030 |
 | Adaptive GAF+RP | 88.1794 | 64.4161 | 10.8809 | 87.1429 |
 
-
 [22 modelin nihai test sonuçları (CSV)](sonuclar/nihai_test/tum_22_model_nihai_test_sonuclari.csv) · [Sınıf bazlı sonuçlar](sonuclar/nihai_test/tum_22_model_sinif_performansi.csv)
 
 ![İkili test karşılaştırması](grafikler/nihai_test/genel_karsilastirma/ikili_accuracy_macro_f1.png)
 
 ![Çok sınıflı test karşılaştırması](grafikler/nihai_test/genel_karsilastirma/cok_sinifli_accuracy_macro_f1.png)
 
-XGBoost her iki görevde en yüksek gözlenen test Macro-F1 değerine ulaşmıştır. RGB en başarılı tek görüntü CNN modelidir. Çok sınıflı görevde Concatenation, RGB CNN'ye göre sınırlı bir Macro-F1 artışı sağlamıştır. İkili görevde RGB+GAF en yüksek test Macro-F1 değerine sahip görüntü tabanlı yapılandırmadır. Çok sınıflı adaptif modelde PortScan pencerelerinde GAF, DDoS pencerelerinde RGB ve BENIGN pencerelerinde RP baskın ağırlık almıştır.
+### Bulguların değerlendirilmesi
+
+XGBoost, değerlendirilen yapılandırmalar arasında her iki görevde en yüksek gözlenen test Macro-F1 değerine ulaşmıştır. RGB CNN, her iki görevde tek görüntü kullanan CNN modelleri arasında en yüksek Macro-F1 değerini elde etmiştir. Çok sınıflı görevde Concatenation füzyonu, RGB CNN'ye göre sınırlı bir Macro-F1 artışı göstermiştir. İkili görevde RGB+GAF adaptif modeli, görüntü tabanlı yapılandırmalar arasında en yüksek gözlenen test Macro-F1 değerine sahiptir.
+
+Çok sınıflı adaptif modelde PortScan pencerelerinde GAF, DDoS pencerelerinde RGB ve BENIGN pencerelerinde RP baskın ağırlık almıştır. Bu gözlemler elde edilen ağırlık dağılımlarını betimler. Temsillerin nedensel katkısı ve diğer veri setlerine genellenebilirlik için ek deneyler gerekir.
 
 ![Temsil kombinasyonlarının test Macro-F1 karşılaştırması](grafikler/nihai_test/genel_karsilastirma/yedi_goruntu_kombinasyonu_test_macro_f1.png)
 
@@ -212,9 +230,9 @@ Notebook'lar Google Colab ve Google Drive ortamında çalışacak şekilde hazı
 
 ## Tekrarlanabilirlik ve yayın kapsamı
 
-Ham CSV verileri, işlenmiş akış matrisleri, görüntü ve CNN özellik dizileri (`.npy`, `.npz`), model ağırlıkları, ölçekleyiciler ve checkpoint dosyaları yayın kapsamı dışındadır. Manifestolar, model seçim kilitleri, sonuç tabloları, tahminler, grafikler ve notebook çıktıları saklanmıştır. IP içeren `sonuclar/veri_on_isleme/grup_etiket_dagilimi.parquet` yerel olarak korunur ve `.gitignore` ile yayın dışında tutulur.
+Ham CSV verileri, IP içeren grup kayıtları, işlenmiş akış matrisleri, görüntü ve CNN özellik dizileri (`.npy`, `.npz`), model ağırlıkları, ölçekleyiciler ve checkpoint dosyaları yayın kapsamı dışındadır. Depoda manifestolar, dört model seçim kilidi, 22 modelin deneysel sonuçları, tahminler, grafikler ve notebook çıktıları yer almaktadır.
 
-Yeni bir uçtan uca çalışma için ham veri, ara dosyalar ve eğitilmiş modellerin yeniden üretilmesi veya özgün Drive ortamından sağlanması gerekir. Yerel kurulumun tam tekrarlanabilirliği doğrulanmamıştır. Notebook 09'un geçmiş çalıştırmasındaki `KeyboardInterrupt` hata çıktısı yayın öncesinde kaldırılmıştır. Başarılı hücre çıktıları ve nihai sonuç dosyaları korunmuştur. Nihai özetin eski kilit ve notebook adı uyarıları arşivdeki tarihsel kayıtlardır. Bu pakette dört model seçim kilidi ve 22 model kaydı bulunur.
+Yeni bir uçtan uca çalışma için ham veri, ara dosyalar ve eğitilmiş modellerin yeniden üretilmesi veya özgün Drive ortamından sağlanması gerekir. Yerel kurulumun tam tekrarlanabilirliği doğrulanmamıştır.
 
 ### Veri seti atfı
 
