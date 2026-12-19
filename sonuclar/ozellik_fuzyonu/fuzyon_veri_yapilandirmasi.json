@@ -1,0 +1,83 @@
+{
+    "Notebook": "07_ozellik_fuzyonu.ipynb",
+    "Yontemler": [
+        "Concatenation",
+        "Equal_Weight",
+        "Adaptive"
+    ],
+    "Kol_Sirasi": [
+        "RGB",
+        "GAF",
+        "RP"
+    ],
+    "Gorevler": [
+        "Ikili",
+        "Cok_Sinifli"
+    ],
+    "Kullanilan_Kumeler": [
+        "Train",
+        "Validation"
+    ],
+    "Kume_Boyutlari": {
+        "Train": 33939,
+        "Validation": 7267
+    },
+    "Sinif_Adlari": {
+        "Ikili": [
+            "BENIGN",
+            "Saldırı"
+        ],
+        "Cok_Sinifli": [
+            "BENIGN",
+            "Botnet",
+            "Brute Force",
+            "DDoS",
+            "DoS",
+            "PortScan",
+            "Web Attack"
+        ]
+    },
+    "Ozellik_Boyutu": 32,
+    "Toplam_Giris_Boyutu": 96,
+    "Batch_Size": 32,
+    "Maksimum_Epoch": 30,
+    "Learning_Rate": 0.001,
+    "Optimizer": "Adam",
+    "Loss_Function": "Weighted CrossEntropyLoss",
+    "Early_Stopping_Patience": 8,
+    "Seed": 42,
+    "Model_Secim_Olcutu": "Validation Macro F1",
+    "CNN_Agirliklari_Donduruldu": true,
+    "Olcekleme_Yontemi": "Train tabanlı kol RMS",
+    "Olcek_Katsayilari": {
+        "Ikili": {
+            "RGB": 1.6784741326187647,
+            "GAF": 1.603968683423877,
+            "RP": 1.0950248351647363
+        },
+        "Cok_Sinifli": {
+            "RGB": 8.387601262418919,
+            "GAF": 6.0774646143492985,
+            "RP": 4.8361347088565125
+        }
+    },
+    "Sinif_Agirliklari": {
+        "Ikili": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "Cok_Sinifli": [
+            0.6505151987075806,
+            21.706594467163086,
+            5.343794345855713,
+            1.7172499895095825,
+            1.0715768337249756,
+            1.618163824081421,
+            10.232586860656738
+        ]
+    },
+    "CNN_Model_Kilidi_SHA256": "27dd4d72ed01872a4242b8f3c230b2f8183a242e390549ddd008fd1b06614b97",
+    "CNN_Ozellik_Manifestosu_SHA256": "5623ec5b5aad4bbdac7313ab868dbcd3c348f4b494681c3b87fb3f2273b22d77",
+    "Test_Kullanildi": false,
+    "Yeniden_CNN_Egitimi": false
+}

@@ -1,0 +1,29 @@
+﻿Model,Siniflandirma,Kategori,Pencere_Sayisi,Dogru_Tahmin,Hatali_Tahmin,Dogru_Tahmin_Orani
+Random_Forest,Ikili,BENIGN,5937,5933,4,0.999326259053394
+Random_Forest,Ikili,Botnet,3,2,1,0.6666666666666666
+Random_Forest,Ikili,Brute Force,32,31,1,0.96875
+Random_Forest,Ikili,DDoS,633,631,2,0.9968404423380727
+Random_Forest,Ikili,DoS,353,241,112,0.6827195467422096
+Random_Forest,Ikili,PortScan,294,293,1,0.9965986394557823
+Random_Forest,Ikili,Web Attack,15,14,1,0.9333333333333333
+XGBoost,Ikili,BENIGN,5937,5930,7,0.9988209533434395
+XGBoost,Ikili,Botnet,3,3,0,1.0
+XGBoost,Ikili,Brute Force,32,32,0,1.0
+XGBoost,Ikili,DDoS,633,632,1,0.9984202211690363
+XGBoost,Ikili,DoS,353,251,102,0.7110481586402266
+XGBoost,Ikili,PortScan,294,294,0,1.0
+XGBoost,Ikili,Web Attack,15,13,2,0.8666666666666667
+Random_Forest,Cok_Sinifli,BENIGN,5937,5937,0,1.0
+Random_Forest,Cok_Sinifli,Botnet,3,3,0,1.0
+Random_Forest,Cok_Sinifli,Brute Force,32,32,0,1.0
+Random_Forest,Cok_Sinifli,DDoS,633,631,2,0.9968404423380727
+Random_Forest,Cok_Sinifli,DoS,353,132,221,0.37393767705382436
+Random_Forest,Cok_Sinifli,PortScan,294,279,15,0.9489795918367347
+Random_Forest,Cok_Sinifli,Web Attack,15,14,1,0.9333333333333333
+XGBoost,Cok_Sinifli,BENIGN,5937,5935,2,0.999663129526697
+XGBoost,Cok_Sinifli,Botnet,3,3,0,1.0
+XGBoost,Cok_Sinifli,Brute Force,32,32,0,1.0
+XGBoost,Cok_Sinifli,DDoS,633,632,1,0.9984202211690363
+XGBoost,Cok_Sinifli,DoS,353,176,177,0.4985835694050991
+XGBoost,Cok_Sinifli,PortScan,294,285,9,0.9693877551020408
+XGBoost,Cok_Sinifli,Web Attack,15,14,1,0.9333333333333333

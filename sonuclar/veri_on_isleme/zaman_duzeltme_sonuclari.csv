@@ -1,0 +1,9 @@
+﻿Dosya Adı,Örnek Sayısı,Düzeltilen Saat Sayısı,Zaman Hassasiyeti,Minimum Zaman,Maksimum Zaman,Geri Giden Zaman
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,225707,225707,Dakika,2017-07-07 15:30:00,2017-07-07 17:02:00,0
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,286059,286059,Dakika,2017-07-07 13:00:00,2017-07-07 15:29:00,0
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,190900,0,Dakika,2017-07-07 08:59:00,2017-07-07 12:59:00,0
+Monday-WorkingHours.pcap_ISCX.parquet,529435,222650,Saniye,2017-07-03 08:55:58,2017-07-03 17:01:34,208741
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,288249,288249,Dakika,2017-07-06 13:00:00,2017-07-06 17:04:00,0
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,170219,0,Dakika,2017-07-06 08:59:00,2017-07-06 12:59:00,0
+Tuesday-WorkingHours.pcap_ISCX.parquet,445624,220631,Dakika,2017-07-04 08:53:00,2017-07-04 17:00:00,159371
+Wednesday-workingHours.pcap_ISCX.parquet,691369,227133,Dakika,2017-07-05 08:42:00,2017-07-05 17:10:00,163839

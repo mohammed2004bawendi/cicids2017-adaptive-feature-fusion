@@ -1,0 +1,7 @@
+Siniflandirma,Kombinasyon,Kol_Sirasi,Pencere_Sayisi,Kol_Sayisi,Ozellik_Boyutu,Sonlu_Deger_Kontrolu,Uc_Kollu_Tensor_Eslesmesi,Train_RMS_Kullanildi,Test_RMS_Ogrenildi
+Ikili,RGB_GAF,"['RGB', 'GAF']",7267,2,32,True,True,True,False
+Ikili,RGB_RP,"['RGB', 'RP']",7267,2,32,True,True,True,False
+Ikili,GAF_RP,"['GAF', 'RP']",7267,2,32,True,True,True,False
+Cok_Sinifli,RGB_GAF,"['RGB', 'GAF']",7267,2,32,True,True,True,False
+Cok_Sinifli,RGB_RP,"['RGB', 'RP']",7267,2,32,True,True,True,False
+Cok_Sinifli,GAF_RP,"['GAF', 'RP']",7267,2,32,True,True,True,False

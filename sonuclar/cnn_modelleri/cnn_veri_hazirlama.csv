@@ -1,0 +1,10 @@
+﻿Veri_Kumesi,Yontem,Goruntu_Sayisi,Orijinal_Boyut,PyTorch_Boyutu,Veri_Tipi,Minimum,Maksimum,Bellek_MiB,Yukleme_Suresi_Saniye,Dosya_SHA256,Goruntu_Hash_Kontrolu,Pencere_Eslesmesi,Ters_Donusum_Kontrolu
+Train,RGB,33939,"(33939, 32, 32, 3)","(33939, 3, 32, 32)",torch.float32,0.0,1.0,397.7227,7.2092,42bbe177a633847f0d22224119df1fbfafdf0c0cf316aaf45d62c5f4a387e2a7,Başarılı,Başarılı,Başarılı
+Train,GAF,33939,"(33939, 32, 32, 1)","(33939, 1, 32, 32)",torch.float32,0.5691394209861755,0.9999908208847046,132.5742,4.562,b21a4afa6258f31c0088f99473fe83ed01ad8783c3a0a066c6c1ec6e88988f76,Başarılı,Başarılı,Başarılı
+Train,RP,33939,"(33939, 32, 32, 1)","(33939, 1, 32, 32)",torch.float32,0.0,1.0,132.5742,3.2365,59da09390773a1e9ceb9c4c78bbc54247882fa40e83bcd31b8af6a33e4a93794,Başarılı,Başarılı,Başarılı
+Validation,RGB,7267,"(7267, 32, 32, 3)","(7267, 3, 32, 32)",torch.float32,0.0,1.0,85.1602,1.6497,e33b5ed42035295c136a44e7f698721e9699e6e4b2e3a9292b9717d02cf95af3,Başarılı,Başarılı,Başarılı
+Validation,GAF,7267,"(7267, 32, 32, 1)","(7267, 1, 32, 32)",torch.float32,0.6077592968940735,0.9999908208847046,28.3867,1.1396,440806d6201ec6ce3f8620f471a3a3275ce7d587dcc03a33ad6dca3fafc27ce2,Başarılı,Başarılı,Başarılı
+Validation,RP,7267,"(7267, 32, 32, 1)","(7267, 1, 32, 32)",torch.float32,0.0,1.0,28.3867,0.7056,76f43fb903e71ab4cbc1542292a089e0396b6e032060cd39d4053edbb317ddd0,Başarılı,Başarılı,Başarılı
+Test,RGB,7267,"(7267, 32, 32, 3)","(7267, 3, 32, 32)",torch.float32,0.0,1.0,85.1602,1.5352,3f4771a5ba029278c0d2d2daf9d92c5af3b9855dd0d60225560caf2998d333d0,Başarılı,Başarılı,Başarılı
+Test,GAF,7267,"(7267, 32, 32, 1)","(7267, 1, 32, 32)",torch.float32,0.5837152004241943,0.9999908208847046,28.3867,1.3433,9c59d8e3260bf9cb3921548ed26e180b2ca10a01418a8fdf9cc252c7fd499cec,Başarılı,Başarılı,Başarılı
+Test,RP,7267,"(7267, 32, 32, 1)","(7267, 1, 32, 32)",torch.float32,0.0,1.0,28.3867,0.9223,ee50440013ea372af80a3469cfa653f97db24da87d3e0943063c478703f849b8,Başarılı,Başarılı,Başarılı

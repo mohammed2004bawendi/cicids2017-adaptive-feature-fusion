@@ -1,0 +1,68 @@
+CICIDS2017 TRAFİK PENCERELERİ ÖZETİ
+============================================
+
+Toplam pencere sayısı: 48473
+Toplam ağ kaydı: 1551136
+
+Pencere uzunluğu: 32
+Özellik sayısı: 20
+Pencere örtüşmesi: %0
+Veri tipi: float32
+Normalizasyon aralığı: [0, 1]
+
+Eğitim matrisi: (33939, 32, 20)
+Doğrulama matrisi: (7267, 32, 20)
+Test matrisi: (7267, 32, 20)
+
+Normal trafik pencereleri: 31399
+Saldırı trafiği pencereleri: 17074
+
+İkili sınıflandırma:
+0: BENIGN
+1: Saldırı
+
+Çok sınıflı sınıflandırma:
+0: BENIGN
+1: Botnet
+2: Brute Force
+3: DDoS
+4: DoS
+5: PortScan
+6: Web Attack
+
+Eğitim kümesi sınıf dengesizlik oranı:
+1113.44:1
+
+Pencere kimliği kontrolü: Başarılı
+Etiket eşleşme kontrolü: Başarılı
+SHA-256 içerik kontrolü: Başarılı
+Dosya kayıt ve okuma kontrolü: Başarılı
+
+Veri ön işleme aşamasındaki pencere sırası,
+kimlikler ve veri kümeleri korunmuştur.
+
+Yeniden veri bölme uygulanmamıştır.
+Yeniden normalizasyon uygulanmamıştır.
+Yeniden örnekleme uygulanmamıştır.
+
+SINIRLILIKLAR
+--------------------------------------------
+
+Botnet kategorisinde eğitim örneği sayısı 18,
+test örneği sayısı 3'tür.
+
+Sınıf dengesizliği model eğitiminde dikkate
+alınacaktır.
+
+Zaman damgası hassasiyeti ve oturum tanımı
+ile ilgili önceki aşamanın sınırlılıkları
+geçerliliğini korumaktadır.
+
+SONRAKİ AŞAMA
+--------------------------------------------
+
+04_goruntu_donusumleri.ipynb
+
+RGB Mapping
+Gramian Angular Field (GAF)
+Recurrence Plot (RP)

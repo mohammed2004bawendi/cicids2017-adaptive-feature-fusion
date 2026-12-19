@@ -1,0 +1,50 @@
+PROJE 1a - CICIDS2017
+CNN MODELLERİ - BİLİMSEL SONUÇ ÖZETİ
+=================================================================
+
+1. DENEYSEL YAPI
+RGB, GAF ve RP temsilleri için ikili ve çok sınıflı olmak üzere altı bağımsız CNN eğitilmiştir.
+Tüm modeller aynı trafik pencereleri ve aynı veri bölümleri kullanılarak eğitilmiştir.
+Görüntü boyutu 32x32, özellik vektörü 32 boyutlu, batch size 32 ve öğrenme oranı 0.001'dir.
+Adam optimizasyonu, ağırlıklı Cross-Entropy ve sekiz epoch sabırlı erken durdurma kullanılmıştır.
+Sınıf ağırlıkları yalnızca eğitim kümesinden karekök dengeli yöntemle hesaplanmıştır.
+Model seçimi doğrulama Macro F1 değerine göre gerçekleştirilmiştir.
+
+2. DOĞRULAMA SONUÇLARI
+RGB_CNN | Ikili | Accuracy: %94.3305 | Macro F1: %92.9636 | FPR: %7.2140 | En iyi epoch: 6 | Eğitim süresi: 58.19 sn
+GAF_CNN | Ikili | Accuracy: %78.0102 | Macro F1: %59.3864 | FPR: %2.3063 | En iyi epoch: 18 | Eğitim süresi: 101.42 sn
+RP_CNN | Ikili | Accuracy: %90.3674 | Macro F1: %87.9124 | FPR: %9.2066 | En iyi epoch: 3 | Eğitim süresi: 46.39 sn
+RGB_CNN | Cok_Sinifli | Accuracy: %93.3398 | Macro F1: %88.0249 | FPR: %7.0480 | En iyi epoch: 26 | Eğitim süresi: 121.81 sn
+GAF_CNN | Cok_Sinifli | Accuracy: %91.4545 | Macro F1: %63.0466 | FPR: %7.1587 | En iyi epoch: 22 | Eğitim süresi: 115.19 sn
+RP_CNN | Cok_Sinifli | Accuracy: %88.0694 | Macro F1: %61.0103 | FPR: %13.0443 | En iyi epoch: 15 | Eğitim süresi: 88.20 sn
+
+3. TEMEL BULGULAR
+RGB-CNN doğrulama Macro F1 bakımından her iki sınıflandırma görevinde de en başarılı tek görüntü modelidir.
+GAF-CNN çok sınıflı değerlendirmede DDoS ve DoS kategorilerinde RGB-CNN'den daha yüksek F1 değerleri elde etmiştir.
+RP-CNN özellikle PortScan kategorisinde yüksek duyarlılık göstermiştir.
+Bu bulgular görüntü temsillerinin farklı ayırt edici bilgiler taşıyabileceğini göstermektedir.
+Ancak tamamlayıcılık ve füzyon başarısı bağımsız füzyon ve katkı deneyleriyle incelenmelidir.
+
+4. ÖZELLİK VEKTÖRLERİ
+Altı CNN modelinin ağırlıkları dondurularak 247236 adet 32 boyutlu özellik vektörü çıkarılmıştır.
+Özellikler 12 NPZ dosyasına pencere kimlikleri ve etiketleri ile birlikte kaydedilmiştir.
+Bazı ReLU çıkışlarının tüm eğitim örneklerinde sıfır olduğu görülmüştür.
+Görüntü kollarının özellik normları farklıdır. Bu durum füzyon ağırlıklarının yorumlanmasında dikkate alınmalıdır.
+
+5. TAMAMLAYICILIK ANALİZİ
+Oracle doğruluğu gerçek etiketler kullanılarak en az bir modelin doğru tahmin ettiği örneklerin oranını ifade eder.
+Oracle bir dağıtılabilir sınıflandırıcı veya gerçek füzyon performansı değildir.
+
+6. SINIRLILIKLAR
+Zaman damgası hassasiyetinin sınırlı olması, azınlık sınıflarının düşük örnek sayısı ve saldırı alt türlerinin kümeler arasında farklı dağılımı değerlendirmeyi etkileyebilir.
+GAF ve RP dönüşümleri bazı sayısal bilgilerin kaybolmasına neden olabilir.
+Eğitim özellikleri aynı eğitim kümesinde öğrenilen CNN modellerinden çıkarılmıştır.
+Eğitim performansı bağımsız genelleme kanıtı değildir.
+Deneyler tek rastgele tohum ile gerçekleştirilmiştir. Sonuçlar çoklu tekrar deneyleriyle doğrulanmamıştır.
+Eğitim süreleri Train ve Validation aşamalarını içerir; checkpoint kayıt sürelerini içermez.
+Özellik çıkarma süreleri GPU aktarımı ve modelin ileri geçişini içerir. İlk çalıştırma ve GPU ısınma etkileri nedeniyle doğrudan hız sıralaması olarak yorumlanmamalıdır.
+
+7. SONRAKİ AŞAMA
+Concatenation Fusion, Equal Weight Fusion ve Adaptive Fusion deneyleri gerçekleştirilecektir.
+CNN modellerinin nihai test değerlendirmesi füzyon ve katkı modelleri sabitlendikten sonra yapılacaktır.
+Bu notebook kapsamında test tahmini veya test tabanlı model seçimi yapılmamıştır.

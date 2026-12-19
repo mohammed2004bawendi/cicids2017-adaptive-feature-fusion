@@ -1,0 +1,12 @@
+﻿Model,Siniflandirma,Veri_Kumesi,Kategori,Pencere_Sinifi,Pencere_Sayisi,Dogru_Tahmin,Hatali_Tahmin,Dogru_Tahmin_Orani
+XGBoost,Ikili,Test,BENIGN,BENIGN,5937,5930,7,0.9988209533434395
+XGBoost,Ikili,Test,Botnet,Bot,3,3,0,1.0
+XGBoost,Ikili,Test,Brute Force,FTP-Patator,19,19,0,1.0
+XGBoost,Ikili,Test,Brute Force,SSH-Patator,13,13,0,1.0
+XGBoost,Ikili,Test,DDoS,DDoS,633,632,1,0.9984202211690363
+XGBoost,Ikili,Test,DoS,DoS GoldenEye,125,118,7,0.944
+XGBoost,Ikili,Test,DoS,DoS Slowhttptest,50,47,3,0.94
+XGBoost,Ikili,Test,DoS,DoS slowloris,178,86,92,0.48314606741573035
+XGBoost,Ikili,Test,PortScan,PortScan,294,294,0,1.0
+XGBoost,Ikili,Test,Web Attack,Web Attack – Brute Force,8,7,1,0.875
+XGBoost,Ikili,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571

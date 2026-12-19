@@ -1,0 +1,9 @@
+﻿Dosya Adı,Toplam Satır,Etiketsiz Satır,Tamamen Boş Satır,Eksik Değer İçeren Satır,Sonsuz Değer İçeren Satır,Geçersiz Sayısal Değer İçeren Satır,Tekrarlı Satır,Negatif Akış Süresi,Tekrarlı Başlık İçeriği
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,0,0,4,34,0,2,2,Aynı
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,0,0,15,371,0,1,36,Aynı
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,0,0,28,122,0,2,9,Aynı
+Monday-WorkingHours.pcap_ISCX.csv,529918,0,0,64,437,0,34,15,Aynı
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,0,0,18,207,0,142,4,Aynı
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,458968,288602,288602,20,135,0,1,11,Aynı
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,0,0,201,264,0,4,17,Aynı
+Wednesday-workingHours.pcap_ISCX.csv,692703,0,0,1008,1297,0,17,21,Aynı

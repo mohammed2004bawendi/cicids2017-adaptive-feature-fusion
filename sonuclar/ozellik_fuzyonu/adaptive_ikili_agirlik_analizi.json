@@ -1,0 +1,29 @@
+{
+    "Siniflandirma": "Ikili",
+    "Veri_Kumesi": "Validation",
+    "Pencere_Sayisi": 7267,
+    "Agirlik_Boyutu": [
+        7267,
+        3
+    ],
+    "Fuzyon_Ozellik_Boyutu": [
+        7267,
+        32
+    ],
+    "Agirlik_Toplami_Maksimum_Hata": 1.1920928955078125e-07,
+    "Dinamik_Agirlik_Degisimi": true,
+    "Ortalama_Agirliklar": {
+        "RGB": 0.8692346495253778,
+        "GAF": 0.013072834020700065,
+        "RP": 0.11769251650617654
+    },
+    "Agirlik_Standart_Sapmalari": {
+        "RGB": 0.2531060494470002,
+        "GAF": 0.022362906913815744,
+        "RP": 0.24527123486540076
+    },
+    "Agirlikli_Toplam_Formulu_Dogrulandi": true,
+    "CNN_Yeniden_Egitildi": false,
+    "Test_Kullanildi": false,
+    "Yorum": "Ortalama füzyon ağırlıkları tek başına nedensel temsil katkısını göstermez. Katkı deneyleri ve nihai test analizi ile birlikte değerlendirilmelidir."
+}

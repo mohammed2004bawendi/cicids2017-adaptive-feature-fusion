@@ -1,0 +1,4 @@
+﻿,Pencere Sayısı,Oran (%),Hedef Oran (%)
+Train,33939,70.02,70.0
+Validation,7267,14.99,15.0
+Test,7267,14.99,15.0

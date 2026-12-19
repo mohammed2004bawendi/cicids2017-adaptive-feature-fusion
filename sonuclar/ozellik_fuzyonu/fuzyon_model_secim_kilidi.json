@@ -1,0 +1,91 @@
+{
+    "durum": "Kilitlendi",
+    "model_sayisi": 6,
+    "model_secim_kumesi": "Validation",
+    "model_secim_olcutu": "Macro F1",
+    "test_kullanildi": false,
+    "cnn_agirliklari_donduruldu": true,
+    "kol_sirasi": [
+        "RGB",
+        "GAF",
+        "RP"
+    ],
+    "mimari_sha256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+    "veri_yapilandirmasi_sha256": "6b6bce8c1a7f89d91b7488e28bbaac4f78624a7b85e16f647a6f3fd90c826f9f",
+    "cnn_model_kilidi_sha256": "27dd4d72ed01872a4242b8f3c230b2f8183a242e390549ddd008fd1b06614b97",
+    "cnn_ozellik_manifestosu_sha256": "5623ec5b5aad4bbdac7313ab868dbcd3c348f4b494681c3b87fb3f2273b22d77",
+    "modeller": {
+        "concatenation_fuzyon_ikili": {
+            "model_dosyasi": "concatenation_fuzyon_ikili.pt",
+            "sha256": "af7025c30f07b00edf5253d159d073a1ad73593f4c81749ff6612330651fd222",
+            "yontem": "Concatenation",
+            "siniflandirma": "Ikili",
+            "en_iyi_epoch": 4,
+            "validation_macro_f1": 0.9306953532200211,
+            "validation_accuracy": 0.9442686115315811,
+            "validation_tahmin_sha256": "8e3d76f28f50f07dd50123a0149600c922bf8724cb6b50827c464136ecc12f30",
+            "checkpoint_sha256": "0121ed0d2ff3b5091708ab15d6a3095095cf44f859f3f4bb4c0b103a9197c9d4",
+            "egitim_gecmisi_sha256": "45383203ea559ac4f646c959b42f6528d6a415ec227b43f78aed865ebbd41f98"
+        },
+        "equal_weight_fuzyon_ikili": {
+            "model_dosyasi": "equal_weight_fuzyon_ikili.pt",
+            "sha256": "6c6fcf03df92f2d00f37794884f4eb3ac0025e3b1945db8f341a4d5571d58e94",
+            "yontem": "Equal_Weight",
+            "siniflandirma": "Ikili",
+            "en_iyi_epoch": 6,
+            "validation_macro_f1": 0.9320185244330885,
+            "validation_accuracy": 0.9455070868308794,
+            "validation_tahmin_sha256": "39366996b65a9333bc1b5a5fb79e8c34df83cd3e80c6bb7521aef21904b35740",
+            "checkpoint_sha256": "de0b92087328fa83d4e7cf1b4f4d6313225787261e22c7febffa64b4cf43540b",
+            "egitim_gecmisi_sha256": "45d1ae48af25877cf5b69329cb2c58ab4f7efc7980a88c5bac4cd5cf84495b47"
+        },
+        "adaptive_fuzyon_ikili": {
+            "model_dosyasi": "adaptive_fuzyon_ikili.pt",
+            "sha256": "8822d8a1f6f6d70afb4af6a309433595ba2277a42440fcb06df02e7a64236494",
+            "yontem": "Adaptive",
+            "siniflandirma": "Ikili",
+            "en_iyi_epoch": 3,
+            "validation_macro_f1": 0.9305347502125112,
+            "validation_accuracy": 0.9441310031649924,
+            "validation_tahmin_sha256": "f4cf0d02d8b7a6dd95481042480a4eaf9bafc1bce1be289ca2842ab6166a221a",
+            "checkpoint_sha256": "b874036b2e6f5ebe82bbcd3b693a4fd5b4ffb6190c36888215ae4604f2b53d55",
+            "egitim_gecmisi_sha256": "fb62cc14fdb30153851562ff2fa413197b3002d4ff4da675e3f0379608dadfee"
+        },
+        "concatenation_fuzyon_cok_sinifli": {
+            "model_dosyasi": "concatenation_fuzyon_cok_sinifli.pt",
+            "sha256": "2524a679187aad5d83597eac60750ebd988d4da2d5df6d56082c6341a147cdaa",
+            "yontem": "Concatenation",
+            "siniflandirma": "Cok_Sinifli",
+            "en_iyi_epoch": 14,
+            "validation_macro_f1": 0.7617296015851899,
+            "validation_accuracy": 0.9311958167056557,
+            "validation_tahmin_sha256": "f1e1c6ba77b59bff11c84b0e2909027c4128e829d871d12671b087be31a70bc5",
+            "checkpoint_sha256": "1622d925e3807dffa57a435aaf26ebf4e9c9739f15b4eaeba7656ec307085dc1",
+            "egitim_gecmisi_sha256": "1d508ec1db2a421235542145c85167fd79ad400606611b4b94fb0209ba84d897"
+        },
+        "equal_weight_fuzyon_cok_sinifli": {
+            "model_dosyasi": "equal_weight_fuzyon_cok_sinifli.pt",
+            "sha256": "54013c4cd519d410da2a70201501670476022179a27f7fb25a8e2cf77688e1fa",
+            "yontem": "Equal_Weight",
+            "siniflandirma": "Cok_Sinifli",
+            "en_iyi_epoch": 11,
+            "validation_macro_f1": 0.7565226549288686,
+            "validation_accuracy": 0.9281684326407046,
+            "validation_tahmin_sha256": "872339d0f22e714504f41b019216d72cc967c7792f41a77aedb682b7a03f358d",
+            "checkpoint_sha256": "411d08284d4ebaa1e67a3ac4ddb2354fee89904cf0bd65ed6362b04146c2dac8",
+            "egitim_gecmisi_sha256": "1b743adbfacc01dc61a1783d60748be63c2ce3283039b9d3c74b49a1bb7cbbf1"
+        },
+        "adaptive_fuzyon_cok_sinifli": {
+            "model_dosyasi": "adaptive_fuzyon_cok_sinifli.pt",
+            "sha256": "1f31cc5f506befa9970b3a92b32aadea17328e9afc97467c54d116649b0bd869",
+            "yontem": "Adaptive",
+            "siniflandirma": "Cok_Sinifli",
+            "en_iyi_epoch": 13,
+            "validation_macro_f1": 0.7657151075304076,
+            "validation_accuracy": 0.9338103756708408,
+            "validation_tahmin_sha256": "8b73270461dd0b7adce5059b4065766239ba69167c97876c49a1c78821d9b97f",
+            "checkpoint_sha256": "dea1793278c2413b56ea467edbb3db4422b71f7cccf89e838f8d53a36890998a",
+            "egitim_gecmisi_sha256": "71e1ed6e23665eaba57b86cb68167d3222cc3812c532f9bbbad265d0612cd66f"
+        }
+    }
+}

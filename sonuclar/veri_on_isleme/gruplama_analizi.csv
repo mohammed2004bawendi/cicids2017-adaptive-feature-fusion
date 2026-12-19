@@ -1,0 +1,17 @@
+﻿Dosya Adı,Yöntem,Örnek Sayısı,Grup Sayısı,En Büyük Grup,32 ve Üzeri Kayıt İçeren Grup,Teorik Pencere Üst Sınırı
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,IP_Cifti,225707,3940,159365,130,6292
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Baglanti_Grubu,225707,86420,44,2,2
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,IP_Cifti,286059,7633,159564,259,7423
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Baglanti_Grubu,286059,229357,73,3,5
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,IP_Cifti,190900,10104,27232,446,3891
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Baglanti_Grubu,190900,101977,116,63,99
+Monday-WorkingHours.pcap_ISCX.parquet,IP_Cifti,529435,21832,67015,1587,11606
+Monday-WorkingHours.pcap_ISCX.parquet,Baglanti_Grubu,529435,249203,235,466,545
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,IP_Cifti,288249,11815,30406,505,6564
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Baglanti_Grubu,288249,182917,119,14,17
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,IP_Cifti,170219,9854,24090,359,3345
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Baglanti_Grubu,170219,89864,116,69,93
+Tuesday-WorkingHours.pcap_ISCX.parquet,IP_Cifti,445624,19349,59835,1159,9684
+Tuesday-WorkingHours.pcap_ISCX.parquet,Baglanti_Grubu,445624,211628,235,189,291
+Wednesday-workingHours.pcap_ISCX.parquet,IP_Cifti,691369,19811,258500,1044,17315
+Wednesday-workingHours.pcap_ISCX.parquet,Baglanti_Grubu,691369,226767,246,173,258

@@ -1,0 +1,73 @@
+{
+    "egitim_ozeti": {
+        "Model": "Equal_Weight_Fusion",
+        "Yontem": "Equal_Weight",
+        "Siniflandirma": "Ikili",
+        "En_Iyi_Epoch": 6,
+        "Tamamlanan_Epoch": 14,
+        "Durma_Nedeni": "Early_Stopping",
+        "Egitim_Suresi_Saniye": 42.64289106299975,
+        "En_Iyi_Validation_Macro_F1": 0.9320185244330885,
+        "Toplam_Egitilebilir_Parametre": 66,
+        "CNN_Agirliklari_Donduruldu": true,
+        "Model_Dosyasi": "equal_weight_fuzyon_ikili.pt",
+        "Model_SHA256": "6c6fcf03df92f2d00f37794884f4eb3ac0025e3b1945db8f341a4d5571d58e94",
+        "Model_Dosya_Boyutu_MiB": 0.0037355422973632812,
+        "Validation_Tahmin_SHA256": "39366996b65a9333bc1b5a5fb79e8c34df83cd3e80c6bb7521aef21904b35740"
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.9455070868308794,
+        "Precision": 0.8323408153916628,
+        "Recall": 0.983757444504602,
+        "F1": 0.9017369727047146,
+        "Macro_F1": 0.9320185244330885,
+        "Weighted_F1": 0.9469071971075731,
+        "Balanced_Accuracy": 0.9581148846139247,
+        "FPR": 0.06752767527675277,
+        "Macro_FPR": 0.04188511538607535,
+        "Saldiri_Recall": 0.983757444504602,
+        "TN": 5054,
+        "FP": 366,
+        "FN": 30,
+        "TP": 1817,
+        "Dogru_Tahmin": 6871,
+        "Hatali_Tahmin": 396,
+        "Loss": 0.14008672971519803
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Optimizer": "Adam",
+        "Loss_Function": "Weighted CrossEntropyLoss",
+        "Early_Stopping_Patience": 8,
+        "Seed": 42,
+        "Model_Secim_Olcutu": "Validation Macro F1",
+        "CNN_Agirliklari_Donduruldu": true,
+        "Olcekleme": "Train tabanlı kol RMS",
+        "Mimari_SHA256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+        "Veri_Yapilandirmasi_SHA256": "6b6bce8c1a7f89d91b7488e28bbaac4f78624a7b85e16f647a6f3fd90c826f9f",
+        "Test_Kullanildi": false,
+        "Yontem": "Equal_Weight",
+        "Siniflandirma": "Ikili",
+        "Kol_Sirasi": [
+            "RGB",
+            "GAF",
+            "RP"
+        ],
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Saldırı"
+        ],
+        "Sinif_Agirliklari": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "RMS_Katsayilari": {
+            "RGB": 1.6784741326187647,
+            "GAF": 1.603968683423877,
+            "RP": 1.0950248351647363
+        }
+    }
+}

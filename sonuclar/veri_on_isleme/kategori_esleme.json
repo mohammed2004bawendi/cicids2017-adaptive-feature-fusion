@@ -1,0 +1,17 @@
+{
+    "BENIGN": "BENIGN",
+    "Bot": "Botnet",
+    "DDoS": "DDoS",
+    "DoS GoldenEye": "DoS",
+    "DoS Hulk": "DoS",
+    "DoS Slowhttptest": "DoS",
+    "DoS slowloris": "DoS",
+    "FTP-Patator": "Brute Force",
+    "SSH-Patator": "Brute Force",
+    "PortScan": "PortScan",
+    "Web Attack – Brute Force": "Web Attack",
+    "Web Attack – XSS": "Web Attack",
+    "Web Attack – Sql Injection": "Web Attack",
+    "Heartbleed": "Diger",
+    "Infiltration": "Diger"
+}

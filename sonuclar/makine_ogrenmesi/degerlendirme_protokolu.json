@@ -1,0 +1,25 @@
+{
+    "model_secim_olcutu": "Macro_F1",
+    "egitim_kumesi": "Train",
+    "model_secim_kumesi": "Validation",
+    "nihai_degerlendirme_kumesi": "Test",
+    "ikili_pozitif_sinif": 1,
+    "ikili_precision_recall_f1": "binary",
+    "cok_sinifli_precision_recall_f1": "macro",
+    "macro_f1": "Tüm sınıfların eşit ağırlıklı F1 ortalaması",
+    "fpr": "Normal trafiğin saldırı olarak tahmin edilme oranı",
+    "macro_fpr": "One-vs-Rest FPR ortalaması",
+    "tahmin_yontemi": "Argmax",
+    "agirlik_yontemleri": [
+        "Agirliksiz",
+        "Dengeli",
+        "Karekok_Dengeli"
+    ],
+    "esitlik_durumunda_secim": [
+        "Dusuk FPR",
+        "Yuksek Accuracy"
+    ],
+    "test_ile_parametre_secimi": false,
+    "yeniden_ornekleme": false,
+    "rastgele_tohum": 42
+}

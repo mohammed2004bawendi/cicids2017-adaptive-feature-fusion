@@ -1,0 +1,19 @@
+﻿Siniflandirma,Veri_Kumesi,Etiket,Kategori,Pencere_Sayisi,Oran_Yuzde
+Ikili,Train,0,BENIGN,20042,59.05300686525826
+Ikili,Train,1,Saldırı,13897,40.946993134741746
+Ikili,Validation,0,BENIGN,5420,74.58373469106921
+Ikili,Validation,1,Saldırı,1847,25.416265308930786
+Cok_Sinifli,Train,0,BENIGN,20042,59.05300686525826
+Cok_Sinifli,Train,1,Botnet,18,0.05303632988597189
+Cok_Sinifli,Train,2,Brute Force,297,0.8750994431185362
+Cok_Sinifli,Train,3,DDoS,2876,8.474026930669732
+Cok_Sinifli,Train,4,DoS,7386,21.762574029877133
+Cok_Sinifli,Train,5,PortScan,3239,9.543592916703497
+Cok_Sinifli,Train,6,Web Attack,81,0.23866348448687352
+Cok_Sinifli,Validation,0,BENIGN,5420,74.58373469106921
+Cok_Sinifli,Validation,1,Botnet,4,0.05504334663547544
+Cok_Sinifli,Validation,2,Brute Force,105,1.4448878491812303
+Cok_Sinifli,Validation,3,DDoS,184,2.53199394523187
+Cok_Sinifli,Validation,4,DoS,197,2.710884821797165
+Cok_Sinifli,Validation,5,PortScan,1342,18.46704279620201
+Cok_Sinifli,Validation,6,Web Attack,15,0.2064125498830329

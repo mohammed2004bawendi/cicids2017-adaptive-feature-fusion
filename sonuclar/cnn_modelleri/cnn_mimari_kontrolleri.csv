@@ -1,0 +1,7 @@
+﻿Model,Siniflandirma,Giris_Kanali,Sinif_Sayisi,Ozellik_Vektor_Boyutu,Ozellik_Cikarici_Parametre,Siniflandirici_Parametre,Toplam_Parametre,Egitilebilir_Parametre,Ileri_Gecis_Kontrolu,Geri_Yayilim_Kontrolu,Softmax_Kontrolu,Cihaz
+RGB_CNN,Ikili,3,2,32,70656,66,70722,70722,Başarılı,Başarılı,Başarılı,cuda
+GAF_CNN,Ikili,1,2,32,70368,66,70434,70434,Başarılı,Başarılı,Başarılı,cuda
+RP_CNN,Ikili,1,2,32,70368,66,70434,70434,Başarılı,Başarılı,Başarılı,cuda
+RGB_CNN,Cok_Sinifli,3,7,32,70656,231,70887,70887,Başarılı,Başarılı,Başarılı,cuda
+GAF_CNN,Cok_Sinifli,1,7,32,70368,231,70599,70599,Başarılı,Başarılı,Başarılı,cuda
+RP_CNN,Cok_Sinifli,1,7,32,70368,231,70599,70599,Başarılı,Başarılı,Başarılı,cuda

@@ -1,0 +1,33 @@
+﻿Kaynak_Dosya,Kayit_Sayisi,Zaman_Sutunlari,Kimlik_Sutunlari
+sonuclar/goruntu_donusumleri/donusum_yontemleri_karsilastirmasi.csv,3,"Donusum_Suresi_Saniye, Kayit_Suresi_Saniye, Pencere_Basina_Milisaniye",Yontem
+sonuclar/goruntu_donusumleri/gaf_donusum_sonuclari.csv,3,"Donusum_Suresi_Saniye, Kayit_Suresi_Saniye",Veri_Kumesi
+sonuclar/goruntu_donusumleri/rgb_donusum_sonuclari.csv,3,"Donusum_Suresi_Saniye, Kayit_Suresi_Saniye",Veri_Kumesi
+sonuclar/goruntu_donusumleri/rp_donusum_sonuclari.csv,3,"Donusum_Suresi_Saniye, Kayit_Suresi_Saniye",Veri_Kumesi
+sonuclar/makine_ogrenmesi/ml_hesaplama_maliyeti.csv,4,"Egitim_Suresi_Saniye, Toplam_Aday_Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye, Pencere_Basina_Tahmin_ms, Saniye_Basina_Pencere","Model, Siniflandirma, Model_Adi"
+sonuclar/makine_ogrenmesi/ml_test_sonuclari.csv,4,"Egitim_Suresi_Saniye, Toplam_Aday_Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye, Tahmin_Suresi_Min_Saniye, Tahmin_Suresi_Max_Saniye, Pencere_Basina_Tahmin_ms, Saniye_Basina_Pencere","Model, Siniflandirma, Veri_Kumesi, Pencere_Sayisi"
+sonuclar/makine_ogrenmesi/nihai_ml_karsilastirmasi.csv,4,"Egitim_Suresi_Saniye, Toplam_Aday_Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye, Tahmin_Suresi_Min_Saniye, Tahmin_Suresi_Max_Saniye, Pencere_Basina_Tahmin_ms, Saniye_Basina_Pencere","Model, Siniflandirma, Veri_Kumesi, Pencere_Sayisi, Model_Adi"
+sonuclar/makine_ogrenmesi/random_forest_cok_sinifli_aday_sonuclari.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/random_forest_cok_sinifli_test_tahmin_sureleri.csv,5,Tahmin_Suresi_Saniye,
+sonuclar/makine_ogrenmesi/random_forest_ikili_aday_sonuclari.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/random_forest_ikili_test_tahmin_sureleri.csv,5,Tahmin_Suresi_Saniye,
+sonuclar/makine_ogrenmesi/secilen_ml_model_ozeti.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma"
+sonuclar/makine_ogrenmesi/secilen_ml_modelleri.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/tum_ml_egitim_deneyleri.csv,16,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/veri_hazirlama_sonuclari.csv,3,Flatten_Suresi_Saniye,"Veri_Kumesi, Pencere_Sayisi"
+sonuclar/makine_ogrenmesi/xgboost_cok_sinifli_aday_sonuclari.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/xgboost_cok_sinifli_test_tahmin_sureleri.csv,5,Tahmin_Suresi_Saniye,
+sonuclar/makine_ogrenmesi/xgboost_ikili_aday_sonuclari.csv,4,"Egitim_Suresi_Saniye, Tahmin_Suresi_Saniye","Model, Siniflandirma, Veri_Kumesi"
+sonuclar/makine_ogrenmesi/xgboost_ikili_test_tahmin_sureleri.csv,5,Tahmin_Suresi_Saniye,
+sonuclar/cnn_modelleri/cnn_nihai_validation_sonuclari.csv,6,Egitim_Suresi_Saniye,"Model, Siniflandirma, Yontem"
+sonuclar/cnn_modelleri/cnn_ozellik_manifestosu.csv,12,"Cikarma_Suresi_Saniye, Pencere_Basina_ms","Yontem, Siniflandirma, Veri_Kumesi, Pencere_Sayisi"
+sonuclar/cnn_modelleri/cnn_tum_egitim_gecmisleri.csv,134,Epoch_Suresi_Saniye,"Model, Siniflandirma"
+sonuclar/cnn_modelleri/cnn_veri_hazirlama.csv,9,Yukleme_Suresi_Saniye,"Veri_Kumesi, Yontem"
+sonuclar/ozellik_fuzyonu/cok_sinifli_concat_equal_karsilastirmasi.csv,2,Egitim_Suresi_Saniye,Yontem
+sonuclar/ozellik_fuzyonu/cok_sinifli_uc_fuzyon_karsilastirmasi.csv,3,Fuzyon_Egitim_Suresi_Saniye,Yontem
+sonuclar/ozellik_fuzyonu/fuzyon_nihai_validation_sonuclari.csv,6,Egitim_Suresi_Saniye,"Model, Yontem, Siniflandirma"
+sonuclar/ozellik_fuzyonu/fuzyon_tum_egitim_gecmisleri.csv,99,Epoch_Suresi_Saniye,"Model, Siniflandirma"
+sonuclar/ozellik_fuzyonu/ikili_uc_fuzyon_karsilastirmasi.csv,3,Fuzyon_Egitim_Suresi_Saniye,Yontem
+sonuclar/ozellik_fuzyonu/validation_en_iyi_fuzyonlar.csv,2,Egitim_Suresi_Saniye,"Model, Yontem, Siniflandirma"
+sonuclar/katki_analizi/cok_sinifli_katki_model_karsilastirmasi.csv,3,Egitim_Suresi_Saniye,
+sonuclar/katki_analizi/ikili_katki_model_karsilastirmasi.csv,3,Egitim_Suresi_Saniye,
+sonuclar/katki_analizi/katki_nihai_validation_sonuclari.csv,6,Egitim_Suresi_Saniye,"Model, Siniflandirma"

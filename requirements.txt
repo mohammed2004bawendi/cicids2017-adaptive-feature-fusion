@@ -1,0 +1,16 @@
+# Dependencies used by the Colab notebooks
+# Recorded historical versions are in sonuclar/*/deney_ortami.json.
+numpy
+pandas
+scipy
+scikit-learn
+xgboost
+torch
+matplotlib
+seaborn
+pyarrow
+joblib
+tqdm
+Pillow
+psutil
+ipython

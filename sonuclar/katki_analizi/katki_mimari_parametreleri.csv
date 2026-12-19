@@ -1,0 +1,13 @@
+﻿Siniflandirma,Parametre_Adi,Boyut,Parametre_Sayisi,Egitilebilir
+Ikili,agirlik_agi.0.weight,"(32, 64)",2048,True
+Ikili,agirlik_agi.0.bias,"(32,)",32,True
+Ikili,agirlik_agi.2.weight,"(2, 32)",64,True
+Ikili,agirlik_agi.2.bias,"(2,)",2,True
+Ikili,siniflandirici.weight,"(2, 32)",64,True
+Ikili,siniflandirici.bias,"(2,)",2,True
+Cok_Sinifli,agirlik_agi.0.weight,"(32, 64)",2048,True
+Cok_Sinifli,agirlik_agi.0.bias,"(32,)",32,True
+Cok_Sinifli,agirlik_agi.2.weight,"(2, 32)",64,True
+Cok_Sinifli,agirlik_agi.2.bias,"(2,)",2,True
+Cok_Sinifli,siniflandirici.weight,"(7, 32)",224,True
+Cok_Sinifli,siniflandirici.bias,"(7,)",7,True

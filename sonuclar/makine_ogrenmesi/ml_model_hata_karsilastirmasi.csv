@@ -1,0 +1,9 @@
+﻿Siniflandirma,Hata_Grubu,Aciklama,Pencere_Sayisi,Oran
+Ikili,Iki_Model_Dogru,Her ikisi doğru,7127,0.9807348286775835
+Ikili,Yalniz_RF_Dogru,Yalnız RF doğru,18,0.0024769505985963946
+Ikili,Yalniz_XGB_Dogru,Yalnız XGB doğru,28,0.0038530342644832807
+Ikili,Iki_Model_Hatali,Her ikisi hatalı,94,0.012935186459336728
+Cok_Sinifli,Iki_Model_Dogru,Her ikisi doğru,7007,0.964221824686941
+Cok_Sinifli,Yalniz_RF_Dogru,Yalnız RF doğru,21,0.0028897756983624606
+Cok_Sinifli,Yalniz_XGB_Dogru,Yalnız XGB doğru,70,0.009632585661208202
+Cok_Sinifli,Iki_Model_Hatali,Her ikisi hatalı,169,0.023255813953488372

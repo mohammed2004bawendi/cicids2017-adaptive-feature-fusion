@@ -1,0 +1,59 @@
+{
+    "Tarih": "2026-12-17T17:26:21.554409",
+    "Proje": "Proje1a_CICIDS2017",
+    "Veri_Seti": "CICIDS2017",
+    "Trafik_Penceresi": 48473,
+    "Pencere_Uzunlugu": 32,
+    "Ozellik_Sayisi": 20,
+    "Train_Pencere": 33939,
+    "Validation_Pencere": 7267,
+    "Test_Pencere": 7267,
+    "Goruntu_Sayisi": 145419,
+    "Goruntu_Temsilleri": [
+        "RGB",
+        "GAF",
+        "RP"
+    ],
+    "Toplam_Model": 22,
+    "ML_Model": 4,
+    "CNN_Model": 6,
+    "Fusion_Model": 6,
+    "Katki_Model": 6,
+    "Test_Tahmin_Kaydi": 159874,
+    "Grafik_Sayisi": 194,
+    "Notebook_Dosya_Sayisi": 8,
+    "Model_Secim_Kilidi_Dosya_Sayisi": 0,
+    "Kontrol_Sayisi": 83,
+    "Basarili_Kontrol": 83,
+    "Basarisiz_Kontrol": 0,
+    "Uyarilar": [
+        "Model seçim kilidi dosyaları bulunamadı. Önceki notebook çıktıları ve seçim kayıtları ayrıca incelenmelidir.",
+        "Notebook kaydı kontrol edilmeli: 09_performans_degerlendirme.ipynb"
+    ],
+    "Bilimsel_Sonuclar": [
+        "CICIDS2017 veri setinden 48.473 adet 32 gözlemli trafik penceresi oluşturulmuştur.",
+        "Her trafik penceresi RGB, GAF ve RP olmak üzere üç görüntü temsiline dönüştürülmüştür.",
+        "İkili ve çok sınıflı sınıflandırma için toplam 22 model değerlendirilmiştir.",
+        "Test kümesinde en yüksek gözlenen Macro-F1 değerleri XGBoost modellerine aittir.",
+        "RGB, tek görüntü temsiline dayalı CNN modelleri arasında en yüksek test Macro-F1 değerlerini elde etmiştir.",
+        "Çok sınıflı sınıflandırmada Concatenation Fusion, RGB CNN modeline göre sınırlı bir Macro-F1 artışı sağlamıştır.",
+        "Adaptive Fusion ağırlıkları gerçek trafik kategorilerine göre farklı dağılımlar göstermiştir.",
+        "Çok sınıflı Adaptive Fusion modelinde PortScan pencerelerinde GAF, DDoS pencerelerinde RGB ve BENIGN pencerelerinde RP baskın ağırlık almıştır.",
+        "18 derin öğrenme modelinin yeniden üretilen sınıf tahminleri kayıtlı test tahminleriyle tamamen eşleşmiştir."
+    ],
+    "Sinirliliklar": [
+        "Bazı kaynak dosyalardaki zaman damgaları dakika hassasiyetindedir. Dakika içindeki gerçek olay sırası kesin olarak bilinmemektedir.",
+        "Zaman düzeltme ve kararlı sıralama yaklaşımı gerçek saniye bilgisi üretmez.",
+        "Gruplama ve oturum temelli kontroller ilişkili kayıtların kümeler arasında dağılmasını azaltmayı amaçlamaktadır; tüm olası bağımlılıkları ortadan kaldırdığı garanti edilemez.",
+        "Nadir saldırı kategorilerinin düşük test örneği sayısı genellenebilirliği sınırlandırmaktadır.",
+        "DoS alt türlerinin kümeler arasındaki dağılımı farklılık göstermektedir.",
+        "GAF ve RP dönüşümleri bazı özgün özellik bilgilerinin kaybına neden olabilir.",
+        "Bağımsız CNN özellik uzaylarının boyutları anlamsal olarak hizalanmış olmak zorunda değildir.",
+        "Adaptive Fusion ağırlıkları tek başına nedensel özellik katkısını kanıtlamaz.",
+        "Bazı adaptif modellerde bir görüntü kolunun aşırı baskın hale geldiği gözlenmiştir.",
+        "CPU ve GPU süreleri farklı donanım koşullarında ölçülmüştür.",
+        "Toplu tahmin süreleri tek pencerenin gerçek zamanlı gecikmesi değildir.",
+        "Test tahmin süreleri disk okuma ve görüntü dönüşüm maliyetini içermez."
+    ],
+    "Durum": "Kontroller başarılı; uyarılar mevcut"
+}

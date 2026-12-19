@@ -1,0 +1,7 @@
+﻿Siniflandirma,Agirlik_Yontemi,Minimum_Agirlik,Maksimum_Agirlik,Ortalama_Agirlik
+Ikili,Agirliksiz,1.0,1.0,1.0
+Ikili,Dengeli,0.8466969132423401,1.2210909128189087,1.0
+Ikili,Karekok_Dengeli,0.9239871501922607,1.1096242666244507,1.0
+Cok_Sinifli,Agirliksiz,1.0,1.0,1.0
+Cok_Sinifli,Dengeli,0.24191340804100037,269.3571472167969,1.0
+Cok_Sinifli,Karekok_Dengeli,0.6505151391029358,21.706594467163086,1.0

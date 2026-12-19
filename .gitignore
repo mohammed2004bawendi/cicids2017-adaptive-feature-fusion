@@ -1,0 +1,35 @@
+# Python / notebook caches
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Raw and generated data, archives, trained models
+/veriler/ham/
+/veriler/islenmis/
+/veriler/cnn_ozellikleri/
+/modeller/
+/kontrol_noktalari/
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.joblib
+*.ubj
+*.pkl
+*.pickle
+*.zip
+*.pcap
+*.pcapng
+# IP-bearing group identifiers: preserved locally, excluded from publication
+/sonuclar/veri_on_isleme/grup_etiket_dagilimi.parquet

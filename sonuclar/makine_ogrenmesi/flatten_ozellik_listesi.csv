@@ -1,0 +1,641 @@
+﻿Ozellik_Indeksi,Zaman_Indeksi,Orijinal_Ozellik,Flatten_Ozellik_Adi
+0,0,Total Fwd Packets,t00_Total Fwd Packets
+1,0,Total Backward Packets,t00_Total Backward Packets
+2,0,Total Length of Fwd Packets,t00_Total Length of Fwd Packets
+3,0,Total Length of Bwd Packets,t00_Total Length of Bwd Packets
+4,0,Packet Length Mean,t00_Packet Length Mean
+5,0,Packet Length Std,t00_Packet Length Std
+6,0,Flow Duration,t00_Flow Duration
+7,0,Flow IAT Mean,t00_Flow IAT Mean
+8,0,Flow IAT Std,t00_Flow IAT Std
+9,0,Flow IAT Max,t00_Flow IAT Max
+10,0,Fwd IAT Mean,t00_Fwd IAT Mean
+11,0,Bwd IAT Mean,t00_Bwd IAT Mean
+12,0,Protocol_TCP,t00_Protocol_TCP
+13,0,Protocol_UDP,t00_Protocol_UDP
+14,0,Protocol_Other,t00_Protocol_Other
+15,0,SYN Flag Count,t00_SYN Flag Count
+16,0,ACK Flag Count,t00_ACK Flag Count
+17,0,FIN Flag Count,t00_FIN Flag Count
+18,0,RST Flag Count,t00_RST Flag Count
+19,0,PSH Flag Count,t00_PSH Flag Count
+20,1,Total Fwd Packets,t01_Total Fwd Packets
+21,1,Total Backward Packets,t01_Total Backward Packets
+22,1,Total Length of Fwd Packets,t01_Total Length of Fwd Packets
+23,1,Total Length of Bwd Packets,t01_Total Length of Bwd Packets
+24,1,Packet Length Mean,t01_Packet Length Mean
+25,1,Packet Length Std,t01_Packet Length Std
+26,1,Flow Duration,t01_Flow Duration
+27,1,Flow IAT Mean,t01_Flow IAT Mean
+28,1,Flow IAT Std,t01_Flow IAT Std
+29,1,Flow IAT Max,t01_Flow IAT Max
+30,1,Fwd IAT Mean,t01_Fwd IAT Mean
+31,1,Bwd IAT Mean,t01_Bwd IAT Mean
+32,1,Protocol_TCP,t01_Protocol_TCP
+33,1,Protocol_UDP,t01_Protocol_UDP
+34,1,Protocol_Other,t01_Protocol_Other
+35,1,SYN Flag Count,t01_SYN Flag Count
+36,1,ACK Flag Count,t01_ACK Flag Count
+37,1,FIN Flag Count,t01_FIN Flag Count
+38,1,RST Flag Count,t01_RST Flag Count
+39,1,PSH Flag Count,t01_PSH Flag Count
+40,2,Total Fwd Packets,t02_Total Fwd Packets
+41,2,Total Backward Packets,t02_Total Backward Packets
+42,2,Total Length of Fwd Packets,t02_Total Length of Fwd Packets
+43,2,Total Length of Bwd Packets,t02_Total Length of Bwd Packets
+44,2,Packet Length Mean,t02_Packet Length Mean
+45,2,Packet Length Std,t02_Packet Length Std
+46,2,Flow Duration,t02_Flow Duration
+47,2,Flow IAT Mean,t02_Flow IAT Mean
+48,2,Flow IAT Std,t02_Flow IAT Std
+49,2,Flow IAT Max,t02_Flow IAT Max
+50,2,Fwd IAT Mean,t02_Fwd IAT Mean
+51,2,Bwd IAT Mean,t02_Bwd IAT Mean
+52,2,Protocol_TCP,t02_Protocol_TCP
+53,2,Protocol_UDP,t02_Protocol_UDP
+54,2,Protocol_Other,t02_Protocol_Other
+55,2,SYN Flag Count,t02_SYN Flag Count
+56,2,ACK Flag Count,t02_ACK Flag Count
+57,2,FIN Flag Count,t02_FIN Flag Count
+58,2,RST Flag Count,t02_RST Flag Count
+59,2,PSH Flag Count,t02_PSH Flag Count
+60,3,Total Fwd Packets,t03_Total Fwd Packets
+61,3,Total Backward Packets,t03_Total Backward Packets
+62,3,Total Length of Fwd Packets,t03_Total Length of Fwd Packets
+63,3,Total Length of Bwd Packets,t03_Total Length of Bwd Packets
+64,3,Packet Length Mean,t03_Packet Length Mean
+65,3,Packet Length Std,t03_Packet Length Std
+66,3,Flow Duration,t03_Flow Duration
+67,3,Flow IAT Mean,t03_Flow IAT Mean
+68,3,Flow IAT Std,t03_Flow IAT Std
+69,3,Flow IAT Max,t03_Flow IAT Max
+70,3,Fwd IAT Mean,t03_Fwd IAT Mean
+71,3,Bwd IAT Mean,t03_Bwd IAT Mean
+72,3,Protocol_TCP,t03_Protocol_TCP
+73,3,Protocol_UDP,t03_Protocol_UDP
+74,3,Protocol_Other,t03_Protocol_Other
+75,3,SYN Flag Count,t03_SYN Flag Count
+76,3,ACK Flag Count,t03_ACK Flag Count
+77,3,FIN Flag Count,t03_FIN Flag Count
+78,3,RST Flag Count,t03_RST Flag Count
+79,3,PSH Flag Count,t03_PSH Flag Count
+80,4,Total Fwd Packets,t04_Total Fwd Packets
+81,4,Total Backward Packets,t04_Total Backward Packets
+82,4,Total Length of Fwd Packets,t04_Total Length of Fwd Packets
+83,4,Total Length of Bwd Packets,t04_Total Length of Bwd Packets
+84,4,Packet Length Mean,t04_Packet Length Mean
+85,4,Packet Length Std,t04_Packet Length Std
+86,4,Flow Duration,t04_Flow Duration
+87,4,Flow IAT Mean,t04_Flow IAT Mean
+88,4,Flow IAT Std,t04_Flow IAT Std
+89,4,Flow IAT Max,t04_Flow IAT Max
+90,4,Fwd IAT Mean,t04_Fwd IAT Mean
+91,4,Bwd IAT Mean,t04_Bwd IAT Mean
+92,4,Protocol_TCP,t04_Protocol_TCP
+93,4,Protocol_UDP,t04_Protocol_UDP
+94,4,Protocol_Other,t04_Protocol_Other
+95,4,SYN Flag Count,t04_SYN Flag Count
+96,4,ACK Flag Count,t04_ACK Flag Count
+97,4,FIN Flag Count,t04_FIN Flag Count
+98,4,RST Flag Count,t04_RST Flag Count
+99,4,PSH Flag Count,t04_PSH Flag Count
+100,5,Total Fwd Packets,t05_Total Fwd Packets
+101,5,Total Backward Packets,t05_Total Backward Packets
+102,5,Total Length of Fwd Packets,t05_Total Length of Fwd Packets
+103,5,Total Length of Bwd Packets,t05_Total Length of Bwd Packets
+104,5,Packet Length Mean,t05_Packet Length Mean
+105,5,Packet Length Std,t05_Packet Length Std
+106,5,Flow Duration,t05_Flow Duration
+107,5,Flow IAT Mean,t05_Flow IAT Mean
+108,5,Flow IAT Std,t05_Flow IAT Std
+109,5,Flow IAT Max,t05_Flow IAT Max
+110,5,Fwd IAT Mean,t05_Fwd IAT Mean
+111,5,Bwd IAT Mean,t05_Bwd IAT Mean
+112,5,Protocol_TCP,t05_Protocol_TCP
+113,5,Protocol_UDP,t05_Protocol_UDP
+114,5,Protocol_Other,t05_Protocol_Other
+115,5,SYN Flag Count,t05_SYN Flag Count
+116,5,ACK Flag Count,t05_ACK Flag Count
+117,5,FIN Flag Count,t05_FIN Flag Count
+118,5,RST Flag Count,t05_RST Flag Count
+119,5,PSH Flag Count,t05_PSH Flag Count
+120,6,Total Fwd Packets,t06_Total Fwd Packets
+121,6,Total Backward Packets,t06_Total Backward Packets
+122,6,Total Length of Fwd Packets,t06_Total Length of Fwd Packets
+123,6,Total Length of Bwd Packets,t06_Total Length of Bwd Packets
+124,6,Packet Length Mean,t06_Packet Length Mean
+125,6,Packet Length Std,t06_Packet Length Std
+126,6,Flow Duration,t06_Flow Duration
+127,6,Flow IAT Mean,t06_Flow IAT Mean
+128,6,Flow IAT Std,t06_Flow IAT Std
+129,6,Flow IAT Max,t06_Flow IAT Max
+130,6,Fwd IAT Mean,t06_Fwd IAT Mean
+131,6,Bwd IAT Mean,t06_Bwd IAT Mean
+132,6,Protocol_TCP,t06_Protocol_TCP
+133,6,Protocol_UDP,t06_Protocol_UDP
+134,6,Protocol_Other,t06_Protocol_Other
+135,6,SYN Flag Count,t06_SYN Flag Count
+136,6,ACK Flag Count,t06_ACK Flag Count
+137,6,FIN Flag Count,t06_FIN Flag Count
+138,6,RST Flag Count,t06_RST Flag Count
+139,6,PSH Flag Count,t06_PSH Flag Count
+140,7,Total Fwd Packets,t07_Total Fwd Packets
+141,7,Total Backward Packets,t07_Total Backward Packets
+142,7,Total Length of Fwd Packets,t07_Total Length of Fwd Packets
+143,7,Total Length of Bwd Packets,t07_Total Length of Bwd Packets
+144,7,Packet Length Mean,t07_Packet Length Mean
+145,7,Packet Length Std,t07_Packet Length Std
+146,7,Flow Duration,t07_Flow Duration
+147,7,Flow IAT Mean,t07_Flow IAT Mean
+148,7,Flow IAT Std,t07_Flow IAT Std
+149,7,Flow IAT Max,t07_Flow IAT Max
+150,7,Fwd IAT Mean,t07_Fwd IAT Mean
+151,7,Bwd IAT Mean,t07_Bwd IAT Mean
+152,7,Protocol_TCP,t07_Protocol_TCP
+153,7,Protocol_UDP,t07_Protocol_UDP
+154,7,Protocol_Other,t07_Protocol_Other
+155,7,SYN Flag Count,t07_SYN Flag Count
+156,7,ACK Flag Count,t07_ACK Flag Count
+157,7,FIN Flag Count,t07_FIN Flag Count
+158,7,RST Flag Count,t07_RST Flag Count
+159,7,PSH Flag Count,t07_PSH Flag Count
+160,8,Total Fwd Packets,t08_Total Fwd Packets
+161,8,Total Backward Packets,t08_Total Backward Packets
+162,8,Total Length of Fwd Packets,t08_Total Length of Fwd Packets
+163,8,Total Length of Bwd Packets,t08_Total Length of Bwd Packets
+164,8,Packet Length Mean,t08_Packet Length Mean
+165,8,Packet Length Std,t08_Packet Length Std
+166,8,Flow Duration,t08_Flow Duration
+167,8,Flow IAT Mean,t08_Flow IAT Mean
+168,8,Flow IAT Std,t08_Flow IAT Std
+169,8,Flow IAT Max,t08_Flow IAT Max
+170,8,Fwd IAT Mean,t08_Fwd IAT Mean
+171,8,Bwd IAT Mean,t08_Bwd IAT Mean
+172,8,Protocol_TCP,t08_Protocol_TCP
+173,8,Protocol_UDP,t08_Protocol_UDP
+174,8,Protocol_Other,t08_Protocol_Other
+175,8,SYN Flag Count,t08_SYN Flag Count
+176,8,ACK Flag Count,t08_ACK Flag Count
+177,8,FIN Flag Count,t08_FIN Flag Count
+178,8,RST Flag Count,t08_RST Flag Count
+179,8,PSH Flag Count,t08_PSH Flag Count
+180,9,Total Fwd Packets,t09_Total Fwd Packets
+181,9,Total Backward Packets,t09_Total Backward Packets
+182,9,Total Length of Fwd Packets,t09_Total Length of Fwd Packets
+183,9,Total Length of Bwd Packets,t09_Total Length of Bwd Packets
+184,9,Packet Length Mean,t09_Packet Length Mean
+185,9,Packet Length Std,t09_Packet Length Std
+186,9,Flow Duration,t09_Flow Duration
+187,9,Flow IAT Mean,t09_Flow IAT Mean
+188,9,Flow IAT Std,t09_Flow IAT Std
+189,9,Flow IAT Max,t09_Flow IAT Max
+190,9,Fwd IAT Mean,t09_Fwd IAT Mean
+191,9,Bwd IAT Mean,t09_Bwd IAT Mean
+192,9,Protocol_TCP,t09_Protocol_TCP
+193,9,Protocol_UDP,t09_Protocol_UDP
+194,9,Protocol_Other,t09_Protocol_Other
+195,9,SYN Flag Count,t09_SYN Flag Count
+196,9,ACK Flag Count,t09_ACK Flag Count
+197,9,FIN Flag Count,t09_FIN Flag Count
+198,9,RST Flag Count,t09_RST Flag Count
+199,9,PSH Flag Count,t09_PSH Flag Count
+200,10,Total Fwd Packets,t10_Total Fwd Packets
+201,10,Total Backward Packets,t10_Total Backward Packets
+202,10,Total Length of Fwd Packets,t10_Total Length of Fwd Packets
+203,10,Total Length of Bwd Packets,t10_Total Length of Bwd Packets
+204,10,Packet Length Mean,t10_Packet Length Mean
+205,10,Packet Length Std,t10_Packet Length Std
+206,10,Flow Duration,t10_Flow Duration
+207,10,Flow IAT Mean,t10_Flow IAT Mean
+208,10,Flow IAT Std,t10_Flow IAT Std
+209,10,Flow IAT Max,t10_Flow IAT Max
+210,10,Fwd IAT Mean,t10_Fwd IAT Mean
+211,10,Bwd IAT Mean,t10_Bwd IAT Mean
+212,10,Protocol_TCP,t10_Protocol_TCP
+213,10,Protocol_UDP,t10_Protocol_UDP
+214,10,Protocol_Other,t10_Protocol_Other
+215,10,SYN Flag Count,t10_SYN Flag Count
+216,10,ACK Flag Count,t10_ACK Flag Count
+217,10,FIN Flag Count,t10_FIN Flag Count
+218,10,RST Flag Count,t10_RST Flag Count
+219,10,PSH Flag Count,t10_PSH Flag Count
+220,11,Total Fwd Packets,t11_Total Fwd Packets
+221,11,Total Backward Packets,t11_Total Backward Packets
+222,11,Total Length of Fwd Packets,t11_Total Length of Fwd Packets
+223,11,Total Length of Bwd Packets,t11_Total Length of Bwd Packets
+224,11,Packet Length Mean,t11_Packet Length Mean
+225,11,Packet Length Std,t11_Packet Length Std
+226,11,Flow Duration,t11_Flow Duration
+227,11,Flow IAT Mean,t11_Flow IAT Mean
+228,11,Flow IAT Std,t11_Flow IAT Std
+229,11,Flow IAT Max,t11_Flow IAT Max
+230,11,Fwd IAT Mean,t11_Fwd IAT Mean
+231,11,Bwd IAT Mean,t11_Bwd IAT Mean
+232,11,Protocol_TCP,t11_Protocol_TCP
+233,11,Protocol_UDP,t11_Protocol_UDP
+234,11,Protocol_Other,t11_Protocol_Other
+235,11,SYN Flag Count,t11_SYN Flag Count
+236,11,ACK Flag Count,t11_ACK Flag Count
+237,11,FIN Flag Count,t11_FIN Flag Count
+238,11,RST Flag Count,t11_RST Flag Count
+239,11,PSH Flag Count,t11_PSH Flag Count
+240,12,Total Fwd Packets,t12_Total Fwd Packets
+241,12,Total Backward Packets,t12_Total Backward Packets
+242,12,Total Length of Fwd Packets,t12_Total Length of Fwd Packets
+243,12,Total Length of Bwd Packets,t12_Total Length of Bwd Packets
+244,12,Packet Length Mean,t12_Packet Length Mean
+245,12,Packet Length Std,t12_Packet Length Std
+246,12,Flow Duration,t12_Flow Duration
+247,12,Flow IAT Mean,t12_Flow IAT Mean
+248,12,Flow IAT Std,t12_Flow IAT Std
+249,12,Flow IAT Max,t12_Flow IAT Max
+250,12,Fwd IAT Mean,t12_Fwd IAT Mean
+251,12,Bwd IAT Mean,t12_Bwd IAT Mean
+252,12,Protocol_TCP,t12_Protocol_TCP
+253,12,Protocol_UDP,t12_Protocol_UDP
+254,12,Protocol_Other,t12_Protocol_Other
+255,12,SYN Flag Count,t12_SYN Flag Count
+256,12,ACK Flag Count,t12_ACK Flag Count
+257,12,FIN Flag Count,t12_FIN Flag Count
+258,12,RST Flag Count,t12_RST Flag Count
+259,12,PSH Flag Count,t12_PSH Flag Count
+260,13,Total Fwd Packets,t13_Total Fwd Packets
+261,13,Total Backward Packets,t13_Total Backward Packets
+262,13,Total Length of Fwd Packets,t13_Total Length of Fwd Packets
+263,13,Total Length of Bwd Packets,t13_Total Length of Bwd Packets
+264,13,Packet Length Mean,t13_Packet Length Mean
+265,13,Packet Length Std,t13_Packet Length Std
+266,13,Flow Duration,t13_Flow Duration
+267,13,Flow IAT Mean,t13_Flow IAT Mean
+268,13,Flow IAT Std,t13_Flow IAT Std
+269,13,Flow IAT Max,t13_Flow IAT Max
+270,13,Fwd IAT Mean,t13_Fwd IAT Mean
+271,13,Bwd IAT Mean,t13_Bwd IAT Mean
+272,13,Protocol_TCP,t13_Protocol_TCP
+273,13,Protocol_UDP,t13_Protocol_UDP
+274,13,Protocol_Other,t13_Protocol_Other
+275,13,SYN Flag Count,t13_SYN Flag Count
+276,13,ACK Flag Count,t13_ACK Flag Count
+277,13,FIN Flag Count,t13_FIN Flag Count
+278,13,RST Flag Count,t13_RST Flag Count
+279,13,PSH Flag Count,t13_PSH Flag Count
+280,14,Total Fwd Packets,t14_Total Fwd Packets
+281,14,Total Backward Packets,t14_Total Backward Packets
+282,14,Total Length of Fwd Packets,t14_Total Length of Fwd Packets
+283,14,Total Length of Bwd Packets,t14_Total Length of Bwd Packets
+284,14,Packet Length Mean,t14_Packet Length Mean
+285,14,Packet Length Std,t14_Packet Length Std
+286,14,Flow Duration,t14_Flow Duration
+287,14,Flow IAT Mean,t14_Flow IAT Mean
+288,14,Flow IAT Std,t14_Flow IAT Std
+289,14,Flow IAT Max,t14_Flow IAT Max
+290,14,Fwd IAT Mean,t14_Fwd IAT Mean
+291,14,Bwd IAT Mean,t14_Bwd IAT Mean
+292,14,Protocol_TCP,t14_Protocol_TCP
+293,14,Protocol_UDP,t14_Protocol_UDP
+294,14,Protocol_Other,t14_Protocol_Other
+295,14,SYN Flag Count,t14_SYN Flag Count
+296,14,ACK Flag Count,t14_ACK Flag Count
+297,14,FIN Flag Count,t14_FIN Flag Count
+298,14,RST Flag Count,t14_RST Flag Count
+299,14,PSH Flag Count,t14_PSH Flag Count
+300,15,Total Fwd Packets,t15_Total Fwd Packets
+301,15,Total Backward Packets,t15_Total Backward Packets
+302,15,Total Length of Fwd Packets,t15_Total Length of Fwd Packets
+303,15,Total Length of Bwd Packets,t15_Total Length of Bwd Packets
+304,15,Packet Length Mean,t15_Packet Length Mean
+305,15,Packet Length Std,t15_Packet Length Std
+306,15,Flow Duration,t15_Flow Duration
+307,15,Flow IAT Mean,t15_Flow IAT Mean
+308,15,Flow IAT Std,t15_Flow IAT Std
+309,15,Flow IAT Max,t15_Flow IAT Max
+310,15,Fwd IAT Mean,t15_Fwd IAT Mean
+311,15,Bwd IAT Mean,t15_Bwd IAT Mean
+312,15,Protocol_TCP,t15_Protocol_TCP
+313,15,Protocol_UDP,t15_Protocol_UDP
+314,15,Protocol_Other,t15_Protocol_Other
+315,15,SYN Flag Count,t15_SYN Flag Count
+316,15,ACK Flag Count,t15_ACK Flag Count
+317,15,FIN Flag Count,t15_FIN Flag Count
+318,15,RST Flag Count,t15_RST Flag Count
+319,15,PSH Flag Count,t15_PSH Flag Count
+320,16,Total Fwd Packets,t16_Total Fwd Packets
+321,16,Total Backward Packets,t16_Total Backward Packets
+322,16,Total Length of Fwd Packets,t16_Total Length of Fwd Packets
+323,16,Total Length of Bwd Packets,t16_Total Length of Bwd Packets
+324,16,Packet Length Mean,t16_Packet Length Mean
+325,16,Packet Length Std,t16_Packet Length Std
+326,16,Flow Duration,t16_Flow Duration
+327,16,Flow IAT Mean,t16_Flow IAT Mean
+328,16,Flow IAT Std,t16_Flow IAT Std
+329,16,Flow IAT Max,t16_Flow IAT Max
+330,16,Fwd IAT Mean,t16_Fwd IAT Mean
+331,16,Bwd IAT Mean,t16_Bwd IAT Mean
+332,16,Protocol_TCP,t16_Protocol_TCP
+333,16,Protocol_UDP,t16_Protocol_UDP
+334,16,Protocol_Other,t16_Protocol_Other
+335,16,SYN Flag Count,t16_SYN Flag Count
+336,16,ACK Flag Count,t16_ACK Flag Count
+337,16,FIN Flag Count,t16_FIN Flag Count
+338,16,RST Flag Count,t16_RST Flag Count
+339,16,PSH Flag Count,t16_PSH Flag Count
+340,17,Total Fwd Packets,t17_Total Fwd Packets
+341,17,Total Backward Packets,t17_Total Backward Packets
+342,17,Total Length of Fwd Packets,t17_Total Length of Fwd Packets
+343,17,Total Length of Bwd Packets,t17_Total Length of Bwd Packets
+344,17,Packet Length Mean,t17_Packet Length Mean
+345,17,Packet Length Std,t17_Packet Length Std
+346,17,Flow Duration,t17_Flow Duration
+347,17,Flow IAT Mean,t17_Flow IAT Mean
+348,17,Flow IAT Std,t17_Flow IAT Std
+349,17,Flow IAT Max,t17_Flow IAT Max
+350,17,Fwd IAT Mean,t17_Fwd IAT Mean
+351,17,Bwd IAT Mean,t17_Bwd IAT Mean
+352,17,Protocol_TCP,t17_Protocol_TCP
+353,17,Protocol_UDP,t17_Protocol_UDP
+354,17,Protocol_Other,t17_Protocol_Other
+355,17,SYN Flag Count,t17_SYN Flag Count
+356,17,ACK Flag Count,t17_ACK Flag Count
+357,17,FIN Flag Count,t17_FIN Flag Count
+358,17,RST Flag Count,t17_RST Flag Count
+359,17,PSH Flag Count,t17_PSH Flag Count
+360,18,Total Fwd Packets,t18_Total Fwd Packets
+361,18,Total Backward Packets,t18_Total Backward Packets
+362,18,Total Length of Fwd Packets,t18_Total Length of Fwd Packets
+363,18,Total Length of Bwd Packets,t18_Total Length of Bwd Packets
+364,18,Packet Length Mean,t18_Packet Length Mean
+365,18,Packet Length Std,t18_Packet Length Std
+366,18,Flow Duration,t18_Flow Duration
+367,18,Flow IAT Mean,t18_Flow IAT Mean
+368,18,Flow IAT Std,t18_Flow IAT Std
+369,18,Flow IAT Max,t18_Flow IAT Max
+370,18,Fwd IAT Mean,t18_Fwd IAT Mean
+371,18,Bwd IAT Mean,t18_Bwd IAT Mean
+372,18,Protocol_TCP,t18_Protocol_TCP
+373,18,Protocol_UDP,t18_Protocol_UDP
+374,18,Protocol_Other,t18_Protocol_Other
+375,18,SYN Flag Count,t18_SYN Flag Count
+376,18,ACK Flag Count,t18_ACK Flag Count
+377,18,FIN Flag Count,t18_FIN Flag Count
+378,18,RST Flag Count,t18_RST Flag Count
+379,18,PSH Flag Count,t18_PSH Flag Count
+380,19,Total Fwd Packets,t19_Total Fwd Packets
+381,19,Total Backward Packets,t19_Total Backward Packets
+382,19,Total Length of Fwd Packets,t19_Total Length of Fwd Packets
+383,19,Total Length of Bwd Packets,t19_Total Length of Bwd Packets
+384,19,Packet Length Mean,t19_Packet Length Mean
+385,19,Packet Length Std,t19_Packet Length Std
+386,19,Flow Duration,t19_Flow Duration
+387,19,Flow IAT Mean,t19_Flow IAT Mean
+388,19,Flow IAT Std,t19_Flow IAT Std
+389,19,Flow IAT Max,t19_Flow IAT Max
+390,19,Fwd IAT Mean,t19_Fwd IAT Mean
+391,19,Bwd IAT Mean,t19_Bwd IAT Mean
+392,19,Protocol_TCP,t19_Protocol_TCP
+393,19,Protocol_UDP,t19_Protocol_UDP
+394,19,Protocol_Other,t19_Protocol_Other
+395,19,SYN Flag Count,t19_SYN Flag Count
+396,19,ACK Flag Count,t19_ACK Flag Count
+397,19,FIN Flag Count,t19_FIN Flag Count
+398,19,RST Flag Count,t19_RST Flag Count
+399,19,PSH Flag Count,t19_PSH Flag Count
+400,20,Total Fwd Packets,t20_Total Fwd Packets
+401,20,Total Backward Packets,t20_Total Backward Packets
+402,20,Total Length of Fwd Packets,t20_Total Length of Fwd Packets
+403,20,Total Length of Bwd Packets,t20_Total Length of Bwd Packets
+404,20,Packet Length Mean,t20_Packet Length Mean
+405,20,Packet Length Std,t20_Packet Length Std
+406,20,Flow Duration,t20_Flow Duration
+407,20,Flow IAT Mean,t20_Flow IAT Mean
+408,20,Flow IAT Std,t20_Flow IAT Std
+409,20,Flow IAT Max,t20_Flow IAT Max
+410,20,Fwd IAT Mean,t20_Fwd IAT Mean
+411,20,Bwd IAT Mean,t20_Bwd IAT Mean
+412,20,Protocol_TCP,t20_Protocol_TCP
+413,20,Protocol_UDP,t20_Protocol_UDP
+414,20,Protocol_Other,t20_Protocol_Other
+415,20,SYN Flag Count,t20_SYN Flag Count
+416,20,ACK Flag Count,t20_ACK Flag Count
+417,20,FIN Flag Count,t20_FIN Flag Count
+418,20,RST Flag Count,t20_RST Flag Count
+419,20,PSH Flag Count,t20_PSH Flag Count
+420,21,Total Fwd Packets,t21_Total Fwd Packets
+421,21,Total Backward Packets,t21_Total Backward Packets
+422,21,Total Length of Fwd Packets,t21_Total Length of Fwd Packets
+423,21,Total Length of Bwd Packets,t21_Total Length of Bwd Packets
+424,21,Packet Length Mean,t21_Packet Length Mean
+425,21,Packet Length Std,t21_Packet Length Std
+426,21,Flow Duration,t21_Flow Duration
+427,21,Flow IAT Mean,t21_Flow IAT Mean
+428,21,Flow IAT Std,t21_Flow IAT Std
+429,21,Flow IAT Max,t21_Flow IAT Max
+430,21,Fwd IAT Mean,t21_Fwd IAT Mean
+431,21,Bwd IAT Mean,t21_Bwd IAT Mean
+432,21,Protocol_TCP,t21_Protocol_TCP
+433,21,Protocol_UDP,t21_Protocol_UDP
+434,21,Protocol_Other,t21_Protocol_Other
+435,21,SYN Flag Count,t21_SYN Flag Count
+436,21,ACK Flag Count,t21_ACK Flag Count
+437,21,FIN Flag Count,t21_FIN Flag Count
+438,21,RST Flag Count,t21_RST Flag Count
+439,21,PSH Flag Count,t21_PSH Flag Count
+440,22,Total Fwd Packets,t22_Total Fwd Packets
+441,22,Total Backward Packets,t22_Total Backward Packets
+442,22,Total Length of Fwd Packets,t22_Total Length of Fwd Packets
+443,22,Total Length of Bwd Packets,t22_Total Length of Bwd Packets
+444,22,Packet Length Mean,t22_Packet Length Mean
+445,22,Packet Length Std,t22_Packet Length Std
+446,22,Flow Duration,t22_Flow Duration
+447,22,Flow IAT Mean,t22_Flow IAT Mean
+448,22,Flow IAT Std,t22_Flow IAT Std
+449,22,Flow IAT Max,t22_Flow IAT Max
+450,22,Fwd IAT Mean,t22_Fwd IAT Mean
+451,22,Bwd IAT Mean,t22_Bwd IAT Mean
+452,22,Protocol_TCP,t22_Protocol_TCP
+453,22,Protocol_UDP,t22_Protocol_UDP
+454,22,Protocol_Other,t22_Protocol_Other
+455,22,SYN Flag Count,t22_SYN Flag Count
+456,22,ACK Flag Count,t22_ACK Flag Count
+457,22,FIN Flag Count,t22_FIN Flag Count
+458,22,RST Flag Count,t22_RST Flag Count
+459,22,PSH Flag Count,t22_PSH Flag Count
+460,23,Total Fwd Packets,t23_Total Fwd Packets
+461,23,Total Backward Packets,t23_Total Backward Packets
+462,23,Total Length of Fwd Packets,t23_Total Length of Fwd Packets
+463,23,Total Length of Bwd Packets,t23_Total Length of Bwd Packets
+464,23,Packet Length Mean,t23_Packet Length Mean
+465,23,Packet Length Std,t23_Packet Length Std
+466,23,Flow Duration,t23_Flow Duration
+467,23,Flow IAT Mean,t23_Flow IAT Mean
+468,23,Flow IAT Std,t23_Flow IAT Std
+469,23,Flow IAT Max,t23_Flow IAT Max
+470,23,Fwd IAT Mean,t23_Fwd IAT Mean
+471,23,Bwd IAT Mean,t23_Bwd IAT Mean
+472,23,Protocol_TCP,t23_Protocol_TCP
+473,23,Protocol_UDP,t23_Protocol_UDP
+474,23,Protocol_Other,t23_Protocol_Other
+475,23,SYN Flag Count,t23_SYN Flag Count
+476,23,ACK Flag Count,t23_ACK Flag Count
+477,23,FIN Flag Count,t23_FIN Flag Count
+478,23,RST Flag Count,t23_RST Flag Count
+479,23,PSH Flag Count,t23_PSH Flag Count
+480,24,Total Fwd Packets,t24_Total Fwd Packets
+481,24,Total Backward Packets,t24_Total Backward Packets
+482,24,Total Length of Fwd Packets,t24_Total Length of Fwd Packets
+483,24,Total Length of Bwd Packets,t24_Total Length of Bwd Packets
+484,24,Packet Length Mean,t24_Packet Length Mean
+485,24,Packet Length Std,t24_Packet Length Std
+486,24,Flow Duration,t24_Flow Duration
+487,24,Flow IAT Mean,t24_Flow IAT Mean
+488,24,Flow IAT Std,t24_Flow IAT Std
+489,24,Flow IAT Max,t24_Flow IAT Max
+490,24,Fwd IAT Mean,t24_Fwd IAT Mean
+491,24,Bwd IAT Mean,t24_Bwd IAT Mean
+492,24,Protocol_TCP,t24_Protocol_TCP
+493,24,Protocol_UDP,t24_Protocol_UDP
+494,24,Protocol_Other,t24_Protocol_Other
+495,24,SYN Flag Count,t24_SYN Flag Count
+496,24,ACK Flag Count,t24_ACK Flag Count
+497,24,FIN Flag Count,t24_FIN Flag Count
+498,24,RST Flag Count,t24_RST Flag Count
+499,24,PSH Flag Count,t24_PSH Flag Count
+500,25,Total Fwd Packets,t25_Total Fwd Packets
+501,25,Total Backward Packets,t25_Total Backward Packets
+502,25,Total Length of Fwd Packets,t25_Total Length of Fwd Packets
+503,25,Total Length of Bwd Packets,t25_Total Length of Bwd Packets
+504,25,Packet Length Mean,t25_Packet Length Mean
+505,25,Packet Length Std,t25_Packet Length Std
+506,25,Flow Duration,t25_Flow Duration
+507,25,Flow IAT Mean,t25_Flow IAT Mean
+508,25,Flow IAT Std,t25_Flow IAT Std
+509,25,Flow IAT Max,t25_Flow IAT Max
+510,25,Fwd IAT Mean,t25_Fwd IAT Mean
+511,25,Bwd IAT Mean,t25_Bwd IAT Mean
+512,25,Protocol_TCP,t25_Protocol_TCP
+513,25,Protocol_UDP,t25_Protocol_UDP
+514,25,Protocol_Other,t25_Protocol_Other
+515,25,SYN Flag Count,t25_SYN Flag Count
+516,25,ACK Flag Count,t25_ACK Flag Count
+517,25,FIN Flag Count,t25_FIN Flag Count
+518,25,RST Flag Count,t25_RST Flag Count
+519,25,PSH Flag Count,t25_PSH Flag Count
+520,26,Total Fwd Packets,t26_Total Fwd Packets
+521,26,Total Backward Packets,t26_Total Backward Packets
+522,26,Total Length of Fwd Packets,t26_Total Length of Fwd Packets
+523,26,Total Length of Bwd Packets,t26_Total Length of Bwd Packets
+524,26,Packet Length Mean,t26_Packet Length Mean
+525,26,Packet Length Std,t26_Packet Length Std
+526,26,Flow Duration,t26_Flow Duration
+527,26,Flow IAT Mean,t26_Flow IAT Mean
+528,26,Flow IAT Std,t26_Flow IAT Std
+529,26,Flow IAT Max,t26_Flow IAT Max
+530,26,Fwd IAT Mean,t26_Fwd IAT Mean
+531,26,Bwd IAT Mean,t26_Bwd IAT Mean
+532,26,Protocol_TCP,t26_Protocol_TCP
+533,26,Protocol_UDP,t26_Protocol_UDP
+534,26,Protocol_Other,t26_Protocol_Other
+535,26,SYN Flag Count,t26_SYN Flag Count
+536,26,ACK Flag Count,t26_ACK Flag Count
+537,26,FIN Flag Count,t26_FIN Flag Count
+538,26,RST Flag Count,t26_RST Flag Count
+539,26,PSH Flag Count,t26_PSH Flag Count
+540,27,Total Fwd Packets,t27_Total Fwd Packets
+541,27,Total Backward Packets,t27_Total Backward Packets
+542,27,Total Length of Fwd Packets,t27_Total Length of Fwd Packets
+543,27,Total Length of Bwd Packets,t27_Total Length of Bwd Packets
+544,27,Packet Length Mean,t27_Packet Length Mean
+545,27,Packet Length Std,t27_Packet Length Std
+546,27,Flow Duration,t27_Flow Duration
+547,27,Flow IAT Mean,t27_Flow IAT Mean
+548,27,Flow IAT Std,t27_Flow IAT Std
+549,27,Flow IAT Max,t27_Flow IAT Max
+550,27,Fwd IAT Mean,t27_Fwd IAT Mean
+551,27,Bwd IAT Mean,t27_Bwd IAT Mean
+552,27,Protocol_TCP,t27_Protocol_TCP
+553,27,Protocol_UDP,t27_Protocol_UDP
+554,27,Protocol_Other,t27_Protocol_Other
+555,27,SYN Flag Count,t27_SYN Flag Count
+556,27,ACK Flag Count,t27_ACK Flag Count
+557,27,FIN Flag Count,t27_FIN Flag Count
+558,27,RST Flag Count,t27_RST Flag Count
+559,27,PSH Flag Count,t27_PSH Flag Count
+560,28,Total Fwd Packets,t28_Total Fwd Packets
+561,28,Total Backward Packets,t28_Total Backward Packets
+562,28,Total Length of Fwd Packets,t28_Total Length of Fwd Packets
+563,28,Total Length of Bwd Packets,t28_Total Length of Bwd Packets
+564,28,Packet Length Mean,t28_Packet Length Mean
+565,28,Packet Length Std,t28_Packet Length Std
+566,28,Flow Duration,t28_Flow Duration
+567,28,Flow IAT Mean,t28_Flow IAT Mean
+568,28,Flow IAT Std,t28_Flow IAT Std
+569,28,Flow IAT Max,t28_Flow IAT Max
+570,28,Fwd IAT Mean,t28_Fwd IAT Mean
+571,28,Bwd IAT Mean,t28_Bwd IAT Mean
+572,28,Protocol_TCP,t28_Protocol_TCP
+573,28,Protocol_UDP,t28_Protocol_UDP
+574,28,Protocol_Other,t28_Protocol_Other
+575,28,SYN Flag Count,t28_SYN Flag Count
+576,28,ACK Flag Count,t28_ACK Flag Count
+577,28,FIN Flag Count,t28_FIN Flag Count
+578,28,RST Flag Count,t28_RST Flag Count
+579,28,PSH Flag Count,t28_PSH Flag Count
+580,29,Total Fwd Packets,t29_Total Fwd Packets
+581,29,Total Backward Packets,t29_Total Backward Packets
+582,29,Total Length of Fwd Packets,t29_Total Length of Fwd Packets
+583,29,Total Length of Bwd Packets,t29_Total Length of Bwd Packets
+584,29,Packet Length Mean,t29_Packet Length Mean
+585,29,Packet Length Std,t29_Packet Length Std
+586,29,Flow Duration,t29_Flow Duration
+587,29,Flow IAT Mean,t29_Flow IAT Mean
+588,29,Flow IAT Std,t29_Flow IAT Std
+589,29,Flow IAT Max,t29_Flow IAT Max
+590,29,Fwd IAT Mean,t29_Fwd IAT Mean
+591,29,Bwd IAT Mean,t29_Bwd IAT Mean
+592,29,Protocol_TCP,t29_Protocol_TCP
+593,29,Protocol_UDP,t29_Protocol_UDP
+594,29,Protocol_Other,t29_Protocol_Other
+595,29,SYN Flag Count,t29_SYN Flag Count
+596,29,ACK Flag Count,t29_ACK Flag Count
+597,29,FIN Flag Count,t29_FIN Flag Count
+598,29,RST Flag Count,t29_RST Flag Count
+599,29,PSH Flag Count,t29_PSH Flag Count
+600,30,Total Fwd Packets,t30_Total Fwd Packets
+601,30,Total Backward Packets,t30_Total Backward Packets
+602,30,Total Length of Fwd Packets,t30_Total Length of Fwd Packets
+603,30,Total Length of Bwd Packets,t30_Total Length of Bwd Packets
+604,30,Packet Length Mean,t30_Packet Length Mean
+605,30,Packet Length Std,t30_Packet Length Std
+606,30,Flow Duration,t30_Flow Duration
+607,30,Flow IAT Mean,t30_Flow IAT Mean
+608,30,Flow IAT Std,t30_Flow IAT Std
+609,30,Flow IAT Max,t30_Flow IAT Max
+610,30,Fwd IAT Mean,t30_Fwd IAT Mean
+611,30,Bwd IAT Mean,t30_Bwd IAT Mean
+612,30,Protocol_TCP,t30_Protocol_TCP
+613,30,Protocol_UDP,t30_Protocol_UDP
+614,30,Protocol_Other,t30_Protocol_Other
+615,30,SYN Flag Count,t30_SYN Flag Count
+616,30,ACK Flag Count,t30_ACK Flag Count
+617,30,FIN Flag Count,t30_FIN Flag Count
+618,30,RST Flag Count,t30_RST Flag Count
+619,30,PSH Flag Count,t30_PSH Flag Count
+620,31,Total Fwd Packets,t31_Total Fwd Packets
+621,31,Total Backward Packets,t31_Total Backward Packets
+622,31,Total Length of Fwd Packets,t31_Total Length of Fwd Packets
+623,31,Total Length of Bwd Packets,t31_Total Length of Bwd Packets
+624,31,Packet Length Mean,t31_Packet Length Mean
+625,31,Packet Length Std,t31_Packet Length Std
+626,31,Flow Duration,t31_Flow Duration
+627,31,Flow IAT Mean,t31_Flow IAT Mean
+628,31,Flow IAT Std,t31_Flow IAT Std
+629,31,Flow IAT Max,t31_Flow IAT Max
+630,31,Fwd IAT Mean,t31_Fwd IAT Mean
+631,31,Bwd IAT Mean,t31_Bwd IAT Mean
+632,31,Protocol_TCP,t31_Protocol_TCP
+633,31,Protocol_UDP,t31_Protocol_UDP
+634,31,Protocol_Other,t31_Protocol_Other
+635,31,SYN Flag Count,t31_SYN Flag Count
+636,31,ACK Flag Count,t31_ACK Flag Count
+637,31,FIN Flag Count,t31_FIN Flag Count
+638,31,RST Flag Count,t31_RST Flag Count
+639,31,PSH Flag Count,t31_PSH Flag Count

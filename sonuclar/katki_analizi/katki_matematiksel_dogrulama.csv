@@ -1,0 +1,7 @@
+﻿Siniflandirma,Kombinasyon,Kontrol_Ornek_Sayisi,Egitilebilir_Parametre,Tek_Ornek_Kontrolu,Maksimum_Agirlik_Toplam_Hatasi,Maksimum_Fuzyon_Hatasi,Giris_Boyutu_Kontrolu,ReLU_Kontrolu,Softmax_Kontrolu,Agirlik_Toplami_Kontrolu,Agirlikli_Toplam_Kontrolu,Siniflandirici_Kontrolu,Olasilik_Kontrolu,Gradyan_Kontrolu,Toplam_Gradyan_Normu,Parametre_Degismedi
+Ikili,RGB_GAF,32,2212,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,3.04609564971808,True
+Ikili,RGB_RP,32,2212,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,2.6897579558254283,True
+Ikili,GAF_RP,32,2212,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,2.108412961322799,True
+Cok_Sinifli,RGB_GAF,112,2377,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,1.0181853306637347,True
+Cok_Sinifli,RGB_RP,112,2377,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,2.1878470741471245,True
+Cok_Sinifli,GAF_RP,112,2377,True,5.960464477539063e-08,0.0,True,True,True,True,True,True,True,True,2.238491827613836,True

@@ -1,0 +1,68 @@
+{
+    "egitim_ozeti": {
+        "Model": "RGB_CNN",
+        "Siniflandirma": "Cok_Sinifli",
+        "En_Iyi_Epoch": 26,
+        "Tamamlanan_Epoch": 30,
+        "Durma_Nedeni": "Maksimum_Epoch",
+        "Egitim_Suresi_Saniye": 121.80964644300093,
+        "En_Iyi_Validation_Macro_F1": 0.8802490643189783,
+        "Toplam_Parametre": 70887,
+        "Model_Dosyasi": "rgb_cnn_cok_sinifli.pt",
+        "Model_SHA256": "fd8544eb41e488345a289443924bb71c30128b8ce4dabf8fe220aba034b2e2e5",
+        "Model_Dosya_Boyutu_MiB": 0.2754201889038086
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.9333975505710748,
+        "Precision": 0.9185190443056828,
+        "Recall": 0.8676581642672486,
+        "F1": 0.8802490643189783,
+        "Macro_F1": 0.8802490643189783,
+        "Weighted_F1": 0.9340562202355209,
+        "Balanced_Accuracy": 0.8676581642672486,
+        "FPR": 0.07047970479704797,
+        "Macro_FPR": 0.014658678423413595,
+        "Saldiri_Recall": 0.9675148890092041,
+        "TN": 5038,
+        "FP": 382,
+        "FN": 60,
+        "TP": 1787,
+        "Dogru_Tahmin": 6783,
+        "Hatali_Tahmin": 484,
+        "Loss": 0.3233242630958557
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Yontem": "RGB",
+        "Siniflandirma": "Cok_Sinifli",
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Botnet",
+            "Brute Force",
+            "DDoS",
+            "DoS",
+            "PortScan",
+            "Web Attack"
+        ],
+        "Giris_Kanali": 3,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Patience": 8,
+        "Optimizer": "Adam",
+        "Loss": "CrossEntropyLoss",
+        "Agirlik_Yontemi": "Karekok_Dengeli",
+        "Sinif_Agirliklari": [
+            0.6505151987075806,
+            21.706594467163086,
+            5.343794345855713,
+            1.7172499895095825,
+            1.0715768337249756,
+            1.618163824081421,
+            10.232586860656738
+        ],
+        "Seed": 42,
+        "Manifesto_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+        "Mimari_SHA256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+    }
+}

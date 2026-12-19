@@ -1,0 +1,48 @@
+{
+    "Mimari_Dosyasi": "yardimci_kodlar/fuzyon_mimarisi.py",
+    "Mimari_SHA256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+    "Kol_Sirasi": [
+        "RGB",
+        "GAF",
+        "RP"
+    ],
+    "Kol_Sayisi": 3,
+    "Kol_Basina_Ozellik": 32,
+    "Concatenation": {
+        "Giris_Boyutu": 96,
+        "Cikis_Boyutu": 96,
+        "Islem": "Dogrudan birlestirme"
+    },
+    "Equal_Weight": {
+        "Giris_Boyutu": 96,
+        "Cikis_Boyutu": 32,
+        "Agirliklar": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333333
+        ],
+        "Islem": "Agirlikli toplam"
+    },
+    "Adaptive": {
+        "Giris_Boyutu": 96,
+        "Gizli_Katman": 32,
+        "Aktivasyon": "ReLU",
+        "Agirlik_Cikis_Boyutu": 3,
+        "Agirlik_Aktivasyonu": "Softmax",
+        "Agirlik_Toplamı": 1,
+        "Ornek_Bazli_Agirlik": true,
+        "Cikis_Boyutu": 32,
+        "Islem": "Ogrenilebilir agirlikli toplam"
+    },
+    "Siniflandirici": "Linear",
+    "Siniflandirici_Cikisi": "Logits",
+    "Olasilik_Fonksiyonu": "Softmax",
+    "Ikili_Sinif_Sayisi": 2,
+    "Cok_Sinifli_Sinif_Sayisi": 7,
+    "CNN_Agirliklari_Donduruldu": true,
+    "Olcekleme": "Train tabanlı kol RMS",
+    "Iki_Kollu_Fuzyon_Destegi": true,
+    "Optimizer_Adimi_Uygulandi": false,
+    "Gercek_Model_Egitimi": false,
+    "Test_Kullanildi": false
+}

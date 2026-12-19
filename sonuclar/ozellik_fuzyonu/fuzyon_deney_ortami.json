@@ -1,0 +1,12 @@
+{
+    "Python": "3.13.18",
+    "NumPy": "2.4.6",
+    "Pandas": "2.2.3",
+    "PyTorch": "2.14.1+cu130",
+    "CUDA": "13.0",
+    "GPU": "Tesla T4",
+    "GPU_Bellek_GiB": 14.56,
+    "RAM_GiB": 12.67,
+    "Cihaz": "cuda",
+    "Hassasiyet": "Float32"
+}

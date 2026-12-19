@@ -1,0 +1,10 @@
+﻿Temsil,Veri_Kumesi,Goruntu_Sayisi,Matris_Boyutu,Dosya_Boyutu_MiB,Dosya
+RGB,train,33939,"(33939, 32, 32, 3)",397.7227783203125,veriler/goruntuler/rgb/rgb_train.npy
+RGB,validation,7267,"(7267, 32, 32, 3)",85.1602783203125,veriler/goruntuler/rgb/rgb_validation.npy
+RGB,test,7267,"(7267, 32, 32, 3)",85.1602783203125,veriler/goruntuler/rgb/rgb_test.npy
+GAF,train,33939,"(33939, 32, 32, 1)",132.5743408203125,veriler/goruntuler/gaf/gaf_train.npy
+GAF,validation,7267,"(7267, 32, 32, 1)",28.3868408203125,veriler/goruntuler/gaf/gaf_validation.npy
+GAF,test,7267,"(7267, 32, 32, 1)",28.3868408203125,veriler/goruntuler/gaf/gaf_test.npy
+RP,train,33939,"(33939, 32, 32, 1)",132.5743408203125,veriler/goruntuler/rp/rp_train.npy
+RP,validation,7267,"(7267, 32, 32, 1)",28.3868408203125,veriler/goruntuler/rp/rp_validation.npy
+RP,test,7267,"(7267, 32, 32, 1)",28.3868408203125,veriler/goruntuler/rp/rp_test.npy

@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Pencere_Sayisi,Pencere_Uzunlugu,Ozellik_Sayisi,Matris_Boyutu,Veri_Tipi,Minimum_Deger,Maksimum_Deger,Bellek_MB
+Train,33939,32,20,"(33939, 32, 20)",float32,0.0,1.0,82.86
+Validation,7267,32,20,"(7267, 32, 20)",float32,0.0,1.0,17.74
+Test,7267,32,20,"(7267, 32, 20)",float32,0.0,1.0,17.74

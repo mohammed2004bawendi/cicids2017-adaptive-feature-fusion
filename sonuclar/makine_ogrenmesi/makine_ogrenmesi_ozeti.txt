@@ -1,0 +1,161 @@
+PROJE 1a - CICIDS2017
+MAKİNE ÖĞRENMESİ DENEY VE SONUÇ ÖZETİ
+=================================================================
+
+1. DENEY TASARIMI
+
+Veri kümesi: CICIDS2017
+Trafik penceresi uzunluğu: 32 kayıt
+Ortak özellik sayısı: 20
+Model girdi boyutu: 640
+Toplam pencere sayısı: 48.473
+Eğitim penceresi: 33.939
+Doğrulama penceresi: 7.267
+Test penceresi: 7.267
+İkili sınıf sayısı: 2
+Çok sınıflı kategori sayısı: 7
+Toplam aday model sayısı: 16
+Seçilen nihai model sayısı: 4
+Model seçim ölçütü: Validation Macro F1
+Rastgele tohum: 42
+Eğitim cihazı: CPU
+
+2. NİHAİ MODEL PERFORMANSLARI
+
+-----------------------------------------------------------------
+Model: Random_Forest
+Sınıflandırma: Ikili
+Seçilen aday: 4
+Ağırlık yöntemi: Karekok_Dengeli
+Validation Accuracy: %99.8211
+Validation Macro F1: %99.7639
+Test Accuracy: %98.3212
+Test Precision: %99.6711
+Test Recall: %91.1278
+Test F1: %95.2082
+Test Macro F1: %97.0952
+Test FPR: %0.0674
+Saldırı tespit oranı: %91.1278
+Doğru tahmin: 7145
+Hatalı tahmin: 122
+Eğitim süresi: 27.2081 sn
+Test tahmin süresi: 0.288103 sn
+Model dosya boyutu: 2.1957 MiB
+
+-----------------------------------------------------------------
+Model: XGBoost
+Sınıflandırma: Ikili
+Seçilen aday: 4
+Ağırlık yöntemi: Karekok_Dengeli
+Validation Accuracy: %99.7798
+Validation Macro F1: %99.7093
+Test Accuracy: %98.4588
+Test Precision: %99.4318
+Test Recall: %92.1053
+Test F1: %95.6284
+Test Macro F1: %97.3464
+Test FPR: %0.1179
+Saldırı tespit oranı: %92.1053
+Doğru tahmin: 7155
+Hatalı tahmin: 112
+Eğitim süresi: 20.6028 sn
+Test tahmin süresi: 0.132590 sn
+Model dosya boyutu: 0.1332 MiB
+
+-----------------------------------------------------------------
+Model: Random_Forest
+Sınıflandırma: Cok_Sinifli
+Seçilen aday: 3
+Ağırlık yöntemi: Karekok_Dengeli
+Validation Accuracy: %97.7157
+Validation Macro F1: %84.6054
+Test Accuracy: %96.7112
+Test Precision: %99.4472
+Test Recall: %89.3299
+Test F1: %92.3194
+Test Macro F1: %92.3194
+Test FPR: %0.0000
+Saldırı tespit oranı: %82.0301
+Doğru tahmin: 7028
+Hatalı tahmin: 239
+Eğitim süresi: 17.7399 sn
+Test tahmin süresi: 0.268538 sn
+Model dosya boyutu: 1.8264 MiB
+
+-----------------------------------------------------------------
+Model: XGBoost
+Sınıflandırma: Cok_Sinifli
+Seçilen aday: 4
+Ağırlık yöntemi: Karekok_Dengeli
+Validation Accuracy: %98.7478
+Validation Macro F1: %92.2570
+Test Accuracy: %97.3854
+Test Precision: %98.0579
+Test Recall: %91.4198
+Test F1: %93.5758
+Test Macro F1: %93.5758
+Test FPR: %0.0337
+Saldırı tespit oranı: %87.4436
+Doğru tahmin: 7077
+Hatalı tahmin: 190
+Eğitim süresi: 120.5612 sn
+Test tahmin süresi: 0.248197 sn
+Model dosya boyutu: 0.5793 MiB
+
+3. BİLİMSEL BULGULAR
+
+1. CICIDS2017 GeneratedLabelledFlows sürümü kullanılmıştır.
+2. Makine öğrenmesi modellerine her biri 32 kayıt ve 20 özellik içeren trafik pencereleri verilmiştir.
+3. 32 × 20 boyutundaki matrisler 640 boyutlu vektörlere dönüştürülmüştür. Flatten işleminin tersine çevrilebilirliği doğrulanmıştır.
+4. Görüntü tabanlı modellerle aynı trafik pencereleri, etiketler ve veri bölümleri kullanılmıştır.
+5. Model girdilerine IP adresleri, zaman damgaları ve akış kimlikleri doğrudan eklenmemiştir.
+6. Sınıf ağırlıkları yalnızca eğitim kümesinden hesaplanmıştır.
+7. Model seçiminde doğrulama kümesindeki Macro F1-score esas alınmıştır.
+8. Dört nihai modelin tamamında seçilen ağırlık yöntemi Karekok_Dengeli olmuştur.
+9. Random Forest ikili sınıflandırmada doğrulama kümesinde daha yüksek Macro F1 elde etmiştir.
+10. XGBoost, seçilen modeller arasında test kümesinde hem ikili hem çok sınıflı sınıflandırmada daha yüksek Macro F1 elde etmiştir.
+11. Eğitim ve değerlendirme kümeleri arasında orijinal saldırı alt türlerinin dağılımı farklıdır.
+12. DoS GoldenEye ve DoS slowloris eğitim kümesinde bulunmamaktadır.
+13. Eğitimde görülmeyen alt türler test kümesinde 303 pencere içermektedir. Bu sayı 353 DoS penceresinin %85.84'sine karşılık gelmektedir.
+14. DoS alt türleri arasındaki dağılım kayması, DoS sınıfındaki düşük başarının olası nedenlerinden biridir. Tek neden olduğu kanıtlanmamıştır.
+15. Botnet sınıfında eğitim örneği sayısı 18, doğrulama örneği sayısı 4 ve test örneği sayısı 3'tür. Bu sınıfın test başarısı genellenebilirlik için yeterli kanıt değildir.
+16. Web Attack sınıfında da örnek sayısı sınırlıdır.
+17. Random Forest çok sınıflı modelinin test kümesindeki sıfır yanlış alarm oranı, 239 saldırı penceresinin normal trafik olarak sınıflandırıldığı gerçeği ile birlikte değerlendirilmelidir.
+18. İki geleneksel modelin ortak hatalı pencere sayısı ikili sınıflandırmada 94, çok sınıflı sınıflandırmada 169'dur.
+19. Ortak hatalar sonraki görüntü tabanlı modellerle yalnızca nihai değerlendirme aşamasında karşılaştırılacaktır.
+20. Test kümesi geleneksel modellerin eğitiminde veya model seçiminde kullanılmamıştır.
+21. Test sonuçlarına göre veri bölme, normalizasyon veya model parametreleri değiştirilmemiştir.
+22. Test sonuçları sonraki modellerin hiperparametre seçiminde kullanılmamalıdır.
+
+4. ÇALIŞMANIN SINIRLILIKLARI
+
+1. Veri kümesindeki zaman damgalarının büyük bölümü dakika hassasiyetindedir. Aynı dakika içindeki gerçek kayıt sırası kesin olarak bilinmemektedir.
+2. Oturum ve zaman bloğu temelli veri bölme uygulanmıştır. Bu kontroller tüm olası veri sızıntısı türlerinin bulunmadığını kanıtlamaz.
+3. Sınıf dengesizliği ve saldırı alt türlerinin kümeler arasındaki farklı dağılımları model performansını etkileyebilir.
+4. Bazı nadir orijinal saldırı türleri geçerli 32 kayıtlı trafik pencerelerinde temsil edilememiştir.
+5. Yalnızca CICIDS2017 veri kümesi üzerinde değerlendirme yapılmıştır. Bağımsız bir dış veri kümesi üzerinde doğrulama yapılmamıştır.
+6. Tahmin süreleri CPU üzerinde, ısınma sonrasında yapılan beş tekrarın medyanı olarak ölçülmüştür.
+7. Pencere başına tahmin süresi, toplu işlem süresinden hesaplanan ortalama süredir; tek pencere gecikmesini ifade etmez.
+8. Ölçülen tahmin sürelerine ham veri okuma, trafik penceresi oluşturma ve normalizasyon işlemleri dahil değildir.
+9. CPU üzerinde ölçülen süreler, GPU üzerinde ölçülecek CNN süreleriyle donanım farkı belirtilmeden karşılaştırılmamalıdır.
+
+5. HESAPLAMA MALİYETİ
+
+Toplam aday eğitim süresi: 567.24 saniye
+Seçilen dört modelin eğitim süreleri toplamı: 186.11 saniye
+
+6. METRİK TANIMLARI
+
+İkili sınıflandırmada Precision, Recall ve F1 saldırı sınıfı için hesaplanmıştır.
+Çok sınıflı sınıflandırmada Precision, Recall ve F1 makro ortalamadır.
+Macro F1, sınıf bazlı F1 değerlerinin aritmetik ortalamasıdır.
+Genel FPR, normal trafik pencerelerinin saldırı olarak tahmin edilme oranıdır.
+FNR, saldırı pencerelerinin normal trafik olarak tahmin edilme oranıdır.
+Saldırı tespit oranı, doğru saldırı kategorisi tahmin oranından farklıdır.
+
+7. SONRAKİ AŞAMA
+
+RGB, GAF ve RP görüntülerinin CNN modelleriyle sınıflandırılması.
+Geleneksel makine öğrenmesi sonuçları karşılaştırma referansı olarak sabitlenmiştir.
+
+Durum: TAMAMLANDI

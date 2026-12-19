@@ -1,0 +1,7 @@
+﻿Yontem,Siniflandirma,Kol_Sayisi,Kol_Basina_Ozellik,Giris_Boyutu,Fuzyon_Cikis_Boyutu,Sinif_Sayisi,Agirlik_Agi_Parametre,Siniflandirici_Parametre,Toplam_Egitilebilir_Parametre,Ileri_Gecis,Geri_Yayilim,Softmax_Kontrolu,Agirlik_Kontrolu,Dinamik_Agirlik_Kontrolu,Agirlik_Agi_Gradyan_Normu,CNN_Agirliklari_Donduruldu
+Concatenation,Ikili,3,32,96,96,2,0,194,194,Başarılı,Başarılı,Başarılı,Uygulanmaz,Uygulanmaz,0.0,True
+Equal_Weight,Ikili,3,32,96,32,2,0,66,66,Başarılı,Başarılı,Başarılı,Başarılı,Sabit ağırlık,0.0,True
+Adaptive,Ikili,3,32,96,32,2,3203,66,3269,Başarılı,Başarılı,Başarılı,Başarılı,Başarılı,27.10450229048729,True
+Concatenation,Cok_Sinifli,3,32,96,96,7,0,679,679,Başarılı,Başarılı,Başarılı,Uygulanmaz,Uygulanmaz,0.0,True
+Equal_Weight,Cok_Sinifli,3,32,96,32,7,0,231,231,Başarılı,Başarılı,Başarılı,Başarılı,Sabit ağırlık,0.0,True
+Adaptive,Cok_Sinifli,3,32,96,32,7,3203,231,3434,Başarılı,Başarılı,Başarılı,Başarılı,Başarılı,4.529907524585724,True

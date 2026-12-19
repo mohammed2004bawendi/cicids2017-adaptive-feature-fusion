@@ -1,0 +1,36 @@
+{
+    "Model": "adaptive_rgb_gaf_katki_ikili",
+    "Siniflandirma": "Ikili",
+    "Kombinasyon": "RGB_GAF",
+    "Kol_Sirasi": [
+        "RGB",
+        "GAF"
+    ],
+    "En_Iyi_Epoch": 9,
+    "Tamamlanan_Epoch": 17,
+    "Durma_Nedeni": "Early_Stopping",
+    "Egitim_Suresi_Saniye": 48.60262273000001,
+    "En_Iyi_Validation_Macro_F1": 0.9310584756743683,
+    "Toplam_Egitilebilir_Parametre": 2212,
+    "CNN_Agirliklari_Donduruldu": true,
+    "Test_Kullanildi": false,
+    "Model_Dosyasi": "adaptive_rgb_gaf_katki_ikili.pt",
+    "Model_SHA256": "3b93d383d77228cdde0dbbf4da290c60ca9d1b5ea92964f73bee18af074c16f6",
+    "Validation_Tahmin_SHA256": "0060a97194fe521e99b6a41bd2bd3d77e4d80030f2f41ddff227f258e0d05f28",
+    "Validation_Metrikleri": {
+        "Accuracy": 0.9445438282647585,
+        "Precision": 0.8272892112420671,
+        "Recall": 0.9880887926367081,
+        "F1": 0.9005674808783617,
+        "Macro_F1": 0.9310584756743683,
+        "Weighted_F1": 0.9460501262050044,
+        "Balanced_Accuracy": 0.9588967948423393,
+        "FPR": 0.07029520295202953,
+        "Saldiri_Recall": 0.9880887926367081,
+        "TN": 5039,
+        "FP": 381,
+        "FN": 22,
+        "TP": 1825,
+        "Hatali_Tahmin": 403
+    }
+}

@@ -1,0 +1,27 @@
+﻿Model,Model_Grubu,Siniflandirma,Egitim_Suresi_Saniye,Cihaz,Olcum_Kapsami,Kaynak_Dosya,Yontem
+"Random Forest
+İkili",ML,Ikili,27.208145945999945,CPU,Seçilen ML modelinin eğitimi,ml_hesaplama_maliyeti.csv,
+"XGBoost
+İkili",ML,Ikili,20.602816234999977,CPU,Seçilen ML modelinin eğitimi,ml_hesaplama_maliyeti.csv,
+"Random Forest
+Çok Sınıflı",ML,Cok_Sinifli,17.739891216999922,CPU,Seçilen ML modelinin eğitimi,ml_hesaplama_maliyeti.csv,
+"XGBoost
+Çok Sınıflı",ML,Cok_Sinifli,120.56115964800006,CPU,Seçilen ML modelinin eğitimi,ml_hesaplama_maliyeti.csv,
+RGB_CNN,CNN,Ikili,58.18517525499942,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,RGB
+GAF_CNN,CNN,Ikili,101.42158280999934,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,GAF
+RP_CNN,CNN,Ikili,46.3874523949994,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,RP
+RGB_CNN,CNN,Cok_Sinifli,121.80964644300091,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,RGB
+GAF_CNN,CNN,Cok_Sinifli,115.19144607400084,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,GAF
+RP_CNN,CNN,Cok_Sinifli,88.19578340199905,GPU,CNN eğitimi ve epoch doğrulaması,cnn_nihai_validation_sonuclari.csv,RP
+Concatenation_Fusion,Fusion,Ikili,38.91057168300017,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Concatenation
+Equal_Weight_Fusion,Fusion,Ikili,42.64289106299975,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Equal_Weight
+Adaptive_Fusion,Fusion,Ikili,39.13082707600006,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Adaptive
+Concatenation_Fusion,Fusion,Cok_Sinifli,57.72811649000005,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Concatenation
+Equal_Weight_Fusion,Fusion,Cok_Sinifli,51.87920736600154,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Equal_Weight
+Adaptive_Fusion,Fusion,Cok_Sinifli,70.92476137500034,GPU,Dondurulmuş CNN özellikleriyle füzyon başlığı,fuzyon_nihai_validation_sonuclari.csv,Adaptive
+adaptive_rgb_gaf_katki_ikili,Katki,Ikili,48.60262273000001,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,
+adaptive_rgb_rp_katki_ikili,Katki,Ikili,42.63580731699994,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,
+adaptive_gaf_rp_katki_ikili,Katki,Ikili,79.00917604399979,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,
+adaptive_rgb_gaf_katki_cok_sinifli,Katki,Cok_Sinifli,45.84462727899995,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,
+adaptive_rgb_rp_katki_cok_sinifli,Katki,Cok_Sinifli,44.108772730000055,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,
+adaptive_gaf_rp_katki_cok_sinifli,Katki,Cok_Sinifli,81.77218357399988,GPU,Dondurulmuş CNN özellikleriyle iki kollu başlık,katki_nihai_validation_sonuclari.csv,

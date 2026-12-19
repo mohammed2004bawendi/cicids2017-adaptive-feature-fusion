@@ -1,0 +1,13 @@
+﻿Siniflandirma,Veri_Kumesi,Yontem,Pencere_Sayisi,Ozellik_Boyutu,SHA256_Kontrolu,Kimlik_Kontrolu,Etiket_Kontrolu
+Ikili,Train,RGB,33939,32,Başarılı,Başarılı,Başarılı
+Ikili,Train,GAF,33939,32,Başarılı,Başarılı,Başarılı
+Ikili,Train,RP,33939,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Train,RGB,33939,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Train,GAF,33939,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Train,RP,33939,32,Başarılı,Başarılı,Başarılı
+Ikili,Validation,RGB,7267,32,Başarılı,Başarılı,Başarılı
+Ikili,Validation,GAF,7267,32,Başarılı,Başarılı,Başarılı
+Ikili,Validation,RP,7267,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Validation,RGB,7267,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Validation,GAF,7267,32,Başarılı,Başarılı,Başarılı
+Cok_Sinifli,Validation,RP,7267,32,Başarılı,Başarılı,Başarılı

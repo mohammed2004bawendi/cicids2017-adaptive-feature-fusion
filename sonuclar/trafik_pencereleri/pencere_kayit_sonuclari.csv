@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Pencere_Sayisi,Matris_Boyutu,Dosya_Sayisi,Toplam_Boyut_MiB,SHA256_Kontrolu,Kayit_Kontrolu
+Train,33939,"(33939, 32, 20)",5,94.15,Başarılı,Başarılı
+Validation,7267,"(7267, 32, 20)",5,20.18,Başarılı,Başarılı
+Test,7267,"(7267, 32, 20)",5,20.19,Başarılı,Başarılı

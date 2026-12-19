@@ -1,0 +1,8 @@
+﻿Kategori,Veri_Kumesi,Matris_Indeksi,Pencere_ID,Dosya_Adi
+BENIGN,Train,0,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX_502,rgb_ornek_0.png
+Botnet,Train,8297,Friday-WorkingHours-Morning.pcap_ISCX_10842,rgb_ornek_1.png
+Brute Force,Train,18747,Tuesday-WorkingHours.pcap_ISCX_9058,rgb_ornek_2.png
+DDoS,Train,6,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX_2262,rgb_ornek_3.png
+DoS,Train,23579,Wednesday-workingHours.pcap_ISCX_9534,rgb_ornek_4.png
+PortScan,Train,3983,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX_2780,rgb_ornek_5.png
+Web Attack,Train,17342,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX_4167,rgb_ornek_6.png

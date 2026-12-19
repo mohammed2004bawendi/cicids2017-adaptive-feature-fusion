@@ -1,0 +1,15 @@
+{
+    "durum": "Tamamlandı",
+    "model_sayisi": 4,
+    "model_basina_test_pencere_sayisi": 7267,
+    "toplam_model_tahmini": 29068,
+    "test_ile_egitim": false,
+    "test_ile_model_secimi": false,
+    "model_secim_kilidi": "model_secim_kilidi.json",
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "tahmin_suresi_yontemi": "Isınma sonrası 5 tekrarın medyanı",
+    "tahmin_suresi_kapsami": "predict_proba ve argmax; dosya okuma hariç",
+    "tahmin_cihazi": "CPU",
+    "pencere_eslesmesi": true,
+    "kaydedilen_tahmin_kontrolu": true
+}

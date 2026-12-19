@@ -1,0 +1,7 @@
+﻿Yontem,Siniflandirma,Giris_Boyutu,Fuzyon_Cikis_Boyutu,Sinif_Sayisi,CNN_Agirliklari_Donduruldu,Maksimum_Epoch,Batch_Size
+Concatenation,Ikili,96,96,2,True,30,32
+Equal_Weight,Ikili,96,32,2,True,30,32
+Adaptive,Ikili,96,32,2,True,30,32
+Concatenation,Cok_Sinifli,96,96,7,True,30,32
+Equal_Weight,Cok_Sinifli,96,32,7,True,30,32
+Adaptive,Cok_Sinifli,96,32,7,True,30,32

@@ -1,0 +1,31 @@
+{
+    "Ozellik_Boyutu": 32,
+    "Veri_Tipi": "float32",
+    "Yontemler": [
+        "RGB",
+        "GAF",
+        "RP"
+    ],
+    "Siniflandirma_Gorevleri": [
+        "Ikili",
+        "Cok_Sinifli"
+    ],
+    "Kullanilan_Kumeler": [
+        "Train",
+        "Validation"
+    ],
+    "Dosya_Sayisi": 12,
+    "Toplam_Ozellik_Vektoru": 247236,
+    "NPZ_Alanlari": [
+        "X",
+        "y",
+        "pencere_id"
+    ],
+    "Model_Agirliklari_Donduruldu": true,
+    "Yeniden_Egitim": false,
+    "Ozellik_Normalizasyonu": false,
+    "Pencere_Sirasi_Korundu": true,
+    "Test_Ozellikleri_Cikarildi": false,
+    "Model_Secim_Kilidi_SHA256": "27dd4d72ed01872a4242b8f3c230b2f8183a242e390549ddd008fd1b06614b97",
+    "Goruntu_Manifestosu_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b"
+}

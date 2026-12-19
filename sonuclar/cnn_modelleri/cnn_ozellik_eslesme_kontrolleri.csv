@@ -1,0 +1,5 @@
+﻿Siniflandirma,Veri_Kumesi,Pencere_Sayisi,RGB_GAF_RP_Eslesmesi,Etiket_Eslesmesi
+Ikili,Train,33939,Başarılı,Başarılı
+Ikili,Validation,7267,Başarılı,Başarılı
+Cok_Sinifli,Train,33939,Başarılı,Başarılı
+Cok_Sinifli,Validation,7267,Başarılı,Başarılı

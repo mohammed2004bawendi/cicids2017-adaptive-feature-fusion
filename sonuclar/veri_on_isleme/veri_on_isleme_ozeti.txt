@@ -1,0 +1,66 @@
+CICIDS2017 VERİ ÖN İŞLEME ÖZETİ
+========================================
+
+Veri seti: CICIDS2017 GeneratedLabelledFlows
+Ham kayıt sayısı: 3119345
+Etiketli ham kayıt sayısı: 2830743
+Temiz kayıt sayısı: 2827562
+Orijinal sınıf sayısı: 15
+Model özellik sayısı: 20
+
+Gruplama:
+Çift yönlü IP çifti ve 5 dakikalık zaman blokları.
+Oturum tabanlı veri bölme kontrolü ve optimizasyonu.
+
+Oturum boşluk eşiği: 60 saniye
+Pencere uzunluğu: 32
+Pencere örtüşmesi: %0
+
+Başlangıç aday pencere sayısı: 54295
+Nihai pencere sayısı: 48473
+Nihai kayıt sayısı: 1551136
+
+Eğitim pencereleri: 33939
+Doğrulama pencereleri: 7267
+Test pencereleri: 7267
+
+Eğitim oranı: %70.02
+Doğrulama oranı: %14.99
+Test oranı: %14.99
+
+Normalizasyon: Min-Max [0, 1]
+Parametre öğrenme kümesi: Yalnızca Train
+Eğitim kayıt sayısı: 1086048
+
+Kümeler arası ortak oturum: 0
+Ortak sayısal pencere özeti: 0
+
+SINIRLILIKLAR
+----------------------------------------
+
+1. Zaman damgalarının hassasiyeti dosyalar arasında
+   farklılık göstermektedir.
+
+2. Eşit zaman damgalarında orijinal kayıt sırası
+   korunmuştur. Gerçek dakika içi sıra kesin olarak
+   bilinmemektedir.
+
+3. Saat düzeltmesi kayıt saatlerine dayalı bir
+   varsayım içermektedir.
+
+4. Oturum tanımı saldırı kampanyalarının tamamen
+   bağımsız olduğunu garanti etmemektedir.
+
+5. Heartbleed, Infiltration ve SQL Injection
+   sınıfları nihai pencerelerde temsil edilmemektedir.
+
+6. Botnet kategorisinin test örneği sayısı düşüktür.
+
+7. Birden fazla saldırı türü içeren pencereler
+   kullanılmamıştır. Normal trafik ile tek saldırı
+   türü içeren pencereler saldırı olarak etiketlenmiştir.
+
+8. Sayısal olarak aynı pencereler ayrıca incelenmiştir.
+
+9. Veri bölme oranları pencere sayıları üzerinden
+   hesaplanmıştır.

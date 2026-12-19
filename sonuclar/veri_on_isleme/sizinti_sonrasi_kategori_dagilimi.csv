@@ -1,0 +1,8 @@
+﻿Kategori,Train,Validation,Test,Toplam
+BENIGN,6054,512,561,7127
+Botnet,18,4,3,25
+Brute Force,282,44,34,360
+DDoS,1072,0,257,1329
+DoS,0,0,0,0
+PortScan,3148,1263,261,4672
+Web Attack,0,0,0,0

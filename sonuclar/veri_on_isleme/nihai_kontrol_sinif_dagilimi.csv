@@ -1,0 +1,8 @@
+﻿Kategori,Train,Validation,Test
+BENIGN,20042,5420,5937
+Botnet,18,4,3
+Brute Force,297,105,32
+DDoS,2876,184,633
+DoS,7386,197,353
+PortScan,3239,1342,294
+Web Attack,81,15,15

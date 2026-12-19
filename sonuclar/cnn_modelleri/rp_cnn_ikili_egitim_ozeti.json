@@ -1,0 +1,58 @@
+{
+    "egitim_ozeti": {
+        "Model": "RP_CNN",
+        "Siniflandirma": "Ikili",
+        "En_Iyi_Epoch": 3,
+        "Tamamlanan_Epoch": 11,
+        "Durma_Nedeni": "Early_Stopping",
+        "Egitim_Suresi_Saniye": 46.3874523949994,
+        "En_Iyi_Validation_Macro_F1": 0.8791241180900978,
+        "Toplam_Parametre": 70434,
+        "Model_Dosyasi": "rp_cnn_ikili.pt",
+        "Model_SHA256": "32e94788aa31ca626600584d07d44492290020460c33831ae5b8375ac8a08a76",
+        "Model_Dosya_Boyutu_MiB": 0.2734346389770508
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.903674143387918,
+        "Precision": 0.7673659673659674,
+        "Recall": 0.8911748781808337,
+        "F1": 0.8246492985971944,
+        "Macro_F1": 0.8791241180900978,
+        "Weighted_F1": 0.9059080082852462,
+        "Balanced_Accuracy": 0.8995542287583136,
+        "FPR": 0.09206642066420664,
+        "Macro_FPR": 0.10044577124168644,
+        "Saldiri_Recall": 0.8911748781808337,
+        "TN": 4921,
+        "FP": 499,
+        "FN": 201,
+        "TP": 1646,
+        "Dogru_Tahmin": 6567,
+        "Hatali_Tahmin": 700,
+        "Loss": 0.2408115714788437
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Yontem": "RP",
+        "Siniflandirma": "Ikili",
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Saldırı"
+        ],
+        "Giris_Kanali": 1,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Patience": 8,
+        "Optimizer": "Adam",
+        "Loss": "CrossEntropyLoss",
+        "Agirlik_Yontemi": "Karekok_Dengeli",
+        "Sinif_Agirliklari": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "Seed": 42,
+        "Manifesto_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+        "Mimari_SHA256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+    }
+}

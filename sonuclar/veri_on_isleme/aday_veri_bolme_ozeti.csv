@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Aday Pencere Sayısı,Oran (%),Hedef Oran (%),Blok Sayısı
+Train,38463,70.84,70.0,272
+Validation,7983,14.7,15.0,114
+Test,7849,14.46,15.0,104

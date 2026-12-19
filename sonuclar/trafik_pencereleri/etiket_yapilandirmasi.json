@@ -1,0 +1,24 @@
+{
+    "ikili_siniflandirma": {
+        "sinif_sayisi": 2,
+        "etiket_esleme": {
+            "BENIGN": 0,
+            "Saldırı": 1
+        }
+    },
+    "cok_sinifli_siniflandirma": {
+        "sinif_sayisi": 7,
+        "etiket_esleme": {
+            "BENIGN": 0,
+            "Botnet": 1,
+            "Brute Force": 2,
+            "DDoS": 3,
+            "DoS": 4,
+            "PortScan": 5,
+            "Web Attack": 6
+        }
+    },
+    "etiket_veri_tipi": "int64",
+    "benign_etiketi": 0,
+    "yeniden_ornekleme": false
+}

@@ -1,0 +1,17 @@
+{
+    "Durum": "Tamamlandı",
+    "Adaptif_Model_Sayisi": 8,
+    "Uc_Kollu_Model_Sayisi": 2,
+    "Iki_Kollu_Model_Sayisi": 6,
+    "Test_Pencere_Sayisi": 7267,
+    "Toplam_Model_Pencere_Kaydi": 58136,
+    "Toplam_Agirlik_Degeri": 130806,
+    "Sinif_Bazli_Agirlik_Kaydi": 81,
+    "Grafik_Sayisi": 11,
+    "Model_Yeniden_Egitildi": false,
+    "Yeni_Tahmin_Yapildi": false,
+    "Test_Ile_Model_Secildi": false,
+    "Kaynak_Butunlugu": true,
+    "Toplam_Sure_Saniye": 14.798766660000183,
+    "Yorumlama_Notu": "Adaptif ağırlıklar tek başına nedensel özellik önemini göstermez."
+}

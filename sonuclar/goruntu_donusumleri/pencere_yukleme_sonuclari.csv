@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Pencere_Sayisi,Matris_Boyutu,Normal_Trafik,Saldiri_Trafigi,Minimum_Deger,Maksimum_Deger,SHA256_Kontrolu
+Train,33939,"(33939, 32, 20)",20042,13897,0.0,1.0,Başarılı
+Validation,7267,"(7267, 32, 20)",5420,1847,0.0,1.0,Başarılı
+Test,7267,"(7267, 32, 20)",5937,1330,0.0,1.0,Başarılı

@@ -1,0 +1,7 @@
+﻿Model,Siniflandirma,Veri_Kumesi,Kategori,Pencere_Sinifi,Pencere_Sayisi,Dogru_Tahmin,Hatali_Tahmin,Dogru_Tahmin_Orani,Train,Validation,Test
+Random_Forest,Cok_Sinifli,Test,DoS,DoS GoldenEye,125,17,108,0.136,0,193,125
+Random_Forest,Cok_Sinifli,Test,DoS,DoS Slowhttptest,50,41,9,0.82,109,0,50
+Random_Forest,Cok_Sinifli,Test,DoS,DoS slowloris,178,74,104,0.4157303370786517,0,0,178
+XGBoost,Cok_Sinifli,Test,DoS,DoS GoldenEye,125,70,55,0.56,0,193,125
+XGBoost,Cok_Sinifli,Test,DoS,DoS Slowhttptest,50,46,4,0.92,109,0,50
+XGBoost,Cok_Sinifli,Test,DoS,DoS slowloris,178,60,118,0.33707865168539325,0,0,178

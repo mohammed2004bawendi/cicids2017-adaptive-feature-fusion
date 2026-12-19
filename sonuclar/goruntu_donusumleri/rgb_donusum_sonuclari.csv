@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Goruntu_Sayisi,Goruntu_Boyutu,Kanal_Sayisi,Veri_Tipi,Minimum_Deger,Maksimum_Deger,Donusum_Suresi_Saniye,Kayit_Suresi_Saniye,Dosya_Boyutu_MiB,Kanal_Kontrolu,Zero_Padding_Kontrolu,Dosya_Kontrolu
+Train,33939,"(33939, 32, 32, 3)",3,float32,0.0,1.0,0.736771,2.171397,397.72,Başarılı,Başarılı,Başarılı
+Validation,7267,"(7267, 32, 32, 3)",3,float32,0.0,1.0,0.083537,0.180853,85.16,Başarılı,Başarılı,Başarılı
+Test,7267,"(7267, 32, 32, 3)",3,float32,0.0,1.0,0.096526,0.493635,85.16,Başarılı,Başarılı,Başarılı

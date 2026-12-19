@@ -1,0 +1,6 @@
+﻿Kategori,Tahmin_Kategorisi,Hata_Sayisi
+DoS,BENIGN,160
+Brute Force,BENIGN,2
+Botnet,BENIGN,2
+BENIGN,DoS,1
+Web Attack,BENIGN,1

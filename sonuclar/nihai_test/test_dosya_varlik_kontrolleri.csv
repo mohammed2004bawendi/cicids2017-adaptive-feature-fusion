@@ -1,0 +1,8 @@
+﻿Dosya,Mevcut,Boyut_MiB,Veri_Icerigi_Okundu
+pencere_id_test.npy,True,1.6911277770996094,False
+y_binary_test.npy,True,0.05556488037109375,False
+y_multi_test.npy,True,0.05556488037109375,False
+metadata_test.parquet,True,0.6472244262695312,False
+rgb_test.npy,True,85.1602783203125,False
+gaf_test.npy,True,28.3868408203125,False
+rp_test.npy,True,28.3868408203125,False

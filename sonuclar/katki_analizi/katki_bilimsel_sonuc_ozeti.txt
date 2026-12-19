@@ -1,0 +1,34 @@
+PROJE 1a - CICIDS2017
+GÖRÜNTÜ TEMSİLLERİNİN KATKI ANALİZİ
+
+Altı iki kollu Adaptive Fusion modeli eğitilmiştir.
+CNN özellik çıkarıcıları dondurulmuştur.
+Model seçimi Validation Macro F1 ile yapılmıştır.
+RMS katsayıları yalnızca Train verisinden alınmıştır.
+Katkı analizi modelleri için Test kullanılmamıştır.
+
+Toplam model sayısı: 6
+Toplam epoch: 115
+Toplam eğitim süresi: 341.9732 saniye
+
+IKILI
+RGB_GAF: Accuracy=%94.4544, Macro F1=%93.1058, FPR=%7.0295
+RGB_RP: Accuracy=%94.4406, Macro F1=%93.0877, FPR=%7.0295
+GAF_RP: Accuracy=%90.8628, Macro F1=%88.6734, FPR=%9.6125
+En başarılı iki kollu kombinasyon: RGB_GAF
+
+COK_SINIFLI
+RGB_GAF: Accuracy=%92.9820, Macro F1=%87.7289, FPR=%7.7306
+RGB_RP: Accuracy=%93.1058, Macro F1=%88.5747, FPR=%7.7122
+GAF_RP: Accuracy=%89.6519, Macro F1=%60.9385, FPR=%10.5535
+En başarılı iki kollu kombinasyon: RGB_RP
+
+BİLİMSEL DEĞERLENDİRME
+
+RGB temsilinin çıkarılması her iki görevde de Validation Macro F1 skorunu düşürmüştür.
+Çok sınıflı görevde RGB + RP kombinasyonu üç kollu Adaptive Fusion'dan daha yüksek Validation Macro F1 elde etmiştir.
+Daha fazla görüntü temsili kullanılması her zaman performans artışı sağlamamaktadır.
+Adaptive ağırlıklar örneğe ve sınıfa göre değişmektedir.
+Adaptive ağırlıklar tek başına nedensel katkıyı kanıtlamaz.
+Nadir sınıflardaki düşük örnek sayıları Macro F1 yorumlarını sınırlandırmaktadır.
+Sonuçlar nihai Test değerlendirmesi ile birlikte yorumlanacaktır.

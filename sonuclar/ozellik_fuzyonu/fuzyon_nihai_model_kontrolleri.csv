@@ -1,0 +1,7 @@
+﻿Model,Siniflandirma,Model_SHA256_Kontrolu,Tahmin_SHA256_Kontrolu,Checkpoint_Kontrolu,Parametre_Kontrolu,Validation_Metrik_Kontrolu,Pencere_Eslesme_Kontrolu,Tahmin_Kontrolu,Egitim_Gecmisi_Kontrolu,Test_Kullanildi
+concatenation_fuzyon_ikili,Ikili,True,True,True,True,True,True,True,True,False
+equal_weight_fuzyon_ikili,Ikili,True,True,True,True,True,True,True,True,False
+adaptive_fuzyon_ikili,Ikili,True,True,True,True,True,True,True,True,False
+concatenation_fuzyon_cok_sinifli,Cok_Sinifli,True,True,True,True,True,True,True,True,False
+equal_weight_fuzyon_cok_sinifli,Cok_Sinifli,True,True,True,True,True,True,True,True,False
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,True,True,True,True,True,True,True,True,False

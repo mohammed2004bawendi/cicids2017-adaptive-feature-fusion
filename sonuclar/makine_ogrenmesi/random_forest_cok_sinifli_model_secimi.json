@@ -1,0 +1,32 @@
+{
+    "Model": "Random_Forest",
+    "Siniflandirma": "Cok_Sinifli",
+    "Aday_No": 3,
+    "Agirlik_Yontemi": "Karekok_Dengeli",
+    "Parametreler": {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "min_samples_split": 4,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "criterion": "gini",
+        "bootstrap": true
+    },
+    "Egitim_Suresi_Saniye": 17.739891216999922,
+    "Tahmin_Suresi_Saniye": 0.0678699890002008,
+    "Veri_Kumesi": "Validation",
+    "Accuracy": 0.9771570111462777,
+    "Precision": 0.9920193571320853,
+    "Recall": 0.8002740673319921,
+    "F1": 0.8460538167099284,
+    "Macro_F1": 0.8460538167099284,
+    "Weighted_F1": 0.9697826967361342,
+    "Balanced_Accuracy": 0.8002740673319921,
+    "FPR": 0.00018450184501845018,
+    "Macro_FPR": 0.012782213991484118,
+    "Saldiri_Recall": 0.9106659447753113,
+    "Model_Dosyasi": "random_forest_cok_sinifli.joblib",
+    "Pencere_Yapilandirma_SHA256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "Secim_Kumesi": "Validation",
+    "Secim_Olcutu": "Macro F1"
+}

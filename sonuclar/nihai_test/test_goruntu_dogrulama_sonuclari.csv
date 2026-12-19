@@ -1,0 +1,4 @@
+﻿Yontem,Pencere_Sayisi,Boyut,Veri_Tipi,Minimum,Maksimum,Ortalama,Standart_Sapma,Sonlu_Deger_Kontrolu,Deger_Araligi_Kontrolu,Simetri_Kontrolu,Maksimum_Simetri_Hatasi,RP_Ikili_Deger_Kontrolu,RP_Diyagonal_Hatasi
+RGB,7267,"(7267, 32, 32, 3)",float32,0.0,1.0,0.017040240228089643,0.12432956642150007,True,True,Uygulanamaz,,Uygulanamaz,
+GAF,7267,"(7267, 32, 32, 1)",float32,0.5837152004241943,0.9999908208847046,0.9610648366124942,0.0665467105162935,True,True,True,0.0,Uygulanamaz,
+RP,7267,"(7267, 32, 32, 1)",float32,0.0,1.0,0.36868614111737996,0.48244861950818696,True,True,True,0.0,True,0.0

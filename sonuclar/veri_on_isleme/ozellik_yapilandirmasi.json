@@ -1,0 +1,70 @@
+{
+    "kirmizi_kanal": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std"
+    ],
+    "yesil_kanal": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean"
+    ],
+    "mavi_kanal": [
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "ortak_ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "metadata_sutunlari": [
+        "Flow ID",
+        "Source IP",
+        "Destination IP",
+        "Source Port",
+        "Destination Port",
+        "Protocol",
+        "Timestamp",
+        "Duzeltilmis_Zaman",
+        "Zaman_Hassasiyeti",
+        "Orijinal_Satir_No",
+        "Kaynak_Dosya",
+        "Label"
+    ],
+    "pencere_uzunlugu": 32,
+    "goruntu_boyutu": [
+        32,
+        32
+    ],
+    "normalizasyon": "Henüz uygulanmadı"
+}

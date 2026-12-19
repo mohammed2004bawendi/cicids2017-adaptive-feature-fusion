@@ -1,0 +1,10 @@
+﻿Kombinasyon,Durum,Pencere_Sayisi,Oran_Yuzde
+RGB_GAF,Doğru saldırı türü,1756,95.07309149972929
+RGB_GAF,Yanlış saldırı türü,46,2.490525175961018
+RGB_GAF,Kaçırılan saldırı,45,2.4363833243096917
+RGB_RP,Doğru saldırı türü,1764,95.5062263129399
+RGB_RP,Yanlış saldırı türü,38,2.057390362750406
+RGB_RP,Kaçırılan saldırı,45,2.4363833243096917
+GAF_RP,Doğru saldırı türü,1667,90.25446670276123
+GAF_RP,Yanlış saldırı türü,48,2.5988088792636708
+GAF_RP,Kaçırılan saldırı,132,7.146724417975095

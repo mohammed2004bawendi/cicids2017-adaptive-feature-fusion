@@ -1,0 +1,8 @@
+﻿Gercek_Sinif,BENIGN,Botnet,Brute Force,DDoS,DoS,PortScan,Web Attack
+BENIGN,5291,4,31,64,169,375,3
+Botnet,0,3,0,0,0,0,0
+Brute Force,13,0,18,0,1,0,0
+DDoS,26,0,2,598,7,0,0
+DoS,110,0,4,17,215,7,0
+PortScan,13,0,0,0,4,277,0
+Web Attack,9,0,0,0,0,0,6

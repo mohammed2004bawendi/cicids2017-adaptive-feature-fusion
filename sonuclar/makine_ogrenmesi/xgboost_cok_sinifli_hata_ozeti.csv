@@ -1,0 +1,6 @@
+﻿Kategori,Tahmin_Kategorisi,Hata_Sayisi
+DoS,BENIGN,70
+DoS,DDoS,17
+BENIGN,Web Attack,2
+BENIGN,DoS,1
+Botnet,BENIGN,1

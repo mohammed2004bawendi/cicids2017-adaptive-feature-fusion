@@ -1,0 +1,74 @@
+
+BMT426 GÖRÜNTÜ İŞLEME
+PROJE 1A - CICIDS2017
+
+VERİ SETİ ANALİZ ÖZETİ
+========================================
+
+1. VERİ SETİ BİLGİLERİ
+
+Veri seti: CICIDS2017
+Sürüm: GeneratedLabelledFlows
+CSV dosya sayısı: 8
+Ham sütun sayısı: 85
+Toplam satır sayısı: 3119345
+Etiketli örnek sayısı: 2830743
+Sınıf sayısı: 15
+
+2. SINIF DAĞILIMI
+
+Normal trafik: 2273097
+Saldırı trafiği: 557646
+
+                     Sınıf  Örnek Sayısı  Oran (%)
+                    BENIGN       2273097   80.3004
+                  DoS Hulk        231073    8.1630
+                  PortScan        158930    5.6144
+                      DDoS        128027    4.5227
+             DoS GoldenEye         10293    0.3636
+               FTP-Patator          7938    0.2804
+               SSH-Patator          5897    0.2083
+             DoS slowloris          5796    0.2048
+          DoS Slowhttptest          5499    0.1943
+                       Bot          1966    0.0695
+  Web Attack – Brute Force          1507    0.0532
+          Web Attack – XSS           652    0.0230
+              Infiltration            36    0.0013
+Web Attack – Sql Injection            21    0.0007
+                Heartbleed            11    0.0004
+
+3. VERİ KALİTESİ
+
+                      Kalite Ölçütü  Toplam
+                       Toplam Satır 3119345
+                    Etiketsiz Satır  288602
+                  Tamamen Boş Satır  288602
+           Eksik Değer İçeren Satır    1358
+          Sonsuz Değer İçeren Satır    2867
+Geçersiz Sayısal Değer İçeren Satır       0
+                     Tekrarlı Satır     203
+                Negatif Akış Süresi     115
+
+4. ZAMAN DAMGASI ANALİZİ
+
+Saniye hassasiyetli kayıt: 529918
+Dakika hassasiyetli kayıt: 2300825
+Geçersiz zaman damgası: 0
+
+5. TESPİT EDİLEN DURUMLAR
+
+- Veri setinde sınıf dengesizliği bulunmaktadır.
+- Bazı saldırı sınıfları çok az örnek içermektedir.
+- Fwd Header Length sütunu tekrarlanmaktadır.
+- Zaman damgası biçimleri farklılık göstermektedir.
+- Bazı dosyaların ham zaman sırası kronolojik değildir.
+- Dakika içindeki kesin zaman sırası doğrulanamamaktadır.
+- İlişkili trafik kayıtları bölme işleminde birlikte tutulmalıdır.
+
+6. SONRAKİ AŞAMA
+
+02_veri_on_isleme.ipynb
+
+Bu aşamada yalnızca ham veri seti analiz edilmiştir.
+Henüz veri temizleme, normalizasyon veya eğitim,
+doğrulama ve test kümelerine ayırma işlemi yapılmamıştır.

@@ -1,0 +1,100 @@
+﻿Model,Siniflandirma,Kategori,Temsil,Pencere_Sayisi,Baskin_Temsil_Orani
+adaptive_fuzyon_ikili,Ikili,Tum_Siniflar,RGB,7267,0.8729874776386404
+adaptive_fuzyon_ikili,Ikili,Tum_Siniflar,GAF,7267,0.0
+adaptive_fuzyon_ikili,Ikili,Tum_Siniflar,RP,7267,0.12701252236135957
+adaptive_fuzyon_ikili,Ikili,BENIGN,RGB,5937,0.9964628600303184
+adaptive_fuzyon_ikili,Ikili,BENIGN,GAF,5937,0.0
+adaptive_fuzyon_ikili,Ikili,BENIGN,RP,5937,0.0035371399696816574
+adaptive_fuzyon_ikili,Ikili,Saldırı,RGB,1330,0.3218045112781955
+adaptive_fuzyon_ikili,Ikili,Saldırı,GAF,1330,0.0
+adaptive_fuzyon_ikili,Ikili,Saldırı,RP,1330,0.6781954887218045
+adaptive_rgb_gaf_katki_ikili,Ikili,Tum_Siniflar,RGB,7267,1.0
+adaptive_rgb_gaf_katki_ikili,Ikili,Tum_Siniflar,GAF,7267,0.0
+adaptive_rgb_gaf_katki_ikili,Ikili,BENIGN,RGB,5937,1.0
+adaptive_rgb_gaf_katki_ikili,Ikili,BENIGN,GAF,5937,0.0
+adaptive_rgb_gaf_katki_ikili,Ikili,Saldırı,RGB,1330,1.0
+adaptive_rgb_gaf_katki_ikili,Ikili,Saldırı,GAF,1330,0.0
+adaptive_rgb_rp_katki_ikili,Ikili,Tum_Siniflar,RGB,7267,1.0
+adaptive_rgb_rp_katki_ikili,Ikili,Tum_Siniflar,RP,7267,0.0
+adaptive_rgb_rp_katki_ikili,Ikili,BENIGN,RGB,5937,1.0
+adaptive_rgb_rp_katki_ikili,Ikili,BENIGN,RP,5937,0.0
+adaptive_rgb_rp_katki_ikili,Ikili,Saldırı,RGB,1330,1.0
+adaptive_rgb_rp_katki_ikili,Ikili,Saldırı,RP,1330,0.0
+adaptive_gaf_rp_katki_ikili,Ikili,Tum_Siniflar,GAF,7267,0.4169533507637264
+adaptive_gaf_rp_katki_ikili,Ikili,Tum_Siniflar,RP,7267,0.5830466492362736
+adaptive_gaf_rp_katki_ikili,Ikili,BENIGN,GAF,5937,0.3503452922351356
+adaptive_gaf_rp_katki_ikili,Ikili,BENIGN,RP,5937,0.6496547077648644
+adaptive_gaf_rp_katki_ikili,Ikili,Saldırı,GAF,1330,0.7142857142857143
+adaptive_gaf_rp_katki_ikili,Ikili,Saldırı,RP,1330,0.2857142857142857
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RGB,7267,0.14861703591578368
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Tum_Siniflar,GAF,7267,0.08944543828264759
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RP,7267,0.7619375258015687
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,BENIGN,RGB,5937,0.015159171298635674
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,BENIGN,GAF,5937,0.059457638537982145
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,BENIGN,RP,5937,0.9253831901633822
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Botnet,RGB,3,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Botnet,GAF,3,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Botnet,RP,3,1.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Brute Force,RGB,32,1.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Brute Force,GAF,32,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Brute Force,RP,32,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DDoS,RGB,633,0.9968404423380727
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DDoS,GAF,633,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DDoS,RP,633,0.00315955766192733
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DoS,RGB,353,0.8895184135977338
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DoS,GAF,353,0.053824362606232294
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,DoS,RP,353,0.056657223796033995
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,PortScan,RGB,294,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,PortScan,GAF,294,0.9455782312925171
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,PortScan,RP,294,0.05442176870748299
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Web Attack,RGB,15,0.8666666666666667
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Web Attack,GAF,15,0.0
+adaptive_fuzyon_cok_sinifli,Cok_Sinifli,Web Attack,RP,15,0.13333333333333333
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RGB,7267,0.828539975230494
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,GAF,7267,0.17146002476950598
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,BENIGN,RGB,5937,0.9322890348660939
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,BENIGN,GAF,5937,0.06771096513390601
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Botnet,RGB,3,1.0
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Botnet,GAF,3,0.0
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Brute Force,RGB,32,1.0
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Brute Force,GAF,32,0.0
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,DDoS,RGB,633,0.13428120063191154
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,DDoS,GAF,633,0.8657187993680885
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,DoS,RGB,353,0.9801699716713881
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,DoS,GAF,353,0.019830028328611898
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,PortScan,RGB,294,0.017006802721088437
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,PortScan,GAF,294,0.9829931972789115
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Web Attack,RGB,15,1.0
+adaptive_rgb_gaf_katki_cok_sinifli,Cok_Sinifli,Web Attack,GAF,15,0.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RGB,7267,0.8687216182743911
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RP,7267,0.1312783817256089
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,BENIGN,RGB,5937,0.9956206838470608
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,BENIGN,RP,5937,0.004379316152939195
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Botnet,RGB,3,1.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Botnet,RP,3,0.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Brute Force,RGB,32,1.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Brute Force,RP,32,0.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,DDoS,RGB,633,0.00631911532385466
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,DDoS,RP,633,0.9936808846761453
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,DoS,RGB,353,0.1558073654390935
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,DoS,RP,353,0.8441926345609065
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,PortScan,RGB,294,0.9965986394557823
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,PortScan,RP,294,0.003401360544217687
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Web Attack,RGB,15,1.0
+adaptive_rgb_rp_katki_cok_sinifli,Cok_Sinifli,Web Attack,RP,15,0.0
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,GAF,7267,0.13664510802256777
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Tum_Siniflar,RP,7267,0.8633548919774322
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,BENIGN,GAF,5937,0.07596429172982988
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,BENIGN,RP,5937,0.9240357082701701
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Botnet,GAF,3,0.6666666666666666
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Botnet,RP,3,0.3333333333333333
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Brute Force,GAF,32,0.03125
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Brute Force,RP,32,0.96875
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,DDoS,GAF,633,0.04739336492890995
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,DDoS,RP,633,0.95260663507109
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,DoS,GAF,353,0.6827195467422096
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,DoS,RP,353,0.31728045325779036
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,PortScan,GAF,294,0.9115646258503401
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,PortScan,RP,294,0.08843537414965986
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Web Attack,GAF,15,0.0
+adaptive_gaf_rp_katki_cok_sinifli,Cok_Sinifli,Web Attack,RP,15,1.0

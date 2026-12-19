@@ -1,0 +1,9 @@
+﻿Dosya Adı,Örnek Sayısı,Kırmızı Kanal,Yeşil Kanal,Mavi Kanal,Model Özellik Sayısı,Metadata Sütun Sayısı,Toplam Sütun Sayısı
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,225707,6,6,8,20,12,32
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,286059,6,6,8,20,12,32
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,190900,6,6,8,20,12,32
+Monday-WorkingHours.pcap_ISCX.parquet,529435,6,6,8,20,12,32
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,288249,6,6,8,20,12,32
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,170219,6,6,8,20,12,32
+Tuesday-WorkingHours.pcap_ISCX.parquet,445624,6,6,8,20,12,32
+Wednesday-workingHours.pcap_ISCX.parquet,691369,6,6,8,20,12,32

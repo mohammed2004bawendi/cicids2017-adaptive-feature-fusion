@@ -1,0 +1,172 @@
+{
+    "proje": "Proje1a_CICIDS2017",
+    "asama": "Katki_Analizi",
+    "model_secim_kumesi": "Validation",
+    "model_secim_olcutu": "Macro_F1",
+    "test_kullanildi": false,
+    "cnn_agirliklari_donduruldu": true,
+    "model_sayisi": 6,
+    "cnn_model_kilidi_sha256": "27dd4d72ed01872a4242b8f3c230b2f8183a242e390549ddd008fd1b06614b97",
+    "fuzyon_model_kilidi_sha256": "93eb92b88517f1d229201f1fef6d476ca223f93d544f2e168552617a5f2a2d03",
+    "mimari_sha256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+    "cnn_ozellik_manifestosu_sha256": "5623ec5b5aad4bbdac7313ab868dbcd3c348f4b494681c3b87fb3f2273b22d77",
+    "veri_yapilandirmasi_sha256": "6b6bce8c1a7f89d91b7488e28bbaac4f78624a7b85e16f647a6f3fd90c826f9f",
+    "en_iyi_katki_modelleri": {
+        "Ikili": {
+            "model": "adaptive_rgb_gaf_katki_ikili",
+            "kombinasyon": "RGB_GAF",
+            "validation_macro_f1": 0.9310584756743683
+        },
+        "Cok_Sinifli": {
+            "model": "adaptive_rgb_rp_katki_cok_sinifli",
+            "kombinasyon": "RGB_RP",
+            "validation_macro_f1": 0.8857472366000222
+        }
+    },
+    "modeller": {
+        "adaptive_rgb_gaf_katki_ikili": {
+            "model_dosyasi": "adaptive_rgb_gaf_katki_ikili.pt",
+            "sha256": "3b93d383d77228cdde0dbbf4da290c60ca9d1b5ea92964f73bee18af074c16f6",
+            "checkpoint_sha256": "64b4481f1d829fef66c7ce2a90f54845069ee761ccacc628eb4e86af6ccafc45",
+            "validation_tahmin_sha256": "0060a97194fe521e99b6a41bd2bd3d77e4d80030f2f41ddff227f258e0d05f28",
+            "egitim_gecmisi_sha256": "4161eedef44b39a64949f522dc3653210e6f9c84acad83765357aae15872d466",
+            "ozet_sha256": "e194838e96bac37b0274f2fbcb5cd70d378bea68813170c0961548977d07e48b",
+            "yontem": "Adaptive",
+            "siniflandirma": "Ikili",
+            "kombinasyon": "RGB_GAF",
+            "kol_sirasi": [
+                "RGB",
+                "GAF"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 2,
+            "en_iyi_epoch": 9,
+            "tamamlanan_epoch": 17,
+            "validation_macro_f1": 0.9310584756743683,
+            "validation_accuracy": 0.9445438282647585,
+            "egitilebilir_parametre": 2212,
+            "test_kullanildi": false
+        },
+        "adaptive_rgb_rp_katki_ikili": {
+            "model_dosyasi": "adaptive_rgb_rp_katki_ikili.pt",
+            "sha256": "292e4c15222e1ced78d82e0158f53c45d045d69686a8294b6768b2becc834dfa",
+            "checkpoint_sha256": "6661873cf1f838c098e22178a00b32ce7d560b20d4e8a0d9567796fbf2d99daa",
+            "validation_tahmin_sha256": "370dbd99bbc562827c63c7262a65caebf589450bea403263a8514d30830bf409",
+            "egitim_gecmisi_sha256": "903791ca249820bfd29bae37f084f041e315f318cb4e8b1b18f0673e9ef7fdf8",
+            "ozet_sha256": "e3d37627cff60d78b0587726f1ba6ba12b2080237bc3f1974ffe94b6cbd36d94",
+            "yontem": "Adaptive",
+            "siniflandirma": "Ikili",
+            "kombinasyon": "RGB_RP",
+            "kol_sirasi": [
+                "RGB",
+                "RP"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 2,
+            "en_iyi_epoch": 6,
+            "tamamlanan_epoch": 14,
+            "validation_macro_f1": 0.9308769435612181,
+            "validation_accuracy": 0.9444062198981699,
+            "egitilebilir_parametre": 2212,
+            "test_kullanildi": false
+        },
+        "adaptive_gaf_rp_katki_ikili": {
+            "model_dosyasi": "adaptive_gaf_rp_katki_ikili.pt",
+            "sha256": "b5df38e7b266ba7c7f328877d70280b774eddeb000a399d8cda30af999bb3325",
+            "checkpoint_sha256": "6216b393c7406edaaa6eeb68487bda9cc2e92c8b9f3a53ef719cea019b717032",
+            "validation_tahmin_sha256": "28bf286fecca6407e01d576c555f6e1693d255381a24ac24666cf4541c922d78",
+            "egitim_gecmisi_sha256": "198118068f12cfc15ac46f00e0a5b5566613fd706cd7f094f1d1b26f31413d52",
+            "ozet_sha256": "bcc49f290771a898a54e47fcc14b5b7bcda1615ab6744a180efc847b08b5fb97",
+            "yontem": "Adaptive",
+            "siniflandirma": "Ikili",
+            "kombinasyon": "GAF_RP",
+            "kol_sirasi": [
+                "GAF",
+                "RP"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 2,
+            "en_iyi_epoch": 19,
+            "tamamlanan_epoch": 27,
+            "validation_macro_f1": 0.8867336894041453,
+            "validation_accuracy": 0.9086280445851108,
+            "egitilebilir_parametre": 2212,
+            "test_kullanildi": false
+        },
+        "adaptive_rgb_gaf_katki_cok_sinifli": {
+            "model_dosyasi": "adaptive_rgb_gaf_katki_cok_sinifli.pt",
+            "sha256": "f08fd18caae607c0a0b4b6cda4d042332e1236568424425f799adb51b5527146",
+            "checkpoint_sha256": "8c31ab8be04bccdfc160d8d7327ae8b5c00eb98940591c838a3b0239a54a83c9",
+            "validation_tahmin_sha256": "4ac49413ba99f54ac07cad9f0d5af45f5b09b5cac3fad37ef71e3305c5d7acb4",
+            "egitim_gecmisi_sha256": "b026b5e87be2c514a61e2f6b03d00580de98e96ee730adec27043a49ce5d0391",
+            "ozet_sha256": "526264141dee20a4a045b83f927abe0de8d663f56f0a3be308bd0df8ff71ce3b",
+            "yontem": "Adaptive",
+            "siniflandirma": "Cok_Sinifli",
+            "kombinasyon": "RGB_GAF",
+            "kol_sirasi": [
+                "RGB",
+                "GAF"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 7,
+            "en_iyi_epoch": 7,
+            "tamamlanan_epoch": 15,
+            "validation_macro_f1": 0.8772888909245253,
+            "validation_accuracy": 0.9298197330397688,
+            "egitilebilir_parametre": 2377,
+            "test_kullanildi": false
+        },
+        "adaptive_rgb_rp_katki_cok_sinifli": {
+            "model_dosyasi": "adaptive_rgb_rp_katki_cok_sinifli.pt",
+            "sha256": "e89ba51f5484bf162a9f7ae2eef50652412795c296164106267a7edd27721ae2",
+            "checkpoint_sha256": "858e344c41f772c7de4aeb0473f9cb8c40a25fa8fcfada0e8fd7cd3c2c8c127a",
+            "validation_tahmin_sha256": "4aeb50d71061d2e01b97c8db9cb60e0c3e1d76fac975467f2e47500f93cc6c9d",
+            "egitim_gecmisi_sha256": "18d77a08a86d3e14b66e9752d14bc80166e5ef487fa4a7302a6cbb87ea4ca248",
+            "ozet_sha256": "1bca713647b370c33c7cbedc79c57b80ba6922436357a4e2259e043325d23fad",
+            "yontem": "Adaptive",
+            "siniflandirma": "Cok_Sinifli",
+            "kombinasyon": "RGB_RP",
+            "kol_sirasi": [
+                "RGB",
+                "RP"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 7,
+            "en_iyi_epoch": 6,
+            "tamamlanan_epoch": 14,
+            "validation_macro_f1": 0.8857472366000222,
+            "validation_accuracy": 0.931058208339067,
+            "egitilebilir_parametre": 2377,
+            "test_kullanildi": false
+        },
+        "adaptive_gaf_rp_katki_cok_sinifli": {
+            "model_dosyasi": "adaptive_gaf_rp_katki_cok_sinifli.pt",
+            "sha256": "93e62d8c88da3bc2ff5f167bd306f138b323d78b10280b2c482fffaa1ad3a0b5",
+            "checkpoint_sha256": "b9abe2dc8e7a814cc3f6766f984ee1cb0f08a62895c6ae677f53bd3c8f74ac8d",
+            "validation_tahmin_sha256": "e1657c700fb9eac711dbbb2e7b4338393383dc7fb64b5bbe83f2eb56c6dd76f8",
+            "egitim_gecmisi_sha256": "ddaf7b20dabc3aaf633a07b2aacbffd0dc65fe6a7180a21f818b5445f7e4e913",
+            "ozet_sha256": "258c8cdc187d147920334eaad9df293540c629f99ad0279a19eb5f867fb050f2",
+            "yontem": "Adaptive",
+            "siniflandirma": "Cok_Sinifli",
+            "kombinasyon": "GAF_RP",
+            "kol_sirasi": [
+                "GAF",
+                "RP"
+            ],
+            "kol_sayisi": 2,
+            "ozellik_boyutu": 32,
+            "sinif_sayisi": 7,
+            "en_iyi_epoch": 20,
+            "tamamlanan_epoch": 28,
+            "validation_macro_f1": 0.6093854003413007,
+            "validation_accuracy": 0.8965185083253062,
+            "egitilebilir_parametre": 2377,
+            "test_kullanildi": false
+        }
+    }
+}

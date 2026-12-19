@@ -1,0 +1,50 @@
+{
+    "modeller": {
+        "rgb_cnn_ikili": {
+            "model_dosyasi": "rgb_cnn_ikili.pt",
+            "sha256": "7d83ac7f7faedb35ca2de8bfc84c6bdcc4d67d9e1cc63538a18b2e24c0f2d584",
+            "en_iyi_epoch": 6,
+            "validation_macro_f1": 0.9296357609668419,
+            "validation_accuracy": 0.9433053529654603
+        },
+        "gaf_cnn_ikili": {
+            "model_dosyasi": "gaf_cnn_ikili.pt",
+            "sha256": "ed90ed0d36b3a6d394c818d291ed9db0d5d8af9d9c21bfaa6ccb83336159e61d",
+            "en_iyi_epoch": 18,
+            "validation_macro_f1": 0.5938640049847081,
+            "validation_accuracy": 0.7801018301912757
+        },
+        "rp_cnn_ikili": {
+            "model_dosyasi": "rp_cnn_ikili.pt",
+            "sha256": "32e94788aa31ca626600584d07d44492290020460c33831ae5b8375ac8a08a76",
+            "en_iyi_epoch": 3,
+            "validation_macro_f1": 0.8791241180900978,
+            "validation_accuracy": 0.903674143387918
+        },
+        "rgb_cnn_cok_sinifli": {
+            "model_dosyasi": "rgb_cnn_cok_sinifli.pt",
+            "sha256": "fd8544eb41e488345a289443924bb71c30128b8ce4dabf8fe220aba034b2e2e5",
+            "en_iyi_epoch": 26,
+            "validation_macro_f1": 0.8802490643189783,
+            "validation_accuracy": 0.9333975505710748
+        },
+        "gaf_cnn_cok_sinifli": {
+            "model_dosyasi": "gaf_cnn_cok_sinifli.pt",
+            "sha256": "6123cc11a8a0636b8cf2b1e2e477d07dc8e1ad541d0c2eeccb5976f542eb885f",
+            "en_iyi_epoch": 22,
+            "validation_macro_f1": 0.6304663439754777,
+            "validation_accuracy": 0.9145452043484243
+        },
+        "rp_cnn_cok_sinifli": {
+            "model_dosyasi": "rp_cnn_cok_sinifli.pt",
+            "sha256": "bdd222f28e8bc75a6526788c87a1d38bcee04fedb907542775215d799638e9a1",
+            "en_iyi_epoch": 15,
+            "validation_macro_f1": 0.6101033438984664,
+            "validation_accuracy": 0.880693546167607
+        }
+    },
+    "model_secim_kumesi": "Validation",
+    "test_kullanildi": false,
+    "manifesto_sha256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+    "mimari_sha256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+}

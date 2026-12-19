@@ -1,0 +1,16 @@
+﻿Sinif,5 Dakika,10 Dakika
+BENIGN,36718,39004
+Bot,26,34
+DDoS,4021,4020
+DoS GoldenEye,327,328
+DoS Hulk,7281,7276
+DoS Slowhttptest,177,177
+DoS slowloris,178,180
+FTP-Patator,284,286
+Heartbleed,0,0
+Infiltration,0,0
+PortScan,4981,4983
+SSH-Patator,179,181
+Web Attack – Brute Force,82,83
+Web Attack – Sql Injection,0,0
+Web Attack – XSS,41,41

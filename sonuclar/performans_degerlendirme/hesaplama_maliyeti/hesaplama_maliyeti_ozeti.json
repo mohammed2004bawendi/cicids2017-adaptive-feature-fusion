@@ -1,0 +1,30 @@
+{
+    "Model_Sayisi": 22,
+    "ML_Model_Sayisi": 4,
+    "CNN_Model_Sayisi": 6,
+    "Fusion_Model_Sayisi": 6,
+    "Katki_Model_Sayisi": 6,
+    "Donusum_Kaydi": 9,
+    "CNN_Ozellik_Cikarma_Kaydi": 12,
+    "ML_Maliyet_Kaydi": 4,
+    "JSON_Sure_Kaydi": 21,
+    "JSON_Test_Sure_Adayi": 0,
+    "Grafik_Sayisi": 8,
+    "Grafik_DPI": 300,
+    "Toplam_Donusum_Suresi_Saniye": 6.895177,
+    "Toplam_CNN_Ozellik_Cikarma_Suresi_Saniye": 9.425771309999618,
+    "Yeniden_Egitim": false,
+    "Yeni_Tahmin": false,
+    "Bilimsel_Notlar": [
+        "CPU ve GPU süreleri doğrudan hız üstünlüğü kanıtı olarak değerlendirilmemelidir.",
+        "CNN eğitim süreleri epoch doğrulamasını da kapsamaktadır.",
+        "Füzyon ve katkı modellerinin eğitim süreleri yalnızca dondurulmuş CNN özellikleriyle eğitilen başlıkları kapsamaktadır.",
+        "Füzyon başlığı eğitim maliyeti, uçtan uca CNN ve füzyon sistemi maliyeti değildir.",
+        "Ortak CNN özellikleri yeniden kullanıldığı için aynı CNN eğitim maliyeti tekrar toplanmamıştır.",
+        "ML aday eğitim süreleri, seçilen model eğitim sürelerinden ayrı değerlendirilmelidir.",
+        "Görüntü dönüşüm süresi ve disk kayıt süresi ayrı ölçümlerdir.",
+        "CNN özellik çıkarma ölçümleri Train ve Validation kümelerine aittir; Test tahmin süresi olarak kullanılmamıştır.",
+        "Toplu işlem başına ortalama süre, tek pencerenin gerçek zamanlı gecikmesi değildir.",
+        "JSON süre adayları, kapsamları doğrulanmadan nihai test tahmin süresi olarak kullanılmamıştır."
+    ]
+}

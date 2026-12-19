@@ -1,0 +1,62 @@
+[
+    {
+        "agirlik": "Agirliksiz",
+        "parametreler": {
+            "n_estimators": 120,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "subsample": 0.85,
+            "colsample_bytree": 0.7,
+            "min_child_weight": 1,
+            "gamma": 0,
+            "reg_alpha": 0,
+            "reg_lambda": 1,
+            "max_bin": 128
+        }
+    },
+    {
+        "agirlik": "Dengeli",
+        "parametreler": {
+            "n_estimators": 120,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "subsample": 0.85,
+            "colsample_bytree": 0.7,
+            "min_child_weight": 1,
+            "gamma": 0,
+            "reg_alpha": 0,
+            "reg_lambda": 1,
+            "max_bin": 128
+        }
+    },
+    {
+        "agirlik": "Karekok_Dengeli",
+        "parametreler": {
+            "n_estimators": 120,
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "subsample": 0.85,
+            "colsample_bytree": 0.7,
+            "min_child_weight": 1,
+            "gamma": 0,
+            "reg_alpha": 0,
+            "reg_lambda": 1,
+            "max_bin": 128
+        }
+    },
+    {
+        "agirlik": "Karekok_Dengeli",
+        "parametreler": {
+            "n_estimators": 200,
+            "max_depth": 6,
+            "learning_rate": 0.05,
+            "subsample": 0.85,
+            "colsample_bytree": 0.7,
+            "min_child_weight": 2,
+            "gamma": 0,
+            "reg_alpha": 0,
+            "reg_lambda": 1,
+            "max_bin": 128
+        }
+    }
+]

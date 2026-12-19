@@ -1,0 +1,19 @@
+{
+    "Batch_Size": 32,
+    "Maksimum_Epoch": 30,
+    "Learning_Rate": 0.001,
+    "Optimizer": "Adam",
+    "Loss_Function": "CrossEntropyLoss",
+    "Early_Stopping_Patience": 8,
+    "Sinif_Agirlik_Yontemi": "Karekok_Dengeli",
+    "Model_Secim_Olcutu": "Macro_F1",
+    "Model_Secim_Kumesi": "Validation",
+    "Seed": 42,
+    "Cihaz": "cuda",
+    "Hassasiyet": "Float32",
+    "Checkpoint": "Her epoch sonunda",
+    "Egitim_Suresi_Tanimi": "Train ve Validation epoch süreleri; checkpoint ve nihai kayıt hariç",
+    "Test_Kullanimi": "Yalnızca nihai değerlendirme",
+    "Manifesto_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+    "Mimari_SHA256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+}

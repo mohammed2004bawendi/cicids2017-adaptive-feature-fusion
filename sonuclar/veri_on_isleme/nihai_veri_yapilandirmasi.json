@@ -1,0 +1,106 @@
+{
+    "veri_seti": "CICIDS2017",
+    "veri_seti_surumu": "GeneratedLabelledFlows",
+    "rastgele_tohum": 42,
+    "temiz_kayit_sayisi": 2827562,
+    "nihai_kayit_sayisi": 1551136,
+    "nihai_pencere_sayisi": 48473,
+    "pencere_uzunlugu": 32,
+    "pencere_adimi": 32,
+    "zaman_blogu_dakika": 5,
+    "oturum_bosluk_saniye": 60,
+    "goruntu_boyutu": [
+        32,
+        32
+    ],
+    "ozellik_sayisi": 20,
+    "ortak_ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "kirmizi_kanal": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std"
+    ],
+    "yesil_kanal": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean"
+    ],
+    "mavi_kanal": [
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "kategoriler": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "Web Attack"
+    ],
+    "kategori_esleme": {
+        "BENIGN": "BENIGN",
+        "Bot": "Botnet",
+        "DDoS": "DDoS",
+        "DoS GoldenEye": "DoS",
+        "DoS Hulk": "DoS",
+        "DoS Slowhttptest": "DoS",
+        "DoS slowloris": "DoS",
+        "FTP-Patator": "Brute Force",
+        "SSH-Patator": "Brute Force",
+        "PortScan": "PortScan",
+        "Web Attack – Brute Force": "Web Attack",
+        "Web Attack – XSS": "Web Attack",
+        "Web Attack – Sql Injection": "Web Attack",
+        "Heartbleed": "Diger",
+        "Infiltration": "Diger"
+    },
+    "normalizasyon": "MinMaxScaler",
+    "normalizasyon_araligi": [
+        0,
+        1
+    ],
+    "normalizasyon_ogrenme_kumesi": "Train",
+    "normalizasyon_clip": true,
+    "ortak_oturum_sayisi": 0,
+    "ortak_ozellik_hash_sayisi": 0,
+    "veri_kumeleri": {
+        "Train": 33939,
+        "Validation": 7267,
+        "Test": 7267
+    },
+    "durum": "Temel kontroller tamamlandı"
+}

@@ -1,0 +1,305 @@
+{
+    "veri_seti": "CICIDS2017",
+    "veri_seti_surumu": "GeneratedLabelledFlows",
+    "rastgele_tohum": 42,
+    "pencere_uzunlugu": 32,
+    "ozellik_sayisi": 20,
+    "ortak_ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "goruntu_boyutu": [
+        32,
+        32
+    ],
+    "matris_formati": "NHWC",
+    "veri_tipi": "float32",
+    "piksel_deger_araligi": [
+        0,
+        1
+    ],
+    "toplam_pencere_sayisi": 48473,
+    "toplam_goruntu_sayisi": 145419,
+    "veri_kumeleri": {
+        "Train": 33939,
+        "Validation": 7267,
+        "Test": 7267
+    },
+    "kategoriler": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "Web Attack"
+    ],
+    "ikili_etiket_esleme": {
+        "BENIGN": 0,
+        "Saldırı": 1
+    },
+    "cok_sinifli_etiket_esleme": {
+        "BENIGN": 0,
+        "Botnet": 1,
+        "Brute Force": 2,
+        "DDoS": 3,
+        "DoS": 4,
+        "PortScan": 5,
+        "Web Attack": 6
+    },
+    "rgb": {
+        "yontem": "RGB Mapping",
+        "goruntu_boyutu": [
+            32,
+            32,
+            3
+        ],
+        "matris_formati": "NHWC",
+        "veri_tipi": "float32",
+        "deger_araligi": [
+            0,
+            1
+        ],
+        "normalizasyon": "Ön işleme aşamasındaki Min-Max",
+        "yeniden_normalizasyon": false,
+        "ozellik_sayisi": 20,
+        "zero_padding": true,
+        "kanallar": {
+            "R": {
+                "ozellikler": [
+                    "Total Fwd Packets",
+                    "Total Backward Packets",
+                    "Total Length of Fwd Packets",
+                    "Total Length of Bwd Packets",
+                    "Packet Length Mean",
+                    "Packet Length Std"
+                ],
+                "sifir_sutun_sayisi": 26
+            },
+            "G": {
+                "ozellikler": [
+                    "Flow Duration",
+                    "Flow IAT Mean",
+                    "Flow IAT Std",
+                    "Flow IAT Max",
+                    "Fwd IAT Mean",
+                    "Bwd IAT Mean"
+                ],
+                "sifir_sutun_sayisi": 26
+            },
+            "B": {
+                "ozellikler": [
+                    "Protocol_TCP",
+                    "Protocol_UDP",
+                    "Protocol_Other",
+                    "SYN Flag Count",
+                    "ACK Flag Count",
+                    "FIN Flag Count",
+                    "RST Flag Count",
+                    "PSH Flag Count"
+                ],
+                "sifir_sutun_sayisi": 24
+            }
+        },
+        "dosyalar": {
+            "Train": "rgb_train.npy",
+            "Validation": "rgb_validation.npy",
+            "Test": "rgb_test.npy"
+        },
+        "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+        "toplam_goruntu_sayisi": 48473
+    },
+    "gaf": {
+        "yontem": "Gramian Angular Summation Field (GASF)",
+        "yaklasim": "Çok değişkenli GASF ortalaması",
+        "goruntu_boyutu": [
+            32,
+            32,
+            1
+        ],
+        "matris_formati": "NHWC",
+        "veri_tipi": "float32",
+        "girdi_araligi": [
+            0,
+            1
+        ],
+        "gaf_ham_deger_araligi": [
+            -1,
+            1
+        ],
+        "piksel_deger_araligi": [
+            0,
+            1
+        ],
+        "aci_formulu": "phi = arccos(2*x - 1)",
+        "gaf_formulu": "G_ij = cos(phi_i + phi_j)",
+        "ozellik_birlestirme": "Aritmetik ortalama",
+        "ozellik_sayisi": 20,
+        "ozellikler": [
+            "Total Fwd Packets",
+            "Total Backward Packets",
+            "Total Length of Fwd Packets",
+            "Total Length of Bwd Packets",
+            "Packet Length Mean",
+            "Packet Length Std",
+            "Flow Duration",
+            "Flow IAT Mean",
+            "Flow IAT Std",
+            "Flow IAT Max",
+            "Fwd IAT Mean",
+            "Bwd IAT Mean",
+            "Protocol_TCP",
+            "Protocol_UDP",
+            "Protocol_Other",
+            "SYN Flag Count",
+            "ACK Flag Count",
+            "FIN Flag Count",
+            "RST Flag Count",
+            "PSH Flag Count"
+        ],
+        "yeniden_normalizasyon": false,
+        "etiket_kullanimi": false,
+        "dosyalar": {
+            "Train": "gaf_train.npy",
+            "Validation": "gaf_validation.npy",
+            "Test": "gaf_test.npy"
+        },
+        "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+        "toplam_goruntu_sayisi": 48473
+    },
+    "rp": {
+        "yontem": "Recurrence Plot",
+        "yaklasim": "Çok değişkenli Recurrence Plot",
+        "goruntu_boyutu": [
+            32,
+            32,
+            1
+        ],
+        "matris_formati": "NHWC",
+        "veri_tipi": "float32",
+        "piksel_degerleri": [
+            0,
+            1
+        ],
+        "uzaklik_yontemi": "RMS Euclidean Distance",
+        "uzaklik_formulu": "sqrt(mean((x_i-x_j)^2))",
+        "rp_formulu": "R_ij = 1 if d_ij <= epsilon else 0",
+        "epsilon": 0.001,
+        "epsilon_adaylari": [
+            0.001,
+            0.005,
+            0.01,
+            0.025,
+            0.05,
+            0.075,
+            0.1,
+            0.125,
+            0.15,
+            0.2,
+            0.25,
+            0.3,
+            0.4,
+            0.5,
+            0.75
+        ],
+        "epsilon_secim_kumesi": "Validation",
+        "epsilon_secim_olcutu": "Maksimum ortalama ikili entropi",
+        "epsilon_secim_suresi_saniye": 2.2351294860000053,
+        "epsilon_seciminde_kosegen_haric": true,
+        "epsilon_seciminde_test_kullanimi": false,
+        "epsilon_seciminde_etiket_kullanimi": false,
+        "ozellik_sayisi": 20,
+        "ozellikler": [
+            "Total Fwd Packets",
+            "Total Backward Packets",
+            "Total Length of Fwd Packets",
+            "Total Length of Bwd Packets",
+            "Packet Length Mean",
+            "Packet Length Std",
+            "Flow Duration",
+            "Flow IAT Mean",
+            "Flow IAT Std",
+            "Flow IAT Max",
+            "Fwd IAT Mean",
+            "Bwd IAT Mean",
+            "Protocol_TCP",
+            "Protocol_UDP",
+            "Protocol_Other",
+            "SYN Flag Count",
+            "ACK Flag Count",
+            "FIN Flag Count",
+            "RST Flag Count",
+            "PSH Flag Count"
+        ],
+        "yeniden_normalizasyon": false,
+        "ana_kosegen": 1,
+        "gorsel_renk_esleme": {
+            "1": "Siyah",
+            "0": "Beyaz"
+        },
+        "dosyalar": {
+            "Train": "rp_train.npy",
+            "Validation": "rp_validation.npy",
+            "Test": "rp_test.npy"
+        },
+        "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+        "toplam_goruntu_sayisi": 48473
+    },
+    "dosyalar": {
+        "RGB": {
+            "Train": "rgb/rgb_train.npy",
+            "Validation": "rgb/rgb_validation.npy",
+            "Test": "rgb/rgb_test.npy"
+        },
+        "GAF": {
+            "Train": "gaf/gaf_train.npy",
+            "Validation": "gaf/gaf_validation.npy",
+            "Test": "gaf/gaf_test.npy"
+        },
+        "RP": {
+            "Train": "rp/rp_train.npy",
+            "Validation": "rp/rp_validation.npy",
+            "Test": "rp/rp_test.npy"
+        }
+    },
+    "dosya_sha256": {
+        "rgb/rgb_train.npy": "42bbe177a633847f0d22224119df1fbfafdf0c0cf316aaf45d62c5f4a387e2a7",
+        "gaf/gaf_train.npy": "b21a4afa6258f31c0088f99473fe83ed01ad8783c3a0a066c6c1ec6e88988f76",
+        "rp/rp_train.npy": "59da09390773a1e9ceb9c4c78bbc54247882fa40e83bcd31b8af6a33e4a93794",
+        "rgb/rgb_validation.npy": "e33b5ed42035295c136a44e7f698721e9699e6e4b2e3a9292b9717d02cf95af3",
+        "gaf/gaf_validation.npy": "440806d6201ec6ce3f8620f471a3a3275ce7d587dcc03a33ad6dca3fafc27ce2",
+        "rp/rp_validation.npy": "76f43fb903e71ab4cbc1542292a089e0396b6e032060cd39d4053edbb317ddd0",
+        "rgb/rgb_test.npy": "3f4771a5ba029278c0d2d2daf9d92c5af3b9855dd0d60225560caf2998d333d0",
+        "gaf/gaf_test.npy": "9c59d8e3260bf9cb3921548ed26e180b2ca10a01418a8fdf9cc252c7fd499cec",
+        "rp/rp_test.npy": "ee50440013ea372af80a3469cfa653f97db24da87d3e0943063c478703f849b8"
+    },
+    "manifesto_dosyasi": "goruntu_manifestosu.parquet",
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "toplam_donusum_suresi_saniye": 6.895177,
+    "toplam_dosya_boyutu_mib": 946.7392,
+    "uc_temsil_ortak_hash_sayisi": 0,
+    "yeniden_veri_bolme": false,
+    "yeniden_normalizasyon": false,
+    "yeniden_ornekleme": false,
+    "tekrar_nedeniyle_ornek_silme": false,
+    "kaynak_pencere_kontrolu": true,
+    "durum": "Tamamlandı"
+}

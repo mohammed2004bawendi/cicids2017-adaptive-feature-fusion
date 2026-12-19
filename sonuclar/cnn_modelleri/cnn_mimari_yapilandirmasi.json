@@ -1,0 +1,28 @@
+{
+    "Mimari": "Basit CNN",
+    "Goruntu_Boyutu": [
+        32,
+        32
+    ],
+    "Giris_Kanallari": {
+        "RGB": 3,
+        "GAF": 1,
+        "RP": 1
+    },
+    "Conv1_Filtre": 16,
+    "Conv2_Filtre": 32,
+    "Kernel_Size": 3,
+    "Padding": 1,
+    "Stride": 1,
+    "Aktivasyon": "ReLU",
+    "Pooling": "MaxPool2d",
+    "Pooling_Kernel": 2,
+    "Flatten_Boyutu": 2048,
+    "Ozellik_Vektor_Boyutu": 32,
+    "Ikili_Cikis_Boyutu": 2,
+    "Cok_Sinifli_Cikis_Boyutu": 7,
+    "Siniflandirici_Cikisi": "Logits",
+    "Olasilik_Fonksiyonu": "Softmax",
+    "Mimari_Dosyasi": "yardimci_kodlar/cnn_mimarisi.py",
+    "Mimari_SHA256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+}

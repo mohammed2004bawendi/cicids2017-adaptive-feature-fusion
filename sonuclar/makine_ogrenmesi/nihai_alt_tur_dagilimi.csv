@@ -1,0 +1,13 @@
+﻿Kategori,Pencere_Sinifi,Train,Validation,Test,Toplam,Egitimde_Gorulmeyen_Test_Alt_Turu
+BENIGN,BENIGN,20042,5420,5937,31399,False
+Botnet,Bot,18,4,3,25,False
+Brute Force,FTP-Patator,186,66,19,271,False
+Brute Force,SSH-Patator,111,39,13,163,False
+DDoS,DDoS,2876,184,633,3693,False
+DoS,DoS GoldenEye,0,193,125,318,True
+DoS,DoS Hulk,7277,4,0,7281,False
+DoS,DoS Slowhttptest,109,0,50,159,False
+DoS,DoS slowloris,0,0,178,178,True
+PortScan,PortScan,3239,1342,294,4875,False
+Web Attack,Web Attack – Brute Force,50,15,8,73,False
+Web Attack,Web Attack – XSS,31,0,7,38,False

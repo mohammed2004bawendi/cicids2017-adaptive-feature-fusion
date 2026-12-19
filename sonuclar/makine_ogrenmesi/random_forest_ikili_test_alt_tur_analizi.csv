@@ -1,0 +1,12 @@
+﻿Model,Siniflandirma,Veri_Kumesi,Kategori,Pencere_Sinifi,Pencere_Sayisi,Dogru_Tahmin,Hatali_Tahmin,Dogru_Tahmin_Orani
+Random_Forest,Ikili,Test,BENIGN,BENIGN,5937,5933,4,0.999326259053394
+Random_Forest,Ikili,Test,Botnet,Bot,3,2,1,0.6666666666666666
+Random_Forest,Ikili,Test,Brute Force,FTP-Patator,19,19,0,1.0
+Random_Forest,Ikili,Test,Brute Force,SSH-Patator,13,12,1,0.9230769230769231
+Random_Forest,Ikili,Test,DDoS,DDoS,633,631,2,0.9968404423380727
+Random_Forest,Ikili,Test,DoS,DoS GoldenEye,125,120,5,0.96
+Random_Forest,Ikili,Test,DoS,DoS Slowhttptest,50,46,4,0.92
+Random_Forest,Ikili,Test,DoS,DoS slowloris,178,75,103,0.42134831460674155
+Random_Forest,Ikili,Test,PortScan,PortScan,294,293,1,0.9965986394557823
+Random_Forest,Ikili,Test,Web Attack,Web Attack – Brute Force,8,8,0,1.0
+Random_Forest,Ikili,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571

@@ -1,0 +1,8 @@
+﻿Kategori,Etiket,Egitim_Pencere_Sayisi,Egitim_Orani_Yuzde
+BENIGN,0,20042,59.053
+Botnet,1,18,0.053
+Brute Force,2,297,0.8751
+DDoS,3,2876,8.474
+DoS,4,7386,21.7626
+PortScan,5,3239,9.5436
+Web Attack,6,81,0.2387

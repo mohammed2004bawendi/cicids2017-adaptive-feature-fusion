@@ -1,0 +1,93 @@
+{
+    "Toplam_Pencere": 48473,
+    "Toplam_Goruntu": 145419,
+    "Veri_Kumeleri": {
+        "Train": 33939,
+        "Validation": 7267,
+        "Test": 7267
+    },
+    "Kanal_Sayilari": {
+        "RGB": 3,
+        "GAF": 1,
+        "RP": 1
+    },
+    "Tensor_Bicimi": "NCHW",
+    "Veri_Tipi": "float32",
+    "Piksel_Araligi": [
+        0,
+        1
+    ],
+    "Ikili_Kategoriler": [
+        "BENIGN",
+        "Saldırı"
+    ],
+    "Cok_Sinifli_Kategoriler": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "Web Attack"
+    ],
+    "Sinif_Agirliklari": {
+        "Ikili": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "Cok_Sinifli": [
+            0.6505151987075806,
+            21.706594467163086,
+            5.343794345855713,
+            1.7172499895095825,
+            1.0715768337249756,
+            1.618163824081421,
+            10.232586860656738
+        ]
+    },
+    "Yeniden_Normalizasyon": false,
+    "Yeniden_Veri_Bolme": false,
+    "Veri_Artirma": false,
+    "Test_Model_Seciminde_Kullanildi": false,
+    "Goruntu_Manifestosu": "veriler/goruntuler/goruntu_manifestosu.parquet",
+    "Goruntu_Manifestosu_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+    "Egitim_Yapilandirmasi": {
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Optimizer": "Adam",
+        "Loss_Function": "CrossEntropyLoss",
+        "Early_Stopping_Patience": 8,
+        "Ozellik_Vektor_Boyutu": 32,
+        "Goruntu_Boyutu": [
+            32,
+            32
+        ],
+        "Ikili_Sinif_Sayisi": 2,
+        "Cok_Sinifli_Sinif_Sayisi": 7,
+        "Sinif_Agirlik_Yontemi": "Karekok_Dengeli",
+        "Model_Secim_Olcutu": "Macro_F1",
+        "Model_Secim_Kumesi": "Validation",
+        "Num_Workers": 0,
+        "Rastgele_Tohum": 42
+    },
+    "Deney_Ortami": {
+        "Python": "3.13.18",
+        "NumPy": "2.4.6",
+        "Pandas": "2.2.3",
+        "PyTorch": "2.14.1+cu130",
+        "Scikit_Learn": "1.6.1",
+        "Matplotlib": "3.10.0",
+        "CUDA": "13.0",
+        "cuDNN": 92900,
+        "GPU": "Tesla T4",
+        "GPU_Bellek_GiB": 14.56,
+        "CPU_Mantiksal_Cekirdek": 2,
+        "RAM_GiB": 12.67,
+        "Kullanilabilir_RAM_GiB": 10.7,
+        "Egitim_Cihazi": "cuda",
+        "Rastgele_Tohum": 42,
+        "Deterministik_Mod": "Uyarı modunda etkin",
+        "Hesaplama_Hassasiyeti": "Float32"
+    }
+}

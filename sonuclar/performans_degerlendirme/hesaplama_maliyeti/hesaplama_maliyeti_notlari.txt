@@ -1,0 +1,10 @@
+1. CPU ve GPU süreleri doğrudan hız üstünlüğü kanıtı olarak değerlendirilmemelidir.
+2. CNN eğitim süreleri epoch doğrulamasını da kapsamaktadır.
+3. Füzyon ve katkı modellerinin eğitim süreleri yalnızca dondurulmuş CNN özellikleriyle eğitilen başlıkları kapsamaktadır.
+4. Füzyon başlığı eğitim maliyeti, uçtan uca CNN ve füzyon sistemi maliyeti değildir.
+5. Ortak CNN özellikleri yeniden kullanıldığı için aynı CNN eğitim maliyeti tekrar toplanmamıştır.
+6. ML aday eğitim süreleri, seçilen model eğitim sürelerinden ayrı değerlendirilmelidir.
+7. Görüntü dönüşüm süresi ve disk kayıt süresi ayrı ölçümlerdir.
+8. CNN özellik çıkarma ölçümleri Train ve Validation kümelerine aittir; Test tahmin süresi olarak kullanılmamıştır.
+9. Toplu işlem başına ortalama süre, tek pencerenin gerçek zamanlı gecikmesi değildir.
+10. JSON süre adayları, kapsamları doğrulanmadan nihai test tahmin süresi olarak kullanılmamıştır.

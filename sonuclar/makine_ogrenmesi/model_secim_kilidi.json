@@ -1,0 +1,78 @@
+{
+    "model_secim_kumesi": "Validation",
+    "model_secim_olcutu": "Macro_F1",
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "test_ile_model_secimi": false,
+    "modeller": {
+        "Random_Forest_Ikili": {
+            "model_dosyasi": "random_forest_ikili.joblib",
+            "sha256": "15814217b1fd40c6b4e709f419b1732c05ca5048f330e1a368cf7c1c606a95e7",
+            "aday_no": 4,
+            "agirlik_yontemi": "Karekok_Dengeli",
+            "parametreler": {
+                "n_estimators": 150,
+                "max_depth": 24,
+                "min_samples_split": 2,
+                "min_samples_leaf": 1,
+                "max_features": "sqrt",
+                "criterion": "gini",
+                "bootstrap": true
+            },
+            "validation_macro_f1": 0.9976386503381078
+        },
+        "XGBoost_Ikili": {
+            "model_dosyasi": "xgboost_ikili.joblib",
+            "sha256": "e1f4ac6e40673499d12fc0f8c990f23369b1303b90550ea74874a8f9ed70dbab",
+            "aday_no": 4,
+            "agirlik_yontemi": "Karekok_Dengeli",
+            "parametreler": {
+                "n_estimators": 200,
+                "max_depth": 6,
+                "learning_rate": 0.05,
+                "subsample": 0.85,
+                "colsample_bytree": 0.7,
+                "min_child_weight": 2,
+                "gamma": 0,
+                "reg_alpha": 0,
+                "reg_lambda": 1,
+                "max_bin": 128
+            },
+            "validation_macro_f1": 0.9970932034881558
+        },
+        "Random_Forest_Cok_Sinifli": {
+            "model_dosyasi": "random_forest_cok_sinifli.joblib",
+            "sha256": "1437d192ac401d916121d38417808c79485b2bda7483f2bab2770cecdb890ac3",
+            "aday_no": 3,
+            "agirlik_yontemi": "Karekok_Dengeli",
+            "parametreler": {
+                "n_estimators": 100,
+                "max_depth": 16,
+                "min_samples_split": 4,
+                "min_samples_leaf": 2,
+                "max_features": "sqrt",
+                "criterion": "gini",
+                "bootstrap": true
+            },
+            "validation_macro_f1": 0.8460538167099284
+        },
+        "XGBoost_Cok_Sinifli": {
+            "model_dosyasi": "xgboost_cok_sinifli.joblib",
+            "sha256": "382341dc149be86d0162f05b2952dbe957508173cbe6ff75eaaa533312178e97",
+            "aday_no": 4,
+            "agirlik_yontemi": "Karekok_Dengeli",
+            "parametreler": {
+                "n_estimators": 200,
+                "max_depth": 6,
+                "learning_rate": 0.05,
+                "subsample": 0.85,
+                "colsample_bytree": 0.7,
+                "min_child_weight": 2,
+                "gamma": 0,
+                "reg_alpha": 0,
+                "reg_lambda": 1,
+                "max_bin": 128
+            },
+            "validation_macro_f1": 0.92256981650546
+        }
+    }
+}

@@ -1,0 +1,9 @@
+﻿Dosya Adı,Başlangıç,Etiketsiz,Sonsuz,Eksik,Negatif Süre,Tekrarlı,Temiz Örnek,Silinen Toplam
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,0,34,0,2,2,225707,38
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,0,371,0,36,1,286059,408
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,0,122,0,9,2,190900,133
+Monday-WorkingHours.pcap_ISCX.csv,529918,0,437,0,15,31,529435,483
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,0,207,0,4,142,288249,353
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,458968,288602,135,0,11,1,170219,288749
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,0,264,0,17,4,445624,285
+Wednesday-workingHours.pcap_ISCX.csv,692703,0,1297,0,21,16,691369,1334

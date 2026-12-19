@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Pencere_Sayisi,Orijinal_Boyut,Flatten_Boyutu,Ozellik_Sayisi,Veri_Tipi,Bellek_MiB,Flatten_Suresi_Saniye,SHA256_Kontrolu,Goruntu_Eslesmesi,Bilgi_Kaybi
+Train,33939,"(33939, 32, 20)","(33939, 640)",640,float32,82.86,2.0443000039449544e-05,Başarılı,Başarılı,False
+Validation,7267,"(7267, 32, 20)","(7267, 640)",640,float32,17.74,9.566000017002807e-06,Başarılı,Başarılı,False
+Test,7267,"(7267, 32, 20)","(7267, 640)",640,float32,17.74,8.972999978595908e-06,Başarılı,Başarılı,False

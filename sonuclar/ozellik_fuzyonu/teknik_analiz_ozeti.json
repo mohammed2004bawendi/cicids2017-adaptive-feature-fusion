@@ -1,0 +1,22 @@
+{
+    "Train_Pencere_Sayisi": 33939,
+    "Validation_Pencere_Sayisi": 7267,
+    "Ortak_Pencere_ID": 0,
+    "Ortak_Ozellik_SHA256": 0,
+    "Minimum_RMS_Mesafe": 6.361539927800635e-08,
+    "Medyan_RMS_Mesafe": 0.0018226159604679498,
+    "Ortalama_RMS_Mesafe": 0.030884483075214252,
+    "Sifir_Mesafeli_Pencere": 0,
+    "RF_Validation_Accuracy": 0.998211091234347,
+    "En_Onemli_Ozellikler": [
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Std"
+    ],
+    "Test_Kullanildi": false,
+    "Yeniden_Egitim": false,
+    "Yontem": "GPU aday komsu aramasi ve Float64 RMS kontrolu",
+    "Sinirlilik": "Yakın komşu benzerliği tek başına veri sızıntısını kanıtlamaz veya dışlamaz. Özellik önem değerleri nedensellik göstermez."
+}

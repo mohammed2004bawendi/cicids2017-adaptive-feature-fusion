@@ -1,0 +1,73 @@
+{
+    "egitim_ozeti": {
+        "Model": "Concatenation_Fusion",
+        "Yontem": "Concatenation",
+        "Siniflandirma": "Ikili",
+        "En_Iyi_Epoch": 4,
+        "Tamamlanan_Epoch": 12,
+        "Durma_Nedeni": "Early_Stopping",
+        "Egitim_Suresi_Saniye": 38.91057168300017,
+        "En_Iyi_Validation_Macro_F1": 0.9306953532200211,
+        "Toplam_Egitilebilir_Parametre": 194,
+        "CNN_Agirliklari_Donduruldu": true,
+        "Model_Dosyasi": "concatenation_fuzyon_ikili.pt",
+        "Model_SHA256": "af7025c30f07b00edf5253d159d073a1ad73593f4c81749ff6612330651fd222",
+        "Model_Dosya_Boyutu_MiB": 0.004231452941894531,
+        "Validation_Tahmin_SHA256": "8e3d76f28f50f07dd50123a0149600c922bf8724cb6b50827c464136ecc12f30"
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.9442686115315811,
+        "Precision": 0.8271324863883848,
+        "Recall": 0.9870059556036817,
+        "F1": 0.900024685262898,
+        "Macro_F1": 0.9306953532200211,
+        "Weighted_F1": 0.9457753444971368,
+        "Balanced_Accuracy": 0.9583553763258261,
+        "FPR": 0.07029520295202953,
+        "Macro_FPR": 0.04164462367417394,
+        "Saldiri_Recall": 0.9870059556036817,
+        "TN": 5039,
+        "FP": 381,
+        "FN": 24,
+        "TP": 1823,
+        "Dogru_Tahmin": 6862,
+        "Hatali_Tahmin": 405,
+        "Loss": 0.1371564808299351
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Optimizer": "Adam",
+        "Loss_Function": "Weighted CrossEntropyLoss",
+        "Early_Stopping_Patience": 8,
+        "Seed": 42,
+        "Model_Secim_Olcutu": "Validation Macro F1",
+        "CNN_Agirliklari_Donduruldu": true,
+        "Olcekleme": "Train tabanlı kol RMS",
+        "Mimari_SHA256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+        "Veri_Yapilandirmasi_SHA256": "6b6bce8c1a7f89d91b7488e28bbaac4f78624a7b85e16f647a6f3fd90c826f9f",
+        "Test_Kullanildi": false,
+        "Yontem": "Concatenation",
+        "Siniflandirma": "Ikili",
+        "Kol_Sirasi": [
+            "RGB",
+            "GAF",
+            "RP"
+        ],
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Saldırı"
+        ],
+        "Sinif_Agirliklari": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "RMS_Katsayilari": {
+            "RGB": 1.6784741326187647,
+            "GAF": 1.603968683423877,
+            "RP": 1.0950248351647363
+        }
+    }
+}

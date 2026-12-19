@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Goruntu_Sayisi,Goruntu_Boyutu,Kanal_Sayisi,Veri_Tipi,Minimum_Deger,Maksimum_Deger,Epsilon,Ortalama_Tekrarlama_Yogunlugu,Tam_Tekrarlama_Sayisi,Tam_Tekrarlama_Yuzdesi,Sifir_Tekrarlama_Sayisi,Donusum_Suresi_Saniye,Kayit_Suresi_Saniye,Dosya_Boyutu_MiB,Simetri_Kontrolu,Kosegen_Kontrolu,Dosya_Kontrolu
+Train,33939,"(33939, 32, 32, 1)",1,float32,0.0,1.0,0.001,0.3522142469882965,4340,12.787648428062113,56,3.316131,1.004474,132.57,Başarılı,Başarılı,Başarılı
+Validation,7267,"(7267, 32, 32, 1)",1,float32,0.0,1.0,0.001,0.4560302197933197,1392,19.155084629145453,1,0.680468,0.225791,28.39,Başarılı,Başarılı,Başarılı
+Test,7267,"(7267, 32, 32, 1)",1,float32,0.0,1.0,0.001,0.34832116961479187,559,7.6923076923076925,1,0.689682,0.220917,28.39,Başarılı,Başarılı,Başarılı

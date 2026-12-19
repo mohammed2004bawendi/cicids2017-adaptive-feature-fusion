@@ -1,0 +1,56 @@
+PROJE 1A - CICIDS2017
+NİHAİ BİLİMSEL SONUÇ ÖZETİ
+=================================================================
+
+BİLİMSEL SONUÇLAR
+
+1. CICIDS2017 veri setinden 48.473 adet 32 gözlemli trafik penceresi oluşturulmuştur.
+
+2. Her trafik penceresi RGB, GAF ve RP olmak üzere üç görüntü temsiline dönüştürülmüştür.
+
+3. İkili ve çok sınıflı sınıflandırma için toplam 22 model değerlendirilmiştir.
+
+4. Test kümesinde en yüksek gözlenen Macro-F1 değerleri XGBoost modellerine aittir.
+
+5. RGB, tek görüntü temsiline dayalı CNN modelleri arasında en yüksek test Macro-F1 değerlerini elde etmiştir.
+
+6. Çok sınıflı sınıflandırmada Concatenation Fusion, RGB CNN modeline göre sınırlı bir Macro-F1 artışı sağlamıştır.
+
+7. Adaptive Fusion ağırlıkları gerçek trafik kategorilerine göre farklı dağılımlar göstermiştir.
+
+8. Çok sınıflı Adaptive Fusion modelinde PortScan pencerelerinde GAF, DDoS pencerelerinde RGB ve BENIGN pencerelerinde RP baskın ağırlık almıştır.
+
+9. 18 derin öğrenme modelinin yeniden üretilen sınıf tahminleri kayıtlı test tahminleriyle tamamen eşleşmiştir.
+
+
+SINIRLILIKLAR
+
+1. Bazı kaynak dosyalardaki zaman damgaları dakika hassasiyetindedir. Dakika içindeki gerçek olay sırası kesin olarak bilinmemektedir.
+
+2. Zaman düzeltme ve kararlı sıralama yaklaşımı gerçek saniye bilgisi üretmez.
+
+3. Gruplama ve oturum temelli kontroller ilişkili kayıtların kümeler arasında dağılmasını azaltmayı amaçlamaktadır; tüm olası bağımlılıkları ortadan kaldırdığı garanti edilemez.
+
+4. Nadir saldırı kategorilerinin düşük test örneği sayısı genellenebilirliği sınırlandırmaktadır.
+
+5. DoS alt türlerinin kümeler arasındaki dağılımı farklılık göstermektedir.
+
+6. GAF ve RP dönüşümleri bazı özgün özellik bilgilerinin kaybına neden olabilir.
+
+7. Bağımsız CNN özellik uzaylarının boyutları anlamsal olarak hizalanmış olmak zorunda değildir.
+
+8. Adaptive Fusion ağırlıkları tek başına nedensel özellik katkısını kanıtlamaz.
+
+9. Bazı adaptif modellerde bir görüntü kolunun aşırı baskın hale geldiği gözlenmiştir.
+
+10. CPU ve GPU süreleri farklı donanım koşullarında ölçülmüştür.
+
+11. Toplu tahmin süreleri tek pencerenin gerçek zamanlı gecikmesi değildir.
+
+12. Test tahmin süreleri disk okuma ve görüntü dönüşüm maliyetini içermez.
+
+
+KONTROL UYARILARI
+
+- Model seçim kilidi dosyaları bulunamadı. Önceki notebook çıktıları ve seçim kayıtları ayrıca incelenmelidir.
+- Notebook kaydı kontrol edilmeli: 09_performans_degerlendirme.ipynb

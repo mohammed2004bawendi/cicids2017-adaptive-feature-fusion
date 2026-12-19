@@ -1,0 +1,7 @@
+﻿Model,Model_SHA256_Kontrolu,Tahmin_SHA256_Kontrolu,Checkpoint_Kontrolu,Pencere_Eslesme_Kontrolu,Validation_Tahmin_Kontrolu,Validation_Metrik_Kontrolu,Matematiksel_Fuzyon_Kontrolu,Parametre_Degismedi,Test_Kullanildi
+adaptive_rgb_gaf_katki_ikili,True,True,True,True,True,True,True,True,False
+adaptive_rgb_rp_katki_ikili,True,True,True,True,True,True,True,True,False
+adaptive_gaf_rp_katki_ikili,True,True,True,True,True,True,True,True,False
+adaptive_rgb_gaf_katki_cok_sinifli,True,True,True,True,True,True,True,True,False
+adaptive_rgb_rp_katki_cok_sinifli,True,True,True,True,True,True,True,True,False
+adaptive_gaf_rp_katki_cok_sinifli,True,True,True,True,True,True,True,True,False

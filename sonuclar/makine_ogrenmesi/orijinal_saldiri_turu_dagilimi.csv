@@ -1,0 +1,12 @@
+﻿Kategori,Pencere_Sinifi,Train,Validation
+BENIGN,BENIGN,20042,5420
+Botnet,Bot,18,4
+Brute Force,FTP-Patator,186,66
+Brute Force,SSH-Patator,111,39
+DDoS,DDoS,2876,184
+DoS,DoS GoldenEye,0,193
+DoS,DoS Hulk,7277,4
+DoS,DoS Slowhttptest,109,0
+PortScan,PortScan,3239,1342
+Web Attack,Web Attack – Brute Force,50,15
+Web Attack,Web Attack – XSS,31,0

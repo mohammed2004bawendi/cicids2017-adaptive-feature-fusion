@@ -1,0 +1,13 @@
+﻿Yontem,Siniflandirma,Veri_Kumesi,Pencere_Sayisi,Batch_Size,Batch_Sayisi,Batch_Boyutu,Shuffle,GPU_Aktarimi
+RGB,Ikili,Train,33939,32,1061,"(32, 3, 32, 32)",True,Başarılı
+RGB,Ikili,Validation,7267,32,228,"(32, 3, 32, 32)",False,Başarılı
+RGB,Cok_Sinifli,Train,33939,32,1061,"(32, 3, 32, 32)",True,Başarılı
+RGB,Cok_Sinifli,Validation,7267,32,228,"(32, 3, 32, 32)",False,Başarılı
+GAF,Ikili,Train,33939,32,1061,"(32, 1, 32, 32)",True,Başarılı
+GAF,Ikili,Validation,7267,32,228,"(32, 1, 32, 32)",False,Başarılı
+GAF,Cok_Sinifli,Train,33939,32,1061,"(32, 1, 32, 32)",True,Başarılı
+GAF,Cok_Sinifli,Validation,7267,32,228,"(32, 1, 32, 32)",False,Başarılı
+RP,Ikili,Train,33939,32,1061,"(32, 1, 32, 32)",True,Başarılı
+RP,Ikili,Validation,7267,32,228,"(32, 1, 32, 32)",False,Başarılı
+RP,Cok_Sinifli,Train,33939,32,1061,"(32, 1, 32, 32)",True,Başarılı
+RP,Cok_Sinifli,Validation,7267,32,228,"(32, 1, 32, 32)",False,Başarılı

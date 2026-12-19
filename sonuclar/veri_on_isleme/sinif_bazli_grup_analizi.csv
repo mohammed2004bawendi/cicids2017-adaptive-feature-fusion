@@ -1,0 +1,31 @@
+﻿Yöntem,Sınıf,Grup_Sayisi,Ornek_Sayisi
+Baglanti_Grubu,BENIGN,895289,2271007
+Baglanti_Grubu,Bot,1228,1956
+Baglanti_Grubu,DDoS,45392,128025
+Baglanti_Grubu,DoS GoldenEye,7458,10293
+Baglanti_Grubu,DoS Hulk,14108,230123
+Baglanti_Grubu,DoS Slowhttptest,4216,5499
+Baglanti_Grubu,DoS slowloris,3873,5796
+Baglanti_Grubu,FTP-Patator,3991,7935
+Baglanti_Grubu,Heartbleed,1,11
+Baglanti_Grubu,Infiltration,6,36
+Baglanti_Grubu,PortScan,158550,158804
+Baglanti_Grubu,SSH-Patator,2979,5897
+Baglanti_Grubu,Web Attack – Brute Force,1363,1507
+Baglanti_Grubu,Web Attack – Sql Injection,12,21
+Baglanti_Grubu,Web Attack – XSS,631,652
+IP_Cifti,BENIGN,61978,2271007
+IP_Cifti,Bot,7,1956
+IP_Cifti,DDoS,1,128025
+IP_Cifti,DoS GoldenEye,1,10293
+IP_Cifti,DoS Hulk,1,230123
+IP_Cifti,DoS Slowhttptest,1,5499
+IP_Cifti,DoS slowloris,1,5796
+IP_Cifti,FTP-Patator,1,7935
+IP_Cifti,Heartbleed,1,11
+IP_Cifti,Infiltration,1,36
+IP_Cifti,PortScan,1,158804
+IP_Cifti,SSH-Patator,1,5897
+IP_Cifti,Web Attack – Brute Force,1,1507
+IP_Cifti,Web Attack – Sql Injection,1,21
+IP_Cifti,Web Attack – XSS,1,652

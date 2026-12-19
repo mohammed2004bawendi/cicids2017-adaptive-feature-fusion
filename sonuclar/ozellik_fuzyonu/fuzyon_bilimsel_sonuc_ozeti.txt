@@ -1,0 +1,33 @@
+PROJE 1a - CICIDS2017
+ÖZELLİK FÜZYONU BİLİMSEL SONUÇ ÖZETİ
+
+Altı temel füzyon modeli eğitilmiştir.
+Model seçimi doğrulama Macro F1 skoruna göre yapılmıştır.
+CNN özellik çıkarıcıları dondurulmuştur.
+RMS ölçekleme katsayıları yalnızca Train verisinden hesaplanmıştır.
+
+Toplam epoch sayısı: 99
+Toplam füzyon eğitim süresi: 301.2164 saniye
+
+IKILI SINIFLANDIRMA
+Concatenation: Accuracy=%94.4269, Macro F1=%93.0695, FPR=%7.0295
+Equal_Weight: Accuracy=%94.5507, Macro F1=%93.2019, FPR=%6.7528
+Adaptive: Accuracy=%94.4131, Macro F1=%93.0535, FPR=%7.0480
+En başarılı füzyon: Equal_Weight
+
+COK_SINIFLI SINIFLANDIRMA
+Concatenation: Accuracy=%93.1196, Macro F1=%76.1730, FPR=%7.1218
+Equal_Weight: Accuracy=%92.8168, Macro F1=%75.6523, FPR=%7.6199
+Adaptive: Accuracy=%93.3810, Macro F1=%76.5715, FPR=%6.9926
+En başarılı füzyon: Adaptive
+
+BİLİMSEL DEĞERLENDİRME
+
+Çoklu görüntü kullanımı her görevde performans artışı sağlamak zorunda değildir.
+Bağımsız eğitilen CNN özelliklerinin aynı boyutta olması, boyutların anlamsal olarak hizalandığını göstermez.
+Adaptif ağırlıklar örneğe ve sınıflandırma görevine göre farklılaşmaktadır.
+Ortalama ağırlıklar tek başına nedensel temsil katkısını kanıtlamaz.
+Nadir sınıflardaki düşük örnek sayısı Macro F1 skorunun yorumlanmasını sınırlandırmaktadır.
+Füzyon sonuçları katkı analizi ve nihai test değerlendirmesi ile birlikte ele alınmalıdır.
+
+Bu aşamada füzyon modelleri için Test kümesi kullanılmamıştır.

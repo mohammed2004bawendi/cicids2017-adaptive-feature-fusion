@@ -1,0 +1,13 @@
+﻿Siniflandirma,Veri_Kumesi,Kombinasyon,Tensor_Boyutu,Kol_Sayisi,Kol_Basina_Ozellik,Agirlik_Agi_Giris_Boyutu,Fuzyon_Cikis_Boyutu,Kontrol
+Ikili,Train,RGB_GAF,"(33939, 2, 32)",2,32,64,32,True
+Ikili,Train,RGB_RP,"(33939, 2, 32)",2,32,64,32,True
+Ikili,Train,GAF_RP,"(33939, 2, 32)",2,32,64,32,True
+Ikili,Validation,RGB_GAF,"(7267, 2, 32)",2,32,64,32,True
+Ikili,Validation,RGB_RP,"(7267, 2, 32)",2,32,64,32,True
+Ikili,Validation,GAF_RP,"(7267, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Train,RGB_GAF,"(33939, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Train,RGB_RP,"(33939, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Train,GAF_RP,"(33939, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Validation,RGB_GAF,"(7267, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Validation,RGB_RP,"(7267, 2, 32)",2,32,64,32,True
+Cok_Sinifli,Validation,GAF_RP,"(7267, 2, 32)",2,32,64,32,True

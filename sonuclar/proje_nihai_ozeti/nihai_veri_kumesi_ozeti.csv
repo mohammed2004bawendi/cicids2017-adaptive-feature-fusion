@@ -1,0 +1,4 @@
+﻿Veri_Kumesi,Pencere_Sayisi,Pencere_Uzunlugu,Ozellik_Sayisi,Kayit_Sayisi,BENIGN,Saldiri
+train,33939,32,20,1086048,20042,13897
+validation,7267,32,20,232544,5420,1847
+test,7267,32,20,232544,5937,1330

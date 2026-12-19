@@ -1,0 +1,78 @@
+{
+    "yontem": "Recurrence Plot",
+    "yaklasim": "Çok değişkenli Recurrence Plot",
+    "goruntu_boyutu": [
+        32,
+        32,
+        1
+    ],
+    "matris_formati": "NHWC",
+    "veri_tipi": "float32",
+    "piksel_degerleri": [
+        0,
+        1
+    ],
+    "uzaklik_yontemi": "RMS Euclidean Distance",
+    "uzaklik_formulu": "sqrt(mean((x_i-x_j)^2))",
+    "rp_formulu": "R_ij = 1 if d_ij <= epsilon else 0",
+    "epsilon": 0.001,
+    "epsilon_adaylari": [
+        0.001,
+        0.005,
+        0.01,
+        0.025,
+        0.05,
+        0.075,
+        0.1,
+        0.125,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.4,
+        0.5,
+        0.75
+    ],
+    "epsilon_secim_kumesi": "Validation",
+    "epsilon_secim_olcutu": "Maksimum ortalama ikili entropi",
+    "epsilon_secim_suresi_saniye": 2.2351294860000053,
+    "epsilon_seciminde_kosegen_haric": true,
+    "epsilon_seciminde_test_kullanimi": false,
+    "epsilon_seciminde_etiket_kullanimi": false,
+    "ozellik_sayisi": 20,
+    "ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "yeniden_normalizasyon": false,
+    "ana_kosegen": 1,
+    "gorsel_renk_esleme": {
+        "1": "Siyah",
+        "0": "Beyaz"
+    },
+    "dosyalar": {
+        "Train": "rp_train.npy",
+        "Validation": "rp_validation.npy",
+        "Test": "rp_test.npy"
+    },
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "toplam_goruntu_sayisi": 48473
+}

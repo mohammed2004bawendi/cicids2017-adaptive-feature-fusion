@@ -1,0 +1,15 @@
+{
+    "Model_Sayisi": 18,
+    "Tekrar_Sayisi": 3,
+    "Toplam_Olcum": 54,
+    "Test_Pencere_Sayisi": 7267,
+    "Cihaz": "Tesla T4",
+    "Batch_Size": 32,
+    "Grafik_Sayisi": 2,
+    "Toplam_Farkli_Tahmin": 0,
+    "Model_Butunlugu": true,
+    "Yeniden_Egitim": false,
+    "Test_Ile_Model_Secimi": false,
+    "Kayitli_Tahminler_Degistirildi": false,
+    "Olcum_Kapsami": "Hazır test görüntülerinden sınıf tahminine; CPU-GPU aktarımı, CNN özellik çıkarma, gerektiğinde RMS ölçekleme, füzyon ve sınıflandırma dahil. Disk okuma ve görüntü dönüşümü hariç."
+}

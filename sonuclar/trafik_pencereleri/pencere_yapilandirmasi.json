@@ -1,0 +1,140 @@
+{
+    "veri_seti": "CICIDS2017",
+    "veri_seti_surumu": "GeneratedLabelledFlows",
+    "rastgele_tohum": 42,
+    "toplam_pencere_sayisi": 48473,
+    "toplam_kayit_sayisi": 1551136,
+    "pencere_uzunlugu": 32,
+    "ozellik_sayisi": 20,
+    "ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "kirmizi_kanal": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std"
+    ],
+    "yesil_kanal": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean"
+    ],
+    "mavi_kanal": [
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "veri_tipi": "float32",
+    "deger_araligi": [
+        0,
+        1
+    ],
+    "goruntu_boyutu": [
+        32,
+        32
+    ],
+    "kategoriler": [
+        "BENIGN",
+        "Botnet",
+        "Brute Force",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "Web Attack"
+    ],
+    "ikili_etiket_esleme": {
+        "BENIGN": 0,
+        "Saldırı": 1
+    },
+    "cok_sinifli_etiket_esleme": {
+        "BENIGN": 0,
+        "Botnet": 1,
+        "Brute Force": 2,
+        "DDoS": 3,
+        "DoS": 4,
+        "PortScan": 5,
+        "Web Attack": 6
+    },
+    "veri_kumeleri": {
+        "Train": 33939,
+        "Validation": 7267,
+        "Test": 7267
+    },
+    "matris_boyutlari": {
+        "Train": [
+            33939,
+            32,
+            20
+        ],
+        "Validation": [
+            7267,
+            32,
+            20
+        ],
+        "Test": [
+            7267,
+            32,
+            20
+        ]
+    },
+    "dosyalar": {
+        "Train": {
+            "X": "X_train.npy",
+            "y_binary": "y_binary_train.npy",
+            "y_multi": "y_multi_train.npy",
+            "pencere_id": "pencere_id_train.npy",
+            "metadata": "metadata_train.parquet"
+        },
+        "Validation": {
+            "X": "X_validation.npy",
+            "y_binary": "y_binary_validation.npy",
+            "y_multi": "y_multi_validation.npy",
+            "pencere_id": "pencere_id_validation.npy",
+            "metadata": "metadata_validation.parquet"
+        },
+        "Test": {
+            "X": "X_test.npy",
+            "y_binary": "y_binary_test.npy",
+            "y_multi": "y_multi_test.npy",
+            "pencere_id": "pencere_id_test.npy",
+            "metadata": "metadata_test.parquet"
+        }
+    },
+    "manifesto_dosyasi": "pencere_manifestosu.parquet",
+    "on_isleme_yapilandirma_sha256": "2bb4ac4f8a8320f0012a95af1bcc2fee44b36d2451f707d9459bf4f0a6abb4b1",
+    "yeniden_veri_bolme": false,
+    "yeniden_normalizasyon": false,
+    "yeniden_ornekleme": false,
+    "sha256_kontrolu": true,
+    "durum": "Tamamlandı"
+}

@@ -1,0 +1,13 @@
+﻿Siniflandirma,Kombinasyon,Veri_Kumesi,Pencere_Sayisi,Batch_Size,Batch_Sayisi,Shuffle,Kontrol
+Ikili,RGB_GAF,Train,33939,32,1061,True,True
+Ikili,RGB_GAF,Validation,7267,32,228,False,True
+Ikili,RGB_RP,Train,33939,32,1061,True,True
+Ikili,RGB_RP,Validation,7267,32,228,False,True
+Ikili,GAF_RP,Train,33939,32,1061,True,True
+Ikili,GAF_RP,Validation,7267,32,228,False,True
+Cok_Sinifli,RGB_GAF,Train,33939,32,1061,True,True
+Cok_Sinifli,RGB_GAF,Validation,7267,32,228,False,True
+Cok_Sinifli,RGB_RP,Train,33939,32,1061,True,True
+Cok_Sinifli,RGB_RP,Validation,7267,32,228,False,True
+Cok_Sinifli,GAF_RP,Train,33939,32,1061,True,True
+Cok_Sinifli,GAF_RP,Validation,7267,32,228,False,True

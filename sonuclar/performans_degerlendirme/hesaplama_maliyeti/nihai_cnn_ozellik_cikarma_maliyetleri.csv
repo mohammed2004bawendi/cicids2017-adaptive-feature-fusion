@@ -1,0 +1,13 @@
+﻿Yontem,Siniflandirma,Veri_Kumesi,Pencere_Sayisi,Cikarma_Suresi_Saniye,Pencere_Basina_ms,Cihaz,Olcum_Kapsami
+RGB,Ikili,Train,33939,2.6312852679998286,0.077529840832076,GPU,Train/Validation CNN özellik çıkarma
+RGB,Ikili,Validation,7267,0.5857638580000639,0.0806060077060773,GPU,Train/Validation CNN özellik çıkarma
+GAF,Ikili,Train,33939,1.6578917279998675,0.0488491625563472,GPU,Train/Validation CNN özellik çıkarma
+GAF,Ikili,Validation,7267,0.354428600999654,0.0487723408558764,GPU,Train/Validation CNN özellik çıkarma
+RP,Ikili,Train,33939,1.3080744260000756,0.0385419259848574,GPU,Train/Validation CNN özellik çıkarma
+RP,Ikili,Validation,7267,0.174084553999819,0.0239554911242354,GPU,Train/Validation CNN özellik çıkarma
+RGB,Cok_Sinifli,Train,33939,0.7602460590001101,0.0224003670997999,GPU,Train/Validation CNN özellik çıkarma
+RGB,Cok_Sinifli,Validation,7267,0.1777311420000842,0.0244572921425738,GPU,Train/Validation CNN özellik çıkarma
+GAF,Cok_Sinifli,Train,33939,0.7186880140002359,0.0211758747753391,GPU,Train/Validation CNN özellik çıkarma
+GAF,Cok_Sinifli,Validation,7267,0.1713429540000106,0.0235782240264222,GPU,Train/Validation CNN özellik çıkarma
+RP,Cok_Sinifli,Train,33939,0.7163568729997678,0.0211071885736105,GPU,Train/Validation CNN özellik çıkarma
+RP,Cok_Sinifli,Validation,7267,0.1698778330001005,0.0233766111187698,GPU,Train/Validation CNN özellik çıkarma

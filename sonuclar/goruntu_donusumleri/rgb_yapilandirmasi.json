@@ -1,0 +1,62 @@
+{
+    "yontem": "RGB Mapping",
+    "goruntu_boyutu": [
+        32,
+        32,
+        3
+    ],
+    "matris_formati": "NHWC",
+    "veri_tipi": "float32",
+    "deger_araligi": [
+        0,
+        1
+    ],
+    "normalizasyon": "Ön işleme aşamasındaki Min-Max",
+    "yeniden_normalizasyon": false,
+    "ozellik_sayisi": 20,
+    "zero_padding": true,
+    "kanallar": {
+        "R": {
+            "ozellikler": [
+                "Total Fwd Packets",
+                "Total Backward Packets",
+                "Total Length of Fwd Packets",
+                "Total Length of Bwd Packets",
+                "Packet Length Mean",
+                "Packet Length Std"
+            ],
+            "sifir_sutun_sayisi": 26
+        },
+        "G": {
+            "ozellikler": [
+                "Flow Duration",
+                "Flow IAT Mean",
+                "Flow IAT Std",
+                "Flow IAT Max",
+                "Fwd IAT Mean",
+                "Bwd IAT Mean"
+            ],
+            "sifir_sutun_sayisi": 26
+        },
+        "B": {
+            "ozellikler": [
+                "Protocol_TCP",
+                "Protocol_UDP",
+                "Protocol_Other",
+                "SYN Flag Count",
+                "ACK Flag Count",
+                "FIN Flag Count",
+                "RST Flag Count",
+                "PSH Flag Count"
+            ],
+            "sifir_sutun_sayisi": 24
+        }
+    },
+    "dosyalar": {
+        "Train": "rgb_train.npy",
+        "Validation": "rgb_validation.npy",
+        "Test": "rgb_test.npy"
+    },
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "toplam_goruntu_sayisi": 48473
+}

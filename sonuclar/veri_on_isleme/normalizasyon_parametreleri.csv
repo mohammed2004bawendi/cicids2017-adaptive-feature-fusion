@@ -1,0 +1,21 @@
+﻿Ozellik,Egitim_Minimum,Egitim_Maksimum,Olcek,Sabit_Ozellik
+Total Fwd Packets,1.0,9692.0,0.00010318852543597152,False
+Total Backward Packets,0.0,12392.0,8.069722401549386e-05,False
+Total Length of Fwd Packets,0.0,258426.0,3.869579686254479e-06,False
+Total Length of Bwd Packets,0.0,27400000.0,3.6496350364963505e-08,False
+Packet Length Mean,0.0,3337.142857,0.00029965753425940315,False
+Packet Length Std,0.0,4731.522394,0.0002113484660387724,False
+Flow Duration,1.0,119999965.0,8.333335833334084e-09,False
+Flow IAT Mean,0.5,114000000.0,8.77192986303478e-09,False
+Flow IAT Std,0.0,84800261.56640792,1.1792416456367769e-08,False
+Flow IAT Max,1.0,120000000.0,8.333333402777778e-09,False
+Fwd IAT Mean,0.0,120000000.0,8.333333333333334e-09,False
+Bwd IAT Mean,0.0,120000000.0,8.333333333333334e-09,False
+Protocol_TCP,0.0,1.0,1.0,False
+Protocol_UDP,0.0,1.0,1.0,False
+Protocol_Other,0.0,1.0,1.0,False
+SYN Flag Count,0.0,1.0,1.0,False
+ACK Flag Count,0.0,1.0,1.0,False
+FIN Flag Count,0.0,1.0,1.0,False
+RST Flag Count,0.0,1.0,1.0,False
+PSH Flag Count,0.0,1.0,1.0,False

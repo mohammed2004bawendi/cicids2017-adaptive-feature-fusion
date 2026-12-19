@@ -1,0 +1,83 @@
+{
+    "egitim_ozeti": {
+        "Model": "Adaptive_Fusion",
+        "Yontem": "Adaptive",
+        "Siniflandirma": "Cok_Sinifli",
+        "En_Iyi_Epoch": 13,
+        "Tamamlanan_Epoch": 21,
+        "Durma_Nedeni": "Early_Stopping",
+        "Egitim_Suresi_Saniye": 70.92476137500034,
+        "En_Iyi_Validation_Macro_F1": 0.7657151075304076,
+        "Toplam_Egitilebilir_Parametre": 3434,
+        "CNN_Agirliklari_Donduruldu": true,
+        "Model_Dosyasi": "adaptive_fuzyon_cok_sinifli.pt",
+        "Model_SHA256": "1f31cc5f506befa9970b3a92b32aadea17328e9afc97467c54d116649b0bd869",
+        "Model_Dosya_Boyutu_MiB": 0.017800331115722656,
+        "Validation_Tahmin_SHA256": "8b73270461dd0b7adce5059b4065766239ba69167c97876c49a1c78821d9b97f"
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.9338103756708408,
+        "Precision": 0.7946758544108578,
+        "Recall": 0.7644205426397661,
+        "F1": 0.7657151075304076,
+        "Macro_F1": 0.7657151075304076,
+        "Weighted_F1": 0.9350397887422744,
+        "Balanced_Accuracy": 0.7644205426397661,
+        "FPR": 0.06992619926199262,
+        "Macro_FPR": 0.013188810809386223,
+        "Saldiri_Recall": 0.9805089334055225,
+        "TN": 5041,
+        "FP": 379,
+        "FN": 36,
+        "TP": 1811,
+        "Dogru_Tahmin": 6786,
+        "Hatali_Tahmin": 481,
+        "Loss": 0.3193998088751317
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Optimizer": "Adam",
+        "Loss_Function": "Weighted CrossEntropyLoss",
+        "Early_Stopping_Patience": 8,
+        "Seed": 42,
+        "Model_Secim_Olcutu": "Validation Macro F1",
+        "CNN_Agirliklari_Donduruldu": true,
+        "Olcekleme": "Train tabanlı kol RMS",
+        "Mimari_SHA256": "f495b83ed1b6df6bc7c770aed2d4b49bc68f77391f2f57d19268099b8e027f07",
+        "Veri_Yapilandirmasi_SHA256": "6b6bce8c1a7f89d91b7488e28bbaac4f78624a7b85e16f647a6f3fd90c826f9f",
+        "Test_Kullanildi": false,
+        "Yontem": "Adaptive",
+        "Siniflandirma": "Cok_Sinifli",
+        "Kol_Sirasi": [
+            "RGB",
+            "GAF",
+            "RP"
+        ],
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Botnet",
+            "Brute Force",
+            "DDoS",
+            "DoS",
+            "PortScan",
+            "Web Attack"
+        ],
+        "Sinif_Agirliklari": [
+            0.6505151987075806,
+            21.706594467163086,
+            5.343794345855713,
+            1.7172499895095825,
+            1.0715768337249756,
+            1.618163824081421,
+            10.232586860656738
+        ],
+        "RMS_Katsayilari": {
+            "RGB": 8.387601262418919,
+            "GAF": 6.0774646143492985,
+            "RP": 4.8361347088565125
+        }
+    }
+}

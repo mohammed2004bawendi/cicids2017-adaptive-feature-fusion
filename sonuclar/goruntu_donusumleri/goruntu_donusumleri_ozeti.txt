@@ -1,0 +1,93 @@
+CICIDS2017 GÖRÜNTÜ DÖNÜŞÜMLERİ ÖZETİ
+==================================================
+
+Toplam trafik penceresi: 48473
+Toplam görüntü sayısı: 145419
+Ortak özellik sayısı: 20
+Görüntü boyutu: 32 x 32
+Veri tipi: float32
+Piksel değer aralığı: [0, 1]
+
+RGB MAPPING
+--------------------------------------------------
+Görüntü sayısı: 48473
+Kanal sayısı: 3
+Kırmızı kanal: 6 özellik
+Yeşil kanal: 6 özellik
+Mavi kanal: 8 özellik
+Kullanılmayan sütunlar sıfır ile doldurulmuştur.
+
+GRAMIAN ANGULAR FIELD
+--------------------------------------------------
+Görüntü sayısı: 48473
+Kanal sayısı: 1
+Yöntem: Çok değişkenli GASF ortalaması
+20 özelliğin GASF matrisleri birleştirilmiştir.
+GAF değerleri sabit dönüşümle [0, 1] aralığına
+taşınmıştır.
+
+RECURRENCE PLOT
+--------------------------------------------------
+Görüntü sayısı: 48473
+Kanal sayısı: 1
+Uzaklık: RMS Öklid uzaklığı
+Epsilon: 0.001
+Epsilon seçim kümesi: Validation
+Seçim ölçütü: Maksimum ortalama ikili entropi
+Seçim sırasında test kümesi kullanılmamıştır.
+
+Tam tekrarlama görüntüsü: 6291
+Tam tekrarlama oranı: %12.98
+
+GÖRÜNTÜ TEKRARI ANALİZİ
+--------------------------------------------------
+Yontem  Toplam_Goruntu  Benzersiz_Goruntu  Kumeler_Arasi_Ortak_Hash  Ortak_Hash_Iceren_Goruntu  Train_Farkli_Etiketli_Ortak_Hash
+   RGB           48473              48473                         0                          0                                 0
+   GAF           48473              48473                         0                          0                                 0
+    RP           48473              40576                       100                       7873                                70
+
+DÖNÜŞÜM MALİYETİ
+--------------------------------------------------
+Toplam dönüşüm süresi:
+6.8952 saniye
+
+Toplam görüntü dosyası boyutu:
+946.74 MiB
+
+Dönüşüm süresine dosya kaydı, bütünlük kontrolü
+ve epsilon seçimi dahil değildir.
+Süreler tek çalıştırmaya ait ölçümlerdir.
+
+SINIRLILIKLAR
+--------------------------------------------------
+1. RGB kanal organizasyonu ve sıfır doldurma
+   nedeniyle görüntülerin önemli bir bölümü sıfırdır.
+
+2. GAF ortalama yaklaşımı bazı özelliklere özgü
+   zamansal bilgileri azaltabilir.
+
+3. RP eşikleme işlemi sayısal bilgi kaybına
+   neden olabilir.
+
+4. Seçilen epsilon, denenen adaylar arasında
+   en yüksek ortalama entropiyi sağlamıştır.
+   Küresel optimum olduğu iddia edilmemektedir.
+
+5. Bazı PortScan pencerelerinde RP tam tekrarlama,
+   GAF ise sabite yakın görüntü üretmiştir.
+
+6. Farklı trafik pencereleri aynı görüntüyü
+   üretebilir. Bu durum tek başına veri
+   sızıntısının kanıtı değildir.
+
+7. Karşılaştırılabilirliği korumak için görüntü
+   tekrarları nedeniyle örnek silinmemiştir.
+
+8. Zaman damgası hassasiyeti ve sınıf dengesizliği
+   ile ilgili önceki sınırlılıklar geçerlidir.
+
+SONRAKİ AŞAMA
+--------------------------------------------------
+05_makine_ogrenmesi.ipynb
+
+Random Forest ve XGBoost

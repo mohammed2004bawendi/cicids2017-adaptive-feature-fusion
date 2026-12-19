@@ -1,0 +1,9 @@
+﻿Dosya Adı,Etiketli Satır,Saniyeli Kayıt,Dakikalı Kayıt,AM/PM İçeren Kayıt,Geçersiz Zaman Damgası,Benzersiz Zaman Damgası,Aynı Zamanı Paylaşan Kayıt,Geri Giden Zaman,Ham Minimum Zaman,Ham Maksimum Zaman,Orijinal Sıra Kronolojik
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,225745,0,225745,0,0,93,225745,0,2017-07-07 03:30:00,2017-07-07 05:02:00,Evet
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,286467,0,286467,0,0,150,286467,0,2017-07-07 01:00:00,2017-07-07 03:29:00,Evet
+Friday-WorkingHours-Morning.pcap_ISCX.csv,191033,0,191033,0,0,241,191033,0,2017-07-07 08:59:00,2017-07-07 12:59:00,Evet
+Monday-WorkingHours.pcap_ISCX.csv,529918,529918,0,0,0,25998,527646,208847,2017-07-03 01:00:01,2017-07-03 12:59:58,Hayır
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,288602,0,288602,0,0,245,288602,0,2017-07-06 01:00:00,2017-07-06 05:04:00,Evet
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,170366,0,170366,0,0,241,170366,0,2017-07-06 08:59:00,2017-07-06 12:59:00,Evet
+Tuesday-WorkingHours.pcap_ISCX.csv,445909,0,445909,0,0,488,445908,159424,2017-07-04 01:00:00,2017-07-04 12:59:00,Hayır
+Wednesday-workingHours.pcap_ISCX.csv,692703,0,692703,0,0,509,692701,163908,2017-07-05 01:00:00,2017-07-05 12:59:00,Hayır

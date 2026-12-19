@@ -1,0 +1,46 @@
+﻿Blok_Suresi_Dk,Sinif,Pencere_Sayisi,Uygun_Blok_Sayisi
+1,BENIGN,31435,2145
+1,Bot,0,0
+1,DDoS,3993,21
+1,DoS GoldenEye,316,8
+1,DoS Hulk,6283,20
+1,DoS Slowhttptest,163,15
+1,DoS slowloris,169,23
+1,FTP-Patator,223,62
+1,Heartbleed,0,0
+1,Infiltration,0,0
+1,PortScan,4643,14
+1,SSH-Patator,157,62
+1,Web Attack – Brute Force,0,0
+1,Web Attack – Sql Injection,0,0
+1,Web Attack – XSS,0,0
+5,BENIGN,36757,490
+5,Bot,26,7
+5,DDoS,3993,5
+5,DoS GoldenEye,316,2
+5,DoS Hulk,6283,6
+5,DoS Slowhttptest,164,5
+5,DoS slowloris,176,6
+5,FTP-Patator,223,14
+5,Heartbleed,0,0
+5,Infiltration,0,0
+5,PortScan,4649,7
+5,SSH-Patator,172,14
+5,Web Attack – Brute Force,0,0
+5,Web Attack – Sql Injection,0,0
+5,Web Attack – XSS,0,0
+10,BENIGN,39036,248
+10,Bot,34,6
+10,DDoS,3993,3
+10,DoS GoldenEye,316,1
+10,DoS Hulk,6283,3
+10,DoS Slowhttptest,164,3
+10,DoS slowloris,178,4
+10,FTP-Patator,223,8
+10,Heartbleed,0,0
+10,Infiltration,0,0
+10,PortScan,4649,6
+10,SSH-Patator,174,8
+10,Web Attack – Brute Force,0,0
+10,Web Attack – Sql Injection,0,0
+10,Web Attack – XSS,0,0

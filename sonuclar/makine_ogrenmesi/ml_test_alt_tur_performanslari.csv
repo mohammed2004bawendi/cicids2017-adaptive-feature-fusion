@@ -1,0 +1,45 @@
+﻿Model,Siniflandirma,Veri_Kumesi,Kategori,Pencere_Sinifi,Pencere_Sayisi,Dogru_Tahmin,Hatali_Tahmin,Dogru_Tahmin_Orani
+Random_Forest,Ikili,Test,BENIGN,BENIGN,5937,5933,4,0.999326259053394
+Random_Forest,Ikili,Test,Botnet,Bot,3,2,1,0.6666666666666666
+Random_Forest,Ikili,Test,Brute Force,FTP-Patator,19,19,0,1.0
+Random_Forest,Ikili,Test,Brute Force,SSH-Patator,13,12,1,0.9230769230769231
+Random_Forest,Ikili,Test,DDoS,DDoS,633,631,2,0.9968404423380727
+Random_Forest,Ikili,Test,DoS,DoS GoldenEye,125,120,5,0.96
+Random_Forest,Ikili,Test,DoS,DoS Slowhttptest,50,46,4,0.92
+Random_Forest,Ikili,Test,DoS,DoS slowloris,178,75,103,0.42134831460674155
+Random_Forest,Ikili,Test,PortScan,PortScan,294,293,1,0.9965986394557823
+Random_Forest,Ikili,Test,Web Attack,Web Attack – Brute Force,8,8,0,1.0
+Random_Forest,Ikili,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571
+XGBoost,Ikili,Test,BENIGN,BENIGN,5937,5930,7,0.9988209533434395
+XGBoost,Ikili,Test,Botnet,Bot,3,3,0,1.0
+XGBoost,Ikili,Test,Brute Force,FTP-Patator,19,19,0,1.0
+XGBoost,Ikili,Test,Brute Force,SSH-Patator,13,13,0,1.0
+XGBoost,Ikili,Test,DDoS,DDoS,633,632,1,0.9984202211690363
+XGBoost,Ikili,Test,DoS,DoS GoldenEye,125,118,7,0.944
+XGBoost,Ikili,Test,DoS,DoS Slowhttptest,50,47,3,0.94
+XGBoost,Ikili,Test,DoS,DoS slowloris,178,86,92,0.48314606741573035
+XGBoost,Ikili,Test,PortScan,PortScan,294,294,0,1.0
+XGBoost,Ikili,Test,Web Attack,Web Attack – Brute Force,8,7,1,0.875
+XGBoost,Ikili,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571
+Random_Forest,Cok_Sinifli,Test,BENIGN,BENIGN,5937,5937,0,1.0
+Random_Forest,Cok_Sinifli,Test,Botnet,Bot,3,3,0,1.0
+Random_Forest,Cok_Sinifli,Test,Brute Force,FTP-Patator,19,19,0,1.0
+Random_Forest,Cok_Sinifli,Test,Brute Force,SSH-Patator,13,13,0,1.0
+Random_Forest,Cok_Sinifli,Test,DDoS,DDoS,633,631,2,0.9968404423380727
+Random_Forest,Cok_Sinifli,Test,DoS,DoS GoldenEye,125,17,108,0.136
+Random_Forest,Cok_Sinifli,Test,DoS,DoS Slowhttptest,50,41,9,0.82
+Random_Forest,Cok_Sinifli,Test,DoS,DoS slowloris,178,74,104,0.4157303370786517
+Random_Forest,Cok_Sinifli,Test,PortScan,PortScan,294,279,15,0.9489795918367347
+Random_Forest,Cok_Sinifli,Test,Web Attack,Web Attack – Brute Force,8,8,0,1.0
+Random_Forest,Cok_Sinifli,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571
+XGBoost,Cok_Sinifli,Test,BENIGN,BENIGN,5937,5935,2,0.999663129526697
+XGBoost,Cok_Sinifli,Test,Botnet,Bot,3,3,0,1.0
+XGBoost,Cok_Sinifli,Test,Brute Force,FTP-Patator,19,19,0,1.0
+XGBoost,Cok_Sinifli,Test,Brute Force,SSH-Patator,13,13,0,1.0
+XGBoost,Cok_Sinifli,Test,DDoS,DDoS,633,632,1,0.9984202211690363
+XGBoost,Cok_Sinifli,Test,DoS,DoS GoldenEye,125,70,55,0.56
+XGBoost,Cok_Sinifli,Test,DoS,DoS Slowhttptest,50,46,4,0.92
+XGBoost,Cok_Sinifli,Test,DoS,DoS slowloris,178,60,118,0.33707865168539325
+XGBoost,Cok_Sinifli,Test,PortScan,PortScan,294,285,9,0.9693877551020408
+XGBoost,Cok_Sinifli,Test,Web Attack,Web Attack – Brute Force,8,8,0,1.0
+XGBoost,Cok_Sinifli,Test,Web Attack,Web Attack – XSS,7,6,1,0.8571428571428571

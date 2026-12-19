@@ -1,0 +1,12 @@
+﻿Katman,Cikis_Boyutu,Parametre_Sayisi
+Giris,"(1, 3, 32, 32)",0
+1_Conv2d,"(1, 16, 32, 32)",448
+2_ReLU,"(1, 16, 32, 32)",0
+3_MaxPool2d,"(1, 16, 16, 16)",0
+4_Conv2d,"(1, 32, 16, 16)",4640
+5_ReLU,"(1, 32, 16, 16)",0
+6_MaxPool2d,"(1, 32, 8, 8)",0
+7_Flatten,"(1, 2048)",0
+8_Linear,"(1, 32)",65568
+9_ReLU,"(1, 32)",0
+Siniflandirici,"(1, 2)",66

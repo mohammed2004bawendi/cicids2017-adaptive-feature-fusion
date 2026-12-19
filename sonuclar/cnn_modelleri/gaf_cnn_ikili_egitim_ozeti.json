@@ -1,0 +1,58 @@
+{
+    "egitim_ozeti": {
+        "Model": "GAF_CNN",
+        "Siniflandirma": "Ikili",
+        "En_Iyi_Epoch": 18,
+        "Tamamlanan_Epoch": 26,
+        "Durma_Nedeni": "Early_Stopping",
+        "Egitim_Suresi_Saniye": 101.42158280999934,
+        "En_Iyi_Validation_Macro_F1": 0.5938640049847081,
+        "Toplam_Parametre": 70434,
+        "Model_Dosyasi": "gaf_cnn_ikili.pt",
+        "Model_SHA256": "ed90ed0d36b3a6d394c818d291ed9db0d5d8af9d9c21bfaa6ccb83336159e61d",
+        "Model_Dosya_Boyutu_MiB": 0.27344799041748047
+    },
+    "validation_metrikleri": {
+        "Accuracy": 0.7801018301912757,
+        "Precision": 0.749498997995992,
+        "Recall": 0.20249052517596103,
+        "F1": 0.3188405797101449,
+        "Macro_F1": 0.5938640049847081,
+        "Weighted_F1": 0.7290860634002875,
+        "Balanced_Accuracy": 0.5897138972743274,
+        "FPR": 0.023062730627306273,
+        "Macro_FPR": 0.4102861027256726,
+        "Saldiri_Recall": 0.20249052517596103,
+        "TN": 5295,
+        "FP": 125,
+        "FN": 1473,
+        "TP": 374,
+        "Dogru_Tahmin": 5669,
+        "Hatali_Tahmin": 1598,
+        "Loss": 0.5023282170295715
+    },
+    "ayarlar": {
+        "Checkpoint_Surumu": 1,
+        "Yontem": "GAF",
+        "Siniflandirma": "Ikili",
+        "Sinif_Adlari": [
+            "BENIGN",
+            "Saldırı"
+        ],
+        "Giris_Kanali": 1,
+        "Batch_Size": 32,
+        "Maksimum_Epoch": 30,
+        "Learning_Rate": 0.001,
+        "Patience": 8,
+        "Optimizer": "Adam",
+        "Loss": "CrossEntropyLoss",
+        "Agirlik_Yontemi": "Karekok_Dengeli",
+        "Sinif_Agirliklari": [
+            0.9239872097969055,
+            1.1096242666244507
+        ],
+        "Seed": 42,
+        "Manifesto_SHA256": "363c1a876e5f9165f550201a2356e2d1d129b09fbcbd8c6c9cb817e8db15fc3b",
+        "Mimari_SHA256": "3df6ddabf12d6c443bd18198d57145b08ae90e2400acfa63ebe47724564eba2a"
+    }
+}

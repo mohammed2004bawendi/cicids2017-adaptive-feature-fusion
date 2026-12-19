@@ -1,0 +1,481 @@
+﻿Dosya_Adi,Veri_Kumesi,Ozellik,Alt_Siniri_Asan,Ust_Siniri_Asan,Kayit_Sayisi
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Packet Length Std,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Flow Duration,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,Protocol_Other,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,RST Flag Count,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,125952
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Flow Duration,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,12384
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Packet Length Std,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Flow Duration,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,Protocol_Other,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,RST Flag Count,0,0,30432
+Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,30432
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Packet Length Std,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Flow Duration,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,Protocol_Other,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,RST Flag Count,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,127168
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Flow Duration,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,56512
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Packet Length Std,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Flow Duration,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,Protocol_Other,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,RST Flag Count,0,0,20288
+Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,20288
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Packet Length Std,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Flow Duration,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,Protocol_Other,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,RST Flag Count,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,45856
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Flow Duration,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,11424
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Packet Length Std,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Flow Duration,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,Protocol_Other,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,RST Flag Count,0,0,11744
+Friday-WorkingHours-Morning.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,11744
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Packet Length Std,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Flow Duration,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_Other,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,RST Flag Count,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,163456
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Flow Duration,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,39584
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Packet Length Std,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Flow Duration,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_Other,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,RST Flag Count,0,0,46944
+Monday-WorkingHours.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,46944
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Packet Length Std,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Flow Duration,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,Protocol_Other,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,RST Flag Count,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,92320
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Flow Duration,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Flow IAT Mean,1,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,30496
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Packet Length Std,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Flow Duration,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Flow IAT Mean,1,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,Protocol_Other,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,RST Flag Count,0,0,34336
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,34336
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Packet Length Std,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Flow Duration,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,Protocol_Other,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,RST Flag Count,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,40512
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Flow Duration,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,11872
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Packet Length Std,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Flow Duration,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,Protocol_Other,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,RST Flag Count,0,0,9728
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,9728
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Packet Length Std,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Flow Duration,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,Protocol_Other,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,RST Flag Count,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,143520
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Flow Duration,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,31904
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Packet Length Std,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Flow Duration,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,Protocol_Other,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,RST Flag Count,0,0,19328
+Tuesday-WorkingHours.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,19328
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Total Fwd Packets,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Total Backward Packets,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Total Length of Fwd Packets,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Total Length of Bwd Packets,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Packet Length Mean,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Packet Length Std,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Flow Duration,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Flow IAT Mean,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Flow IAT Std,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Flow IAT Max,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Fwd IAT Mean,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Bwd IAT Mean,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Protocol_TCP,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Protocol_UDP,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,Protocol_Other,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,SYN Flag Count,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,ACK Flag Count,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,FIN Flag Count,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,RST Flag Count,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Train,PSH Flag Count,0,0,347264
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Total Fwd Packets,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Total Backward Packets,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Total Length of Fwd Packets,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Total Length of Bwd Packets,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Packet Length Mean,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Packet Length Std,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Flow Duration,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Flow IAT Mean,0,68,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Flow IAT Std,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Flow IAT Max,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Fwd IAT Mean,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Bwd IAT Mean,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Protocol_TCP,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Protocol_UDP,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,Protocol_Other,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,SYN Flag Count,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,ACK Flag Count,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,FIN Flag Count,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,RST Flag Count,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Validation,PSH Flag Count,0,0,38368
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Total Fwd Packets,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Total Backward Packets,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Total Length of Fwd Packets,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Total Length of Bwd Packets,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Packet Length Mean,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Packet Length Std,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Flow Duration,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Flow IAT Mean,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Flow IAT Std,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Flow IAT Max,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Fwd IAT Mean,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Bwd IAT Mean,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Protocol_TCP,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Protocol_UDP,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,Protocol_Other,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,SYN Flag Count,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,ACK Flag Count,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,FIN Flag Count,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,RST Flag Count,0,0,59744
+Wednesday-workingHours.pcap_ISCX.parquet,Test,PSH Flag Count,0,0,59744

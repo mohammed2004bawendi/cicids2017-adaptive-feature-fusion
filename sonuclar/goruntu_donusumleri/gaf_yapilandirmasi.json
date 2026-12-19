@@ -1,0 +1,58 @@
+{
+    "yontem": "Gramian Angular Summation Field (GASF)",
+    "yaklasim": "Çok değişkenli GASF ortalaması",
+    "goruntu_boyutu": [
+        32,
+        32,
+        1
+    ],
+    "matris_formati": "NHWC",
+    "veri_tipi": "float32",
+    "girdi_araligi": [
+        0,
+        1
+    ],
+    "gaf_ham_deger_araligi": [
+        -1,
+        1
+    ],
+    "piksel_deger_araligi": [
+        0,
+        1
+    ],
+    "aci_formulu": "phi = arccos(2*x - 1)",
+    "gaf_formulu": "G_ij = cos(phi_i + phi_j)",
+    "ozellik_birlestirme": "Aritmetik ortalama",
+    "ozellik_sayisi": 20,
+    "ozellikler": [
+        "Total Fwd Packets",
+        "Total Backward Packets",
+        "Total Length of Fwd Packets",
+        "Total Length of Bwd Packets",
+        "Packet Length Mean",
+        "Packet Length Std",
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Fwd IAT Mean",
+        "Bwd IAT Mean",
+        "Protocol_TCP",
+        "Protocol_UDP",
+        "Protocol_Other",
+        "SYN Flag Count",
+        "ACK Flag Count",
+        "FIN Flag Count",
+        "RST Flag Count",
+        "PSH Flag Count"
+    ],
+    "yeniden_normalizasyon": false,
+    "etiket_kullanimi": false,
+    "dosyalar": {
+        "Train": "gaf_train.npy",
+        "Validation": "gaf_validation.npy",
+        "Test": "gaf_test.npy"
+    },
+    "pencere_yapilandirma_sha256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "toplam_goruntu_sayisi": 48473
+}

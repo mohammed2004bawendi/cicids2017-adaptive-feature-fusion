@@ -1,0 +1,32 @@
+{
+    "Model": "Random_Forest",
+    "Siniflandirma": "Ikili",
+    "Aday_No": 4,
+    "Agirlik_Yontemi": "Karekok_Dengeli",
+    "Parametreler": {
+        "n_estimators": 150,
+        "max_depth": 24,
+        "min_samples_split": 2,
+        "min_samples_leaf": 1,
+        "max_features": "sqrt",
+        "criterion": "gini",
+        "bootstrap": true
+    },
+    "Egitim_Suresi_Saniye": 27.208145945999945,
+    "Tahmin_Suresi_Saniye": 0.1701337389999935,
+    "Veri_Kumesi": "Validation",
+    "Accuracy": 0.998211091234347,
+    "Precision": 0.997828447339848,
+    "Recall": 0.9951272333513806,
+    "F1": 0.9964760097587422,
+    "Macro_F1": 0.9976386503381078,
+    "Weighted_F1": 0.9982102912889917,
+    "Balanced_Accuracy": 0.9971946129856535,
+    "FPR": 0.0007380073800738007,
+    "Macro_FPR": 0.002805387014346592,
+    "Saldiri_Recall": 0.9951272333513806,
+    "Model_Dosyasi": "random_forest_ikili.joblib",
+    "Pencere_Yapilandirma_SHA256": "ac6e6ae31ad5746563db8832f3dae949964df38c42ef158db500f6c33934f8ed",
+    "Secim_Kumesi": "Validation",
+    "Secim_Olcutu": "Macro F1"
+}

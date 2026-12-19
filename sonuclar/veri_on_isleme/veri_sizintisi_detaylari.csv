@@ -1,0 +1,43 @@
+﻿Veri_Kumesi,Kategori,Aday_Pencere,Cikarilan_Pencere,Korunan_Pencere,Kaynak_Dosya
+Test,BENIGN,439,407,32,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Test,DDoS,749,492,257,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Train,BENIGN,1286,1203,83,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Train,DDoS,3033,1961,1072,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Validation,BENIGN,292,264,28,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Validation,DDoS,239,239,0,Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.parquet
+Test,BENIGN,435,408,27,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Test,PortScan,294,33,261,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Train,BENIGN,975,848,127,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Train,PortScan,3265,117,3148,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Validation,BENIGN,498,468,30,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Validation,PortScan,1422,159,1263,Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.parquet
+Test,BENIGN,598,553,45,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Test,Botnet,3,0,3,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Train,BENIGN,1863,1690,173,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Train,Botnet,19,1,18,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Validation,BENIGN,524,494,30,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Validation,Botnet,4,0,4,Friday-WorkingHours-Morning.pcap_ISCX.parquet
+Test,BENIGN,1279,1106,173,Monday-WorkingHours.pcap_ISCX.parquet
+Train,BENIGN,6106,4719,1387,Monday-WorkingHours.pcap_ISCX.parquet
+Validation,BENIGN,838,670,168,Monday-WorkingHours.pcap_ISCX.parquet
+Test,BENIGN,485,442,43,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet
+Train,BENIGN,4472,1979,2493,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet
+Validation,BENIGN,553,516,37,Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.parquet
+Test,BENIGN,383,366,17,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Test,Web Attack,18,18,0,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Train,BENIGN,1461,1370,91,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Train,Web Attack,88,88,0,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Validation,BENIGN,554,518,36,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Validation,Web Attack,17,17,0,Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.parquet
+Test,BENIGN,921,786,135,Tuesday-WorkingHours.pcap_ISCX.parquet
+Test,Brute Force,52,18,34,Tuesday-WorkingHours.pcap_ISCX.parquet
+Train,BENIGN,4855,4048,807,Tuesday-WorkingHours.pcap_ISCX.parquet
+Train,Brute Force,351,69,282,Tuesday-WorkingHours.pcap_ISCX.parquet
+Validation,BENIGN,949,842,107,Tuesday-WorkingHours.pcap_ISCX.parquet
+Validation,Brute Force,60,16,44,Tuesday-WorkingHours.pcap_ISCX.parquet
+Test,BENIGN,1103,1014,89,Wednesday-workingHours.pcap_ISCX.parquet
+Test,DoS,1090,1090,0,Wednesday-workingHours.pcap_ISCX.parquet
+Train,BENIGN,4475,3582,893,Wednesday-workingHours.pcap_ISCX.parquet
+Train,DoS,6214,6214,0,Wednesday-workingHours.pcap_ISCX.parquet
+Validation,BENIGN,1374,1298,76,Wednesday-workingHours.pcap_ISCX.parquet
+Validation,DoS,659,659,0,Wednesday-workingHours.pcap_ISCX.parquet
